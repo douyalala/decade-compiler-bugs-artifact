@@ -1,0 +1,35 @@
+{
+  "compiler_options": {
+    "n_records": 8069,
+    "x_vocab_after_filter": 66,
+    "y_vocab_after_filter": 55,
+    "chi2": 24507.661891481595,
+    "p_value": 0.0,
+    "dof": 3510,
+    "cramers_v": 0.28,
+    "lift_min_among_top20": 29.92,
+    "lift_max": 143.148
+  },
+  "language_features": {
+    "n_records": 8069,
+    "x_vocab_after_filter": 173,
+    "y_vocab_after_filter": 55,
+    "chi2": 87383.14257453498,
+    "p_value": 0.0,
+    "dof": 9288,
+    "cramers_v": 0.2141,
+    "lift_min_among_top20": 23.311,
+    "lift_max": 207.838
+  },
+  "test_oracles": {
+    "n_records": 8377,
+    "x_vocab_after_filter": 29,
+    "y_vocab_after_filter": 6,
+    "chi2": 3582.039974169721,
+    "p_value": 0.0,
+    "dof": 140,
+    "cramers_v": 0.1771,
+    "lift_min_among_top20": 1.938,
+    "lift_max": 15.526
+  }
+}

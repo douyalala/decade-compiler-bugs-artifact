@@ -1,0 +1,67 @@
+{
+  "definitions": {
+    "classified_denominator": "bugs assigned to one of the five symptom categories",
+    "scope_prevalence_denominator": "all classified bugs",
+    "within_outside_correctness_denominator": "the corresponding scope partition",
+    "gcc_component_field": "component",
+    "gcc_scope_components": [
+      "ada",
+      "c",
+      "c++",
+      "d",
+      "fortran",
+      "go",
+      "libstdc++",
+      "modula2",
+      "objc",
+      "objc++"
+    ],
+    "llvm_label_field": "label",
+    "llvm_scope_labels": [
+      "HLSL",
+      "clang:frontend",
+      "clang:headers",
+      "flang:frontend",
+      "libc++"
+    ],
+    "multi_label_rule": "count an LLVM report once if it carries any listed label"
+  },
+  "summaries": {
+    "GCC": {
+      "classified_n": 16669,
+      "correctness_n": 1754,
+      "partitions": {
+        "scope": {
+          "n": 6937,
+          "correctness_n": 1667,
+          "share_of_classified_pct": 41.616173735677,
+          "correctness_share_pct": 24.030560761135938
+        },
+        "outside_scope": {
+          "n": 9732,
+          "correctness_n": 87,
+          "share_of_classified_pct": 58.383826264323,
+          "correctness_share_pct": 0.8939580764488286
+        }
+      }
+    },
+    "LLVM": {
+      "classified_n": 5866,
+      "correctness_n": 208,
+      "partitions": {
+        "scope": {
+          "n": 956,
+          "correctness_n": 125,
+          "share_of_classified_pct": 16.29730651210365,
+          "correctness_share_pct": 13.07531380753138
+        },
+        "outside_scope": {
+          "n": 4910,
+          "correctness_n": 83,
+          "share_of_classified_pct": 83.70269348789635,
+          "correctness_share_pct": 1.690427698574338
+        }
+      }
+    }
+  }
+}

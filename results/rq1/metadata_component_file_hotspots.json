@@ -1,0 +1,4748 @@
+{
+  "gcc": {
+    "compiler": "gcc",
+    "dataset_bugs": 12858,
+    "eligible_file_bugs": 12256,
+    "component_labeled_eligible_bugs": 12256,
+    "component_labeled_coverage_pct": 100.0,
+    "multi_component_eligible_bugs": 0,
+    "component_assignments": 12256,
+    "unique_components": 38,
+    "distinct_fix_files": 3488,
+    "fix_file_pairs": 24421,
+    "global_top20pct_file_share_pct": 79.231,
+    "median_top5_file_share_components_ge20_pct": 27.686,
+    "components_ge20": 23,
+    "components": [
+      {
+        "compiler": "gcc",
+        "component": "c++",
+        "assignments": 3295,
+        "distinct_files": 489,
+        "file_pairs": 5587,
+        "most_frequent_file": "gcc/cp/pt.cc",
+        "most_frequent_file_count": 753,
+        "top5_file_share_pct": 39.467,
+        "top5_files": [
+          {
+            "file": "gcc/cp/pt.cc",
+            "count": 753
+          },
+          {
+            "file": "gcc/cp/parser.cc",
+            "count": 429
+          },
+          {
+            "file": "gcc/cp/decl.cc",
+            "count": 363
+          },
+          {
+            "file": "gcc/cp/constexpr.cc",
+            "count": 338
+          },
+          {
+            "file": "gcc/cp/cp-tree.h",
+            "count": 322
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "tree-optimization",
+        "assignments": 2464,
+        "distinct_files": 393,
+        "file_pairs": 3470,
+        "most_frequent_file": "gcc/match.pd",
+        "most_frequent_file_count": 217,
+        "top5_file_share_pct": 22.277,
+        "top5_files": [
+          {
+            "file": "gcc/match.pd",
+            "count": 217
+          },
+          {
+            "file": "gcc/tree-vect-loop.cc",
+            "count": 154
+          },
+          {
+            "file": "gcc/tree-vect-slp.cc",
+            "count": 148
+          },
+          {
+            "file": "gcc/tree-ssa-sccvn.cc",
+            "count": 133
+          },
+          {
+            "file": "gcc/tree-vect-stmts.cc",
+            "count": 121
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "fortran",
+        "assignments": 1462,
+        "distinct_files": 509,
+        "file_pairs": 3489,
+        "most_frequent_file": "gcc/fortran/resolve.cc",
+        "most_frequent_file_count": 300,
+        "top5_file_share_pct": 26.139,
+        "top5_files": [
+          {
+            "file": "gcc/fortran/resolve.cc",
+            "count": 300
+          },
+          {
+            "file": "gcc/fortran/trans-expr.cc",
+            "count": 228
+          },
+          {
+            "file": "gcc/fortran/trans-array.cc",
+            "count": 143
+          },
+          {
+            "file": "gcc/fortran/decl.cc",
+            "count": 126
+          },
+          {
+            "file": "gcc/fortran/expr.cc",
+            "count": 115
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "target",
+        "assignments": 1230,
+        "distinct_files": 582,
+        "file_pairs": 2118,
+        "most_frequent_file": "gcc/config/i386/i386.cc",
+        "most_frequent_file_count": 269,
+        "top5_file_share_pct": 28.093,
+        "top5_files": [
+          {
+            "file": "gcc/config/i386/i386.cc",
+            "count": 269
+          },
+          {
+            "file": "gcc/config/rs6000/rs6000.cc",
+            "count": 106
+          },
+          {
+            "file": "gcc/config/i386/i386-expand.cc",
+            "count": 99
+          },
+          {
+            "file": "gcc/config/aarch64/aarch64.cc",
+            "count": 78
+          },
+          {
+            "file": "gcc/config/arm/arm.cc",
+            "count": 43
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "middle-end",
+        "assignments": 814,
+        "distinct_files": 308,
+        "file_pairs": 1297,
+        "most_frequent_file": "gcc/match.pd",
+        "most_frequent_file_count": 61,
+        "top5_file_share_pct": 21.434,
+        "top5_files": [
+          {
+            "file": "gcc/match.pd",
+            "count": 61
+          },
+          {
+            "file": "gcc/builtins.cc",
+            "count": 58
+          },
+          {
+            "file": "gcc/fold-const.cc",
+            "count": 57
+          },
+          {
+            "file": "gcc/gimplify.cc",
+            "count": 53
+          },
+          {
+            "file": "gcc/expr.cc",
+            "count": 49
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "libstdc++",
+        "assignments": 620,
+        "distinct_files": 560,
+        "file_pairs": 1488,
+        "most_frequent_file": "libstdc++-v3/include/std/ranges",
+        "most_frequent_file_count": 29,
+        "top5_file_share_pct": 7.527,
+        "top5_files": [
+          {
+            "file": "libstdc++-v3/include/std/ranges",
+            "count": 29
+          },
+          {
+            "file": "libstdc++-v3/config/abi/pre/gnu.ver",
+            "count": 23
+          },
+          {
+            "file": "libstdc++-v3/include/std/type_traits",
+            "count": 20
+          },
+          {
+            "file": "libstdc++-v3/include/bits/basic_string.h",
+            "count": 20
+          },
+          {
+            "file": "libstdc++-v3/include/std/variant",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "c",
+        "assignments": 559,
+        "distinct_files": 262,
+        "file_pairs": 1180,
+        "most_frequent_file": "gcc/c/c-typeck.cc",
+        "most_frequent_file_count": 138,
+        "top5_file_share_pct": 35.763,
+        "top5_files": [
+          {
+            "file": "gcc/c/c-typeck.cc",
+            "count": 138
+          },
+          {
+            "file": "gcc/c/c-decl.cc",
+            "count": 108
+          },
+          {
+            "file": "gcc/c/c-parser.cc",
+            "count": 75
+          },
+          {
+            "file": "gcc/c-family/c-common.cc",
+            "count": 64
+          },
+          {
+            "file": "gcc/c-family/c-warn.cc",
+            "count": 37
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "rtl-optimization",
+        "assignments": 385,
+        "distinct_files": 159,
+        "file_pairs": 522,
+        "most_frequent_file": "gcc/combine.cc",
+        "most_frequent_file_count": 45,
+        "top5_file_share_pct": 24.33,
+        "top5_files": [
+          {
+            "file": "gcc/combine.cc",
+            "count": 45
+          },
+          {
+            "file": "gcc/lra-constraints.cc",
+            "count": 32
+          },
+          {
+            "file": "gcc/rtlanal.cc",
+            "count": 18
+          },
+          {
+            "file": "gcc/simplify-rtx.cc",
+            "count": 17
+          },
+          {
+            "file": "gcc/ira.cc",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "analyzer",
+        "assignments": 247,
+        "distinct_files": 98,
+        "file_pairs": 826,
+        "most_frequent_file": "gcc/analyzer/region-model.cc",
+        "most_frequent_file_count": 106,
+        "top5_file_share_pct": 34.262,
+        "top5_files": [
+          {
+            "file": "gcc/analyzer/region-model.cc",
+            "count": 106
+          },
+          {
+            "file": "gcc/analyzer/region-model.h",
+            "count": 57
+          },
+          {
+            "file": "gcc/analyzer/engine.cc",
+            "count": 51
+          },
+          {
+            "file": "gcc/analyzer/region-model-manager.cc",
+            "count": 36
+          },
+          {
+            "file": "gcc/analyzer/store.cc",
+            "count": 33
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "ipa",
+        "assignments": 228,
+        "distinct_files": 100,
+        "file_pairs": 373,
+        "most_frequent_file": "gcc/ipa-cp.cc",
+        "most_frequent_file_count": 35,
+        "top5_file_share_pct": 28.15,
+        "top5_files": [
+          {
+            "file": "gcc/ipa-cp.cc",
+            "count": 35
+          },
+          {
+            "file": "gcc/cgraph.cc",
+            "count": 26
+          },
+          {
+            "file": "gcc/tree-inline.cc",
+            "count": 17
+          },
+          {
+            "file": "gcc/ipa-prop.cc",
+            "count": 15
+          },
+          {
+            "file": "gcc/ipa-sra.cc",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "debug",
+        "assignments": 184,
+        "distinct_files": 120,
+        "file_pairs": 268,
+        "most_frequent_file": "gcc/dwarf2out.cc",
+        "most_frequent_file_count": 69,
+        "top5_file_share_pct": 35.821,
+        "top5_files": [
+          {
+            "file": "gcc/dwarf2out.cc",
+            "count": 69
+          },
+          {
+            "file": "gcc/var-tracking.c",
+            "count": 8
+          },
+          {
+            "file": "gcc/cfgexpand.cc",
+            "count": 8
+          },
+          {
+            "file": "gcc/tree-inline.cc",
+            "count": 6
+          },
+          {
+            "file": "gcc/tree.cc",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "sanitizer",
+        "assignments": 127,
+        "distinct_files": 112,
+        "file_pairs": 242,
+        "most_frequent_file": "gcc/asan.cc",
+        "most_frequent_file_count": 20,
+        "top5_file_share_pct": 27.686,
+        "top5_files": [
+          {
+            "file": "gcc/asan.cc",
+            "count": 20
+          },
+          {
+            "file": "gcc/ubsan.cc",
+            "count": 19
+          },
+          {
+            "file": "gcc/sanopt.c",
+            "count": 10
+          },
+          {
+            "file": "gcc/fold-const.cc",
+            "count": 10
+          },
+          {
+            "file": "gcc/gimplify.cc",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "d",
+        "assignments": 111,
+        "distinct_files": 547,
+        "file_pairs": 1092,
+        "most_frequent_file": "gcc/d/dmd/MERGE",
+        "most_frequent_file_count": 24,
+        "top5_file_share_pct": 9.158,
+        "top5_files": [
+          {
+            "file": "gcc/d/dmd/MERGE",
+            "count": 24
+          },
+          {
+            "file": "gcc/d/d-codegen.cc",
+            "count": 24
+          },
+          {
+            "file": "gcc/d/expr.cc",
+            "count": 21
+          },
+          {
+            "file": "gcc/d/decl.cc",
+            "count": 19
+          },
+          {
+            "file": "gcc/d/d-tree.h",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "preprocessor",
+        "assignments": 74,
+        "distinct_files": 58,
+        "file_pairs": 171,
+        "most_frequent_file": "libcpp/lex.cc",
+        "most_frequent_file_count": 17,
+        "top5_file_share_pct": 40.936,
+        "top5_files": [
+          {
+            "file": "libcpp/lex.cc",
+            "count": 17
+          },
+          {
+            "file": "libcpp/macro.cc",
+            "count": 17
+          },
+          {
+            "file": "libcpp/directives.cc",
+            "count": 14
+          },
+          {
+            "file": "libcpp/include/cpplib.h",
+            "count": 12
+          },
+          {
+            "file": "libcpp/internal.h",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "modula2",
+        "assignments": 68,
+        "distinct_files": 407,
+        "file_pairs": 746,
+        "most_frequent_file": "gcc/m2/gm2-compiler/M2Quads.mod",
+        "most_frequent_file_count": 30,
+        "top5_file_share_pct": 12.064,
+        "top5_files": [
+          {
+            "file": "gcc/m2/gm2-compiler/M2Quads.mod",
+            "count": 30
+          },
+          {
+            "file": "gcc/m2/gm2-compiler/M2GenGCC.mod",
+            "count": 21
+          },
+          {
+            "file": "gcc/m2/gm2-compiler/SymbolTable.mod",
+            "count": 17
+          },
+          {
+            "file": "gcc/m2/gm2-compiler/M2GCCDeclare.mod",
+            "count": 12
+          },
+          {
+            "file": "gcc/m2/gm2-compiler/SymbolTable.def",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "lto",
+        "assignments": 59,
+        "distinct_files": 57,
+        "file_pairs": 107,
+        "most_frequent_file": "gcc/ipa-devirt.cc",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 30.841,
+        "top5_files": [
+          {
+            "file": "gcc/ipa-devirt.cc",
+            "count": 9
+          },
+          {
+            "file": "gcc/lto/lto-symtab.cc",
+            "count": 8
+          },
+          {
+            "file": "gcc/lto-cgraph.cc",
+            "count": 6
+          },
+          {
+            "file": "gcc/cgraph.cc",
+            "count": 5
+          },
+          {
+            "file": "gcc/dwarf2out.cc",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "libfortran",
+        "assignments": 56,
+        "distinct_files": 307,
+        "file_pairs": 557,
+        "most_frequent_file": "libgfortran/io/transfer.c",
+        "most_frequent_file_count": 13,
+        "top5_file_share_pct": 7.002,
+        "top5_files": [
+          {
+            "file": "libgfortran/io/transfer.c",
+            "count": 13
+          },
+          {
+            "file": "libgfortran/io/list_read.c",
+            "count": 10
+          },
+          {
+            "file": "libgfortran/io/write.c",
+            "count": 7
+          },
+          {
+            "file": "libgfortran/io/write_float.def",
+            "count": 5
+          },
+          {
+            "file": "libgfortran/Makefile.in",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "testsuite",
+        "assignments": 43,
+        "distinct_files": 86,
+        "file_pairs": 99,
+        "most_frequent_file": "gcc/builtins.cc",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 13.131,
+        "top5_files": [
+          {
+            "file": "gcc/builtins.cc",
+            "count": 4
+          },
+          {
+            "file": "gcc/gimplify.cc",
+            "count": 3
+          },
+          {
+            "file": "gcc/vr-values.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/cp/decl.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/c/c-typeck.cc",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "other",
+        "assignments": 34,
+        "distinct_files": 128,
+        "file_pairs": 156,
+        "most_frequent_file": "gcc/diagnostic.cc",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 11.538,
+        "top5_files": [
+          {
+            "file": "gcc/diagnostic.cc",
+            "count": 4
+          },
+          {
+            "file": "gcc/diagnostic.h",
+            "count": 4
+          },
+          {
+            "file": "gcc/fortran/error.cc",
+            "count": 4
+          },
+          {
+            "file": "gcc/Makefile.in",
+            "count": 3
+          },
+          {
+            "file": "gcc/common.opt",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "bootstrap",
+        "assignments": 34,
+        "distinct_files": 115,
+        "file_pairs": 126,
+        "most_frequent_file": "gcc/lto-wrapper.cc",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 10.317,
+        "top5_files": [
+          {
+            "file": "gcc/lto-wrapper.cc",
+            "count": 3
+          },
+          {
+            "file": "gcc/diagnostic.cc",
+            "count": 3
+          },
+          {
+            "file": "gcc/diagnostic.h",
+            "count": 3
+          },
+          {
+            "file": "gcc/tree-ssa-pre.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/tree-ssa-sccvn.cc",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "gcov-profile",
+        "assignments": 26,
+        "distinct_files": 31,
+        "file_pairs": 52,
+        "most_frequent_file": "gcc/profile.cc",
+        "most_frequent_file_count": 7,
+        "top5_file_share_pct": 46.154,
+        "top5_files": [
+          {
+            "file": "gcc/profile.cc",
+            "count": 7
+          },
+          {
+            "file": "gcc/coverage.c",
+            "count": 5
+          },
+          {
+            "file": "gcc/tree-profile.cc",
+            "count": 5
+          },
+          {
+            "file": "libgcc/libgcov.h",
+            "count": 4
+          },
+          {
+            "file": "gcc/gcov.cc",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "driver",
+        "assignments": 24,
+        "distinct_files": 20,
+        "file_pairs": 47,
+        "most_frequent_file": "gcc/gcc.cc",
+        "most_frequent_file_count": 8,
+        "top5_file_share_pct": 61.702,
+        "top5_files": [
+          {
+            "file": "gcc/gcc.cc",
+            "count": 8
+          },
+          {
+            "file": "gcc/opts-common.cc",
+            "count": 8
+          },
+          {
+            "file": "gcc/opts.cc",
+            "count": 6
+          },
+          {
+            "file": "gcc/opts.h",
+            "count": 4
+          },
+          {
+            "file": "gcc/common.opt",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "jit",
+        "assignments": 22,
+        "distinct_files": 16,
+        "file_pairs": 77,
+        "most_frequent_file": "gcc/jit/libgccjit.cc",
+        "most_frequent_file_count": 11,
+        "top5_file_share_pct": 61.039,
+        "top5_files": [
+          {
+            "file": "gcc/jit/libgccjit.cc",
+            "count": 11
+          },
+          {
+            "file": "gcc/jit/jit-recording.h",
+            "count": 11
+          },
+          {
+            "file": "gcc/jit/jit-recording.cc",
+            "count": 9
+          },
+          {
+            "file": "gcc/jit/libgccjit.h",
+            "count": 8
+          },
+          {
+            "file": "gcc/jit/libgccjit.map",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "inline-asm",
+        "assignments": 16,
+        "distinct_files": 17,
+        "file_pairs": 21,
+        "most_frequent_file": "gcc/function.cc",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 42.857,
+        "top5_files": [
+          {
+            "file": "gcc/function.cc",
+            "count": 3
+          },
+          {
+            "file": "gcc/reg-stack.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/config/i386/i386.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/c-family/c.opt",
+            "count": 1
+          },
+          {
+            "file": "gcc/cfgexpand.cc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "libgomp",
+        "assignments": 13,
+        "distinct_files": 23,
+        "file_pairs": 27,
+        "most_frequent_file": "gcc/omp-low.cc",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 33.333,
+        "top5_files": [
+          {
+            "file": "gcc/omp-low.cc",
+            "count": 3
+          },
+          {
+            "file": "libgomp/oacc-mem.c",
+            "count": 2
+          },
+          {
+            "file": "libgomp/plugin/plugin-nvptx.c",
+            "count": 2
+          },
+          {
+            "file": "gcc/gimplify.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/cp/cp-gimplify.cc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "ada",
+        "assignments": 12,
+        "distinct_files": 31,
+        "file_pairs": 36,
+        "most_frequent_file": "gcc/ada/gcc-interface/trans.c",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 27.778,
+        "top5_files": [
+          {
+            "file": "gcc/ada/gcc-interface/trans.c",
+            "count": 3
+          },
+          {
+            "file": "gcc/calls.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/ada/gcc-interface/decl.c",
+            "count": 2
+          },
+          {
+            "file": "gcc/ada/exp_attr.adb",
+            "count": 2
+          },
+          {
+            "file": "gcc/ada/gcc-interface/misc.cc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "libgcc",
+        "assignments": 11,
+        "distinct_files": 86,
+        "file_pairs": 91,
+        "most_frequent_file": "libgcc/libgcc2.c",
+        "most_frequent_file_count": 6,
+        "top5_file_share_pct": 10.989,
+        "top5_files": [
+          {
+            "file": "libgcc/libgcc2.c",
+            "count": 6
+          },
+          {
+            "file": "libgcc/soft-fp/adddf3.c",
+            "count": 1
+          },
+          {
+            "file": "libgcc/soft-fp/addsf3.c",
+            "count": 1
+          },
+          {
+            "file": "libgcc/soft-fp/addtf3.c",
+            "count": 1
+          },
+          {
+            "file": "libgcc/soft-fp/divdf3.c",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "translation",
+        "assignments": 9,
+        "distinct_files": 50,
+        "file_pairs": 53,
+        "most_frequent_file": "gcc/fortran/lang.opt",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 15.094,
+        "top5_files": [
+          {
+            "file": "gcc/fortran/lang.opt",
+            "count": 2
+          },
+          {
+            "file": "gcc/gimplify.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/c-family/c-format.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/fortran/check.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/fortran/interface.cc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "go",
+        "assignments": 7,
+        "distinct_files": 37,
+        "file_pairs": 40,
+        "most_frequent_file": "libgo/configure",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 20.0,
+        "top5_files": [
+          {
+            "file": "libgo/configure",
+            "count": 2
+          },
+          {
+            "file": "libgo/configure.ac",
+            "count": 2
+          },
+          {
+            "file": "gcc/go/gofrontend/MERGE",
+            "count": 2
+          },
+          {
+            "file": "config/hwcaps.m4",
+            "count": 1
+          },
+          {
+            "file": "libstdc++-v3/Makefile.in",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "demangler",
+        "assignments": 4,
+        "distinct_files": 4,
+        "file_pairs": 7,
+        "most_frequent_file": "libiberty/cp-demangle.c",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "libiberty/cp-demangle.c",
+            "count": 4
+          },
+          {
+            "file": "include/demangle.h",
+            "count": 1
+          },
+          {
+            "file": "libiberty/cp-demint.c",
+            "count": 1
+          },
+          {
+            "file": "libiberty/cplus-dem.c",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "objc",
+        "assignments": 4,
+        "distinct_files": 8,
+        "file_pairs": 10,
+        "most_frequent_file": "gcc/c/c-parser.cc",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 70.0,
+        "top5_files": [
+          {
+            "file": "gcc/c/c-parser.cc",
+            "count": 3
+          },
+          {
+            "file": "gcc/c-family/c-attribs.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/c-family/c-objc.h",
+            "count": 1
+          },
+          {
+            "file": "gcc/c-family/c.opt",
+            "count": 1
+          },
+          {
+            "file": "gcc/c-family/stub-objc.c",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "pch",
+        "assignments": 3,
+        "distinct_files": 5,
+        "file_pairs": 5,
+        "most_frequent_file": "gcc/c-family/c-opts.cc",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "gcc/c-family/c-opts.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/cp/config-lang.in",
+            "count": 1
+          },
+          {
+            "file": "gcc/objc/config-lang.in",
+            "count": 1
+          },
+          {
+            "file": "gcc/objcp/config-lang.in",
+            "count": 1
+          },
+          {
+            "file": "gcc/c-family/c-ppoutput.cc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "regression",
+        "assignments": 3,
+        "distinct_files": 6,
+        "file_pairs": 6,
+        "most_frequent_file": "gcc/tree-ssa-loop-ivopts.cc",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 83.333,
+        "top5_files": [
+          {
+            "file": "gcc/tree-ssa-loop-ivopts.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/common.opt",
+            "count": 1
+          },
+          {
+            "file": "gcc/coretypes.h",
+            "count": 1
+          },
+          {
+            "file": "gcc/gcc.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/tree-profile.cc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "cobol",
+        "assignments": 3,
+        "distinct_files": 16,
+        "file_pairs": 16,
+        "most_frequent_file": "gcc/cobol/gengen.cc",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 31.25,
+        "top5_files": [
+          {
+            "file": "gcc/cobol/gengen.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/cobol/cbldiag.h",
+            "count": 1
+          },
+          {
+            "file": "gcc/cobol/cdf.y",
+            "count": 1
+          },
+          {
+            "file": "gcc/cobol/cobol1.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/cobol/except.cc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "objc++",
+        "assignments": 2,
+        "distinct_files": 2,
+        "file_pairs": 3,
+        "most_frequent_file": "gcc/cp/parser.cc",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "gcc/cp/parser.cc",
+            "count": 2
+          },
+          {
+            "file": "gcc/cp/parser.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "libffi",
+        "assignments": 1,
+        "distinct_files": 9,
+        "file_pairs": 9,
+        "most_frequent_file": "libffi/Makefile.am",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 55.556,
+        "top5_files": [
+          {
+            "file": "libffi/Makefile.am",
+            "count": 1
+          },
+          {
+            "file": "libffi/Makefile.in",
+            "count": 1
+          },
+          {
+            "file": "libffi/acinclude.m4",
+            "count": 1
+          },
+          {
+            "file": "libffi/configure",
+            "count": 1
+          },
+          {
+            "file": "libffi/configure.ac",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "hsa",
+        "assignments": 1,
+        "distinct_files": 2,
+        "file_pairs": 2,
+        "most_frequent_file": "gcc/hsa-common.h",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "gcc/hsa-common.h",
+            "count": 1
+          },
+          {
+            "file": "gcc/hsa-gen.c",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "gcc",
+        "component": "rust",
+        "assignments": 1,
+        "distinct_files": 5,
+        "file_pairs": 5,
+        "most_frequent_file": "gcc/expr.cc",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "gcc/expr.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/expr.h",
+            "count": 1
+          },
+          {
+            "file": "gcc/fold-const.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/gimple-fold.cc",
+            "count": 1
+          },
+          {
+            "file": "gcc/gimplify.cc",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "llvm": {
+    "compiler": "llvm",
+    "dataset_bugs": 8420,
+    "eligible_file_bugs": 8381,
+    "component_labeled_eligible_bugs": 7033,
+    "component_labeled_coverage_pct": 83.916,
+    "multi_component_eligible_bugs": 939,
+    "component_assignments": 8105,
+    "unique_components": 118,
+    "distinct_fix_files": 6351,
+    "fix_file_pairs": 20166,
+    "global_top20pct_file_share_pct": 67.857,
+    "median_top5_file_share_components_ge20_pct": 30.058,
+    "components_ge20": 55,
+    "components": [
+      {
+        "compiler": "llvm",
+        "component": "clang:frontend",
+        "assignments": 1124,
+        "distinct_files": 716,
+        "file_pairs": 3805,
+        "most_frequent_file": "clang/include/clang/Sema/Sema.h",
+        "most_frequent_file_count": 129,
+        "top5_file_share_pct": 14.297,
+        "top5_files": [
+          {
+            "file": "clang/include/clang/Sema/Sema.h",
+            "count": 129
+          },
+          {
+            "file": "clang/lib/Sema/SemaExpr.cpp",
+            "count": 112
+          },
+          {
+            "file": "clang/include/clang/Basic/DiagnosticSemaKinds.td",
+            "count": 109
+          },
+          {
+            "file": "clang/lib/Sema/SemaDecl.cpp",
+            "count": 103
+          },
+          {
+            "file": "clang/lib/AST/ExprConstant.cpp",
+            "count": 91
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:X86",
+        "assignments": 455,
+        "distinct_files": 258,
+        "file_pairs": 760,
+        "most_frequent_file": "llvm/lib/Target/X86/X86ISelLowering.cpp",
+        "most_frequent_file_count": 234,
+        "top5_file_share_pct": 38.421,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/X86/X86ISelLowering.cpp",
+            "count": 234
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86TargetTransformInfo.cpp",
+            "count": 17
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86ISelDAGToDAG.cpp",
+            "count": 17
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86InstrAVX512.td",
+            "count": 12
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86ISelLowering.h",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang-tidy",
+        "assignments": 354,
+        "distinct_files": 337,
+        "file_pairs": 603,
+        "most_frequent_file": "clang-tools-extra/clang-tidy/ClangTidy.cpp",
+        "most_frequent_file_count": 12,
+        "top5_file_share_pct": 8.292,
+        "top5_files": [
+          {
+            "file": "clang-tools-extra/clang-tidy/ClangTidy.cpp",
+            "count": 12
+          },
+          {
+            "file": "clang-tools-extra/clang-tidy/ClangTidyDiagnosticConsumer.cpp",
+            "count": 11
+          },
+          {
+            "file": "clang-tools-extra/clang-tidy/readability/SimplifyBooleanExprCheck.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang-tools-extra/clang-tidy/tool/ClangTidyMain.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang-tools-extra/clang-tidy/readability/ContainerSizeEmptyCheck.cpp",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:instcombine",
+        "assignments": 309,
+        "distinct_files": 66,
+        "file_pairs": 393,
+        "most_frequent_file": "llvm/lib/Transforms/InstCombine/InstCombineCompares.cpp",
+        "most_frequent_file_count": 53,
+        "top5_file_share_pct": 47.837,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/InstCombine/InstCombineCompares.cpp",
+            "count": 53
+          },
+          {
+            "file": "llvm/lib/Transforms/InstCombine/InstCombineAndOrXor.cpp",
+            "count": 40
+          },
+          {
+            "file": "llvm/lib/Transforms/InstCombine/InstructionCombining.cpp",
+            "count": 36
+          },
+          {
+            "file": "llvm/lib/Transforms/InstCombine/InstCombineSelect.cpp",
+            "count": 36
+          },
+          {
+            "file": "llvm/lib/Transforms/InstCombine/InstCombineMulDivRem.cpp",
+            "count": 23
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:codegen",
+        "assignments": 306,
+        "distinct_files": 340,
+        "file_pairs": 1137,
+        "most_frequent_file": "clang/lib/CodeGen/CGBuiltin.cpp",
+        "most_frequent_file_count": 43,
+        "top5_file_share_pct": 13.544,
+        "top5_files": [
+          {
+            "file": "clang/lib/CodeGen/CGBuiltin.cpp",
+            "count": 43
+          },
+          {
+            "file": "clang/lib/Sema/SemaHLSL.cpp",
+            "count": 30
+          },
+          {
+            "file": "clang/lib/CodeGen/CodeGenModule.cpp",
+            "count": 29
+          },
+          {
+            "file": "clang/lib/CodeGen/CGCall.cpp",
+            "count": 26
+          },
+          {
+            "file": "clang/lib/CodeGen/CGExpr.cpp",
+            "count": 26
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "libc++",
+        "assignments": 294,
+        "distinct_files": 449,
+        "file_pairs": 824,
+        "most_frequent_file": "libcxx/include/version",
+        "most_frequent_file_count": 23,
+        "top5_file_share_pct": 10.558,
+        "top5_files": [
+          {
+            "file": "libcxx/include/version",
+            "count": 23
+          },
+          {
+            "file": "libcxx/include/__config",
+            "count": 18
+          },
+          {
+            "file": "libcxx/include/module.modulemap",
+            "count": 18
+          },
+          {
+            "file": "libcxx/include/string",
+            "count": 16
+          },
+          {
+            "file": "libcxx/include/module.modulemap.in",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:AArch64",
+        "assignments": 268,
+        "distinct_files": 216,
+        "file_pairs": 550,
+        "most_frequent_file": "llvm/lib/Target/AArch64/AArch64ISelLowering.cpp",
+        "most_frequent_file_count": 101,
+        "top5_file_share_pct": 30.909,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/AArch64/AArch64ISelLowering.cpp",
+            "count": 101
+          },
+          {
+            "file": "llvm/lib/Target/AArch64/AArch64InstrInfo.td",
+            "count": 27
+          },
+          {
+            "file": "llvm/lib/Target/AArch64/AArch64ISelLowering.h",
+            "count": 15
+          },
+          {
+            "file": "llvm/lib/Target/AArch64/AArch64InstrInfo.cpp",
+            "count": 15
+          },
+          {
+            "file": "llvm/lib/Target/AArch64/GISel/AArch64CallLowering.cpp",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:optimizations",
+        "assignments": 263,
+        "distinct_files": 226,
+        "file_pairs": 428,
+        "most_frequent_file": "llvm/lib/Transforms/Scalar/ConstraintElimination.cpp",
+        "most_frequent_file_count": 13,
+        "top5_file_share_pct": 13.318,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Scalar/ConstraintElimination.cpp",
+            "count": 13
+          },
+          {
+            "file": "llvm/lib/Transforms/IPO/AttributorAttributes.cpp",
+            "count": 13
+          },
+          {
+            "file": "llvm/lib/Transforms/Utils/SimplifyCFG.cpp",
+            "count": 12
+          },
+          {
+            "file": "llvm/lib/Analysis/ValueTracking.cpp",
+            "count": 11
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:codegen",
+        "assignments": 261,
+        "distinct_files": 238,
+        "file_pairs": 472,
+        "most_frequent_file": "llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp",
+        "most_frequent_file_count": 44,
+        "top5_file_share_pct": 20.975,
+        "top5_files": [
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp",
+            "count": 44
+          },
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/TargetLowering.cpp",
+            "count": 18
+          },
+          {
+            "file": "llvm/lib/CodeGen/CodeGenPrepare.cpp",
+            "count": 13
+          },
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/LegalizeIntegerTypes.cpp",
+            "count": 13
+          },
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "HLSL",
+        "assignments": 257,
+        "distinct_files": 277,
+        "file_pairs": 1224,
+        "most_frequent_file": "clang/lib/Sema/SemaHLSL.cpp",
+        "most_frequent_file_count": 67,
+        "top5_file_share_pct": 16.422,
+        "top5_files": [
+          {
+            "file": "clang/lib/Sema/SemaHLSL.cpp",
+            "count": 67
+          },
+          {
+            "file": "clang/lib/Headers/hlsl/hlsl_intrinsics.h",
+            "count": 46
+          },
+          {
+            "file": "clang/lib/CodeGen/CGBuiltin.cpp",
+            "count": 33
+          },
+          {
+            "file": "llvm/lib/Target/SPIRV/SPIRVInstructionSelector.cpp",
+            "count": 28
+          },
+          {
+            "file": "llvm/include/llvm/IR/IntrinsicsSPIRV.td",
+            "count": 27
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:diagnostics",
+        "assignments": 252,
+        "distinct_files": 153,
+        "file_pairs": 558,
+        "most_frequent_file": "clang/include/clang/Basic/DiagnosticSemaKinds.td",
+        "most_frequent_file_count": 69,
+        "top5_file_share_pct": 33.692,
+        "top5_files": [
+          {
+            "file": "clang/include/clang/Basic/DiagnosticSemaKinds.td",
+            "count": 69
+          },
+          {
+            "file": "clang/lib/Sema/SemaDecl.cpp",
+            "count": 33
+          },
+          {
+            "file": "clang/lib/Sema/SemaChecking.cpp",
+            "count": 31
+          },
+          {
+            "file": "clang/lib/Sema/SemaExpr.cpp",
+            "count": 30
+          },
+          {
+            "file": "clang/include/clang/Basic/DiagnosticGroups.td",
+            "count": 25
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:SLPVectorizer",
+        "assignments": 217,
+        "distinct_files": 19,
+        "file_pairs": 246,
+        "most_frequent_file": "llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp",
+        "most_frequent_file_count": 217,
+        "top5_file_share_pct": 93.089,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp",
+            "count": 217
+          },
+          {
+            "file": "llvm/include/llvm/Analysis/TargetTransformInfo.h",
+            "count": 3
+          },
+          {
+            "file": "llvm/include/llvm/Analysis/TargetTransformInfoImpl.h",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Analysis/TargetTransformInfo.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86TargetTransformInfo.cpp",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "flang:frontend",
+        "assignments": 194,
+        "distinct_files": 131,
+        "file_pairs": 390,
+        "most_frequent_file": "flang/lib/Semantics/resolve-directives.cpp",
+        "most_frequent_file_count": 31,
+        "top5_file_share_pct": 29.487,
+        "top5_files": [
+          {
+            "file": "flang/lib/Semantics/resolve-directives.cpp",
+            "count": 31
+          },
+          {
+            "file": "flang/lib/Semantics/resolve-names.cpp",
+            "count": 31
+          },
+          {
+            "file": "flang/lib/Parser/prescan.cpp",
+            "count": 21
+          },
+          {
+            "file": "flang/lib/Semantics/check-omp-structure.cpp",
+            "count": 17
+          },
+          {
+            "file": "flang/lib/Semantics/expression.cpp",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:RISC-V",
+        "assignments": 184,
+        "distinct_files": 159,
+        "file_pairs": 346,
+        "most_frequent_file": "llvm/lib/Target/RISCV/RISCVISelLowering.cpp",
+        "most_frequent_file_count": 69,
+        "top5_file_share_pct": 30.058,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/RISCV/RISCVISelLowering.cpp",
+            "count": 69
+          },
+          {
+            "file": "llvm/lib/Target/RISCV/RISCVTargetTransformInfo.cpp",
+            "count": 10
+          },
+          {
+            "file": "llvm/lib/Target/RISCV/RISCVISelDAGToDAG.cpp",
+            "count": 9
+          },
+          {
+            "file": "llvm/lib/Target/RISCV/RISCVISelLowering.h",
+            "count": 8
+          },
+          {
+            "file": "llvm/lib/Target/RISCV/RISCVVectorPeephole.cpp",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "vectorizers",
+        "assignments": 174,
+        "distinct_files": 47,
+        "file_pairs": 242,
+        "most_frequent_file": "llvm/lib/Transforms/Vectorize/LoopVectorize.cpp",
+        "most_frequent_file_count": 83,
+        "top5_file_share_pct": 64.05,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Vectorize/LoopVectorize.cpp",
+            "count": 83
+          },
+          {
+            "file": "llvm/lib/Transforms/Vectorize/VPlanTransforms.cpp",
+            "count": 27
+          },
+          {
+            "file": "llvm/lib/Transforms/Vectorize/VPlanRecipes.cpp",
+            "count": 18
+          },
+          {
+            "file": "llvm/lib/Transforms/Vectorize/VectorCombine.cpp",
+            "count": 16
+          },
+          {
+            "file": "llvm/lib/Transforms/Vectorize/VPlan.h",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:AMDGPU",
+        "assignments": 162,
+        "distinct_files": 150,
+        "file_pairs": 348,
+        "most_frequent_file": "llvm/lib/Target/AMDGPU/AsmParser/AMDGPUAsmParser.cpp",
+        "most_frequent_file_count": 24,
+        "top5_file_share_pct": 19.828,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/AMDGPU/AsmParser/AMDGPUAsmParser.cpp",
+            "count": 24
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/VOP2Instructions.td",
+            "count": 13
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/SIISelLowering.cpp",
+            "count": 13
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/VOP3Instructions.td",
+            "count": 10
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/SIDefines.h",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:DirectX",
+        "assignments": 161,
+        "distinct_files": 143,
+        "file_pairs": 578,
+        "most_frequent_file": "llvm/lib/Target/DirectX/DXIL.td",
+        "most_frequent_file_count": 28,
+        "top5_file_share_pct": 18.858,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/DirectX/DXIL.td",
+            "count": 28
+          },
+          {
+            "file": "llvm/include/llvm/IR/IntrinsicsDirectX.td",
+            "count": 22
+          },
+          {
+            "file": "llvm/lib/Target/DirectX/DXILOpLowering.cpp",
+            "count": 21
+          },
+          {
+            "file": "clang/lib/CodeGen/CGBuiltin.cpp",
+            "count": 20
+          },
+          {
+            "file": "llvm/lib/Target/DirectX/DirectXTargetMachine.cpp",
+            "count": 18
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:transforms",
+        "assignments": 155,
+        "distinct_files": 114,
+        "file_pairs": 213,
+        "most_frequent_file": "llvm/lib/Transforms/Utils/SimplifyCFG.cpp",
+        "most_frequent_file_count": 12,
+        "top5_file_share_pct": 22.066,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Utils/SimplifyCFG.cpp",
+            "count": 12
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/ConstraintElimination.cpp",
+            "count": 12
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/LICM.cpp",
+            "count": 9
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/CorrelatedValuePropagation.cpp",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/MemCpyOptimizer.cpp",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:SelectionDAG",
+        "assignments": 144,
+        "distinct_files": 84,
+        "file_pairs": 242,
+        "most_frequent_file": "llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp",
+        "most_frequent_file_count": 60,
+        "top5_file_share_pct": 51.24,
+        "top5_files": [
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp",
+            "count": 60
+          },
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/SelectionDAG.cpp",
+            "count": 29
+          },
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/TargetLowering.cpp",
+            "count": 15
+          },
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp",
+            "count": 10
+          },
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/LegalizeVectorTypes.cpp",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "debuginfo",
+        "assignments": 134,
+        "distinct_files": 291,
+        "file_pairs": 397,
+        "most_frequent_file": "clang/lib/CodeGen/CGDebugInfo.cpp",
+        "most_frequent_file_count": 11,
+        "top5_file_share_pct": 11.839,
+        "top5_files": [
+          {
+            "file": "clang/lib/CodeGen/CGDebugInfo.cpp",
+            "count": 11
+          },
+          {
+            "file": "flang/lib/Optimizer/Transforms/DebugTypeGenerator.cpp",
+            "count": 10
+          },
+          {
+            "file": "llvm/lib/CodeGen/AsmPrinter/DwarfDebug.cpp",
+            "count": 9
+          },
+          {
+            "file": "llvm/lib/IR/Verifier.cpp",
+            "count": 9
+          },
+          {
+            "file": "llvm/lib/CodeGen/AsmPrinter/DwarfUnit.cpp",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:driver",
+        "assignments": 133,
+        "distinct_files": 167,
+        "file_pairs": 338,
+        "most_frequent_file": "clang/include/clang/Driver/Options.td",
+        "most_frequent_file_count": 37,
+        "top5_file_share_pct": 27.515,
+        "top5_files": [
+          {
+            "file": "clang/include/clang/Driver/Options.td",
+            "count": 37
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/Clang.cpp",
+            "count": 30
+          },
+          {
+            "file": "clang/lib/Frontend/CompilerInvocation.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/CommonArgs.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/HLSL.cpp",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:modules",
+        "assignments": 130,
+        "distinct_files": 141,
+        "file_pairs": 377,
+        "most_frequent_file": "clang/lib/Serialization/ASTReader.cpp",
+        "most_frequent_file_count": 18,
+        "top5_file_share_pct": 22.016,
+        "top5_files": [
+          {
+            "file": "clang/lib/Serialization/ASTReader.cpp",
+            "count": 18
+          },
+          {
+            "file": "clang/lib/Serialization/ASTWriter.cpp",
+            "count": 17
+          },
+          {
+            "file": "clang/lib/Serialization/ASTWriterDecl.cpp",
+            "count": 17
+          },
+          {
+            "file": "clang/lib/Serialization/ASTReaderDecl.cpp",
+            "count": 16
+          },
+          {
+            "file": "clang/lib/Sema/SemaLookup.cpp",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "flang:ir",
+        "assignments": 129,
+        "distinct_files": 125,
+        "file_pairs": 259,
+        "most_frequent_file": "flang/lib/Lower/Bridge.cpp",
+        "most_frequent_file_count": 23,
+        "top5_file_share_pct": 26.641,
+        "top5_files": [
+          {
+            "file": "flang/lib/Lower/Bridge.cpp",
+            "count": 23
+          },
+          {
+            "file": "flang/lib/Lower/OpenMP/OpenMP.cpp",
+            "count": 16
+          },
+          {
+            "file": "flang/lib/Lower/OpenMP.cpp",
+            "count": 11
+          },
+          {
+            "file": "flang/lib/Optimizer/Transforms/DebugTypeGenerator.cpp",
+            "count": 10
+          },
+          {
+            "file": "flang/lib/Lower/OpenMP/DataSharingProcessor.cpp",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "flang:openmp",
+        "assignments": 112,
+        "distinct_files": 89,
+        "file_pairs": 240,
+        "most_frequent_file": "flang/lib/Semantics/resolve-directives.cpp",
+        "most_frequent_file_count": 27,
+        "top5_file_share_pct": 37.083,
+        "top5_files": [
+          {
+            "file": "flang/lib/Semantics/resolve-directives.cpp",
+            "count": 27
+          },
+          {
+            "file": "flang/lib/Semantics/check-omp-structure.cpp",
+            "count": 19
+          },
+          {
+            "file": "flang/lib/Lower/OpenMP/OpenMP.cpp",
+            "count": 18
+          },
+          {
+            "file": "flang/lib/Lower/Bridge.cpp",
+            "count": 13
+          },
+          {
+            "file": "flang/lib/Lower/OpenMP/DataSharingProcessor.cpp",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:static analyzer",
+        "assignments": 100,
+        "distinct_files": 98,
+        "file_pairs": 226,
+        "most_frequent_file": "clang/lib/StaticAnalyzer/Checkers/MallocChecker.cpp",
+        "most_frequent_file_count": 13,
+        "top5_file_share_pct": 21.681,
+        "top5_files": [
+          {
+            "file": "clang/lib/StaticAnalyzer/Checkers/MallocChecker.cpp",
+            "count": 13
+          },
+          {
+            "file": "clang/lib/StaticAnalyzer/Core/ExprEngine.cpp",
+            "count": 11
+          },
+          {
+            "file": "clang/lib/StaticAnalyzer/Core/RegionStore.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang/lib/StaticAnalyzer/Core/SValBuilder.cpp",
+            "count": 8
+          },
+          {
+            "file": "clang/lib/StaticAnalyzer/Core/ExprEngineC.cpp",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "lld:ELF",
+        "assignments": 95,
+        "distinct_files": 59,
+        "file_pairs": 194,
+        "most_frequent_file": "lld/ELF/ScriptParser.cpp",
+        "most_frequent_file_count": 18,
+        "top5_file_share_pct": 39.175,
+        "top5_files": [
+          {
+            "file": "lld/ELF/ScriptParser.cpp",
+            "count": 18
+          },
+          {
+            "file": "lld/ELF/Writer.cpp",
+            "count": 18
+          },
+          {
+            "file": "lld/ELF/Driver.cpp",
+            "count": 15
+          },
+          {
+            "file": "lld/ELF/LinkerScript.cpp",
+            "count": 14
+          },
+          {
+            "file": "lld/ELF/LinkerScript.h",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:mc",
+        "assignments": 90,
+        "distinct_files": 173,
+        "file_pairs": 279,
+        "most_frequent_file": "llvm/lib/Target/AMDGPU/AsmParser/AMDGPUAsmParser.cpp",
+        "most_frequent_file_count": 11,
+        "top5_file_share_pct": 13.62,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/AMDGPU/AsmParser/AMDGPUAsmParser.cpp",
+            "count": 11
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/Disassembler/AMDGPUDisassembler.cpp",
+            "count": 8
+          },
+          {
+            "file": "llvm/lib/MC/MCParser/AsmParser.cpp",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/VOP2Instructions.td",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/MC/MCContext.cpp",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:PowerPC",
+        "assignments": 75,
+        "distinct_files": 90,
+        "file_pairs": 147,
+        "most_frequent_file": "llvm/lib/Target/PowerPC/PPCISelLowering.cpp",
+        "most_frequent_file_count": 20,
+        "top5_file_share_pct": 25.17,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/PowerPC/PPCISelLowering.cpp",
+            "count": 20
+          },
+          {
+            "file": "llvm/lib/Target/PowerPC/PPCISelLowering.h",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Target/PowerPC/PPCTargetTransformInfo.cpp",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Target/PowerPC/PPCInstrInfo.cpp",
+            "count": 4
+          },
+          {
+            "file": "clang/lib/Basic/Targets/PPC.h",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:analysis",
+        "assignments": 73,
+        "distinct_files": 71,
+        "file_pairs": 137,
+        "most_frequent_file": "llvm/lib/Analysis/ValueTracking.cpp",
+        "most_frequent_file_count": 23,
+        "top5_file_share_pct": 31.387,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Analysis/ValueTracking.cpp",
+            "count": 23
+          },
+          {
+            "file": "llvm/lib/Analysis/BasicAliasAnalysis.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/include/llvm/Analysis/ValueTracking.h",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Analysis/LoopAccessAnalysis.cpp",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Analysis/DependenceAnalysis.cpp",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:SPIR-V",
+        "assignments": 70,
+        "distinct_files": 79,
+        "file_pairs": 296,
+        "most_frequent_file": "llvm/lib/Target/SPIRV/SPIRVInstructionSelector.cpp",
+        "most_frequent_file_count": 33,
+        "top5_file_share_pct": 36.824,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/SPIRV/SPIRVInstructionSelector.cpp",
+            "count": 33
+          },
+          {
+            "file": "llvm/include/llvm/IR/IntrinsicsSPIRV.td",
+            "count": 23
+          },
+          {
+            "file": "clang/lib/CodeGen/CGBuiltin.cpp",
+            "count": 20
+          },
+          {
+            "file": "clang/lib/Headers/hlsl/hlsl_intrinsics.h",
+            "count": 20
+          },
+          {
+            "file": "clang/lib/CodeGen/CGHLSLRuntime.h",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:WebAssembly",
+        "assignments": 65,
+        "distinct_files": 95,
+        "file_pairs": 156,
+        "most_frequent_file": "llvm/lib/Target/WebAssembly/WebAssemblyISelLowering.cpp",
+        "most_frequent_file_count": 19,
+        "top5_file_share_pct": 25.641,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/WebAssembly/WebAssemblyISelLowering.cpp",
+            "count": 19
+          },
+          {
+            "file": "llvm/lib/Target/WebAssembly/WebAssemblyInstrSIMD.td",
+            "count": 8
+          },
+          {
+            "file": "llvm/lib/Target/WebAssembly/WebAssemblyFastISel.cpp",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Target/WebAssembly/WebAssemblyISelDAGToDAG.cpp",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/MC/WasmObjectWriter.cpp",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:globalisel",
+        "assignments": 64,
+        "distinct_files": 50,
+        "file_pairs": 103,
+        "most_frequent_file": "llvm/lib/CodeGen/GlobalISel/CombinerHelper.cpp",
+        "most_frequent_file_count": 16,
+        "top5_file_share_pct": 38.835,
+        "top5_files": [
+          {
+            "file": "llvm/lib/CodeGen/GlobalISel/CombinerHelper.cpp",
+            "count": 16
+          },
+          {
+            "file": "llvm/lib/Target/AArch64/GISel/AArch64LegalizerInfo.cpp",
+            "count": 8
+          },
+          {
+            "file": "llvm/lib/CodeGen/GlobalISel/LegalizerHelper.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/include/llvm/Target/GlobalISel/Combine.td",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/Target/AArch64/GISel/AArch64CallLowering.cpp",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:SCEV",
+        "assignments": 59,
+        "distinct_files": 30,
+        "file_pairs": 89,
+        "most_frequent_file": "llvm/lib/Analysis/ScalarEvolution.cpp",
+        "most_frequent_file_count": 31,
+        "top5_file_share_pct": 62.921,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Analysis/ScalarEvolution.cpp",
+            "count": 31
+          },
+          {
+            "file": "llvm/lib/Transforms/Utils/ScalarEvolutionExpander.cpp",
+            "count": 9
+          },
+          {
+            "file": "llvm/include/llvm/Analysis/ScalarEvolution.h",
+            "count": 8
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp",
+            "count": 5
+          },
+          {
+            "file": "llvm/include/llvm/Transforms/Utils/ScalarEvolutionExpander.h",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:ARM",
+        "assignments": 56,
+        "distinct_files": 73,
+        "file_pairs": 133,
+        "most_frequent_file": "llvm/lib/Target/ARM/ARMISelLowering.cpp",
+        "most_frequent_file_count": 16,
+        "top5_file_share_pct": 30.075,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/ARM/ARMISelLowering.cpp",
+            "count": 16
+          },
+          {
+            "file": "llvm/lib/Target/ARM/ARMInstrInfo.td",
+            "count": 8
+          },
+          {
+            "file": "llvm/lib/Target/ARM/AsmParser/ARMAsmParser.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/Target/ARM/ARMISelDAGToDAG.cpp",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Target/ARM/ARMSubtarget.h",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:affine",
+        "assignments": 55,
+        "distinct_files": 59,
+        "file_pairs": 118,
+        "most_frequent_file": "mlir/lib/Dialect/Affine/Transforms/LoopFusion.cpp",
+        "most_frequent_file_count": 14,
+        "top5_file_share_pct": 38.983,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Affine/Transforms/LoopFusion.cpp",
+            "count": 14
+          },
+          {
+            "file": "mlir/lib/Dialect/Affine/Analysis/Utils.cpp",
+            "count": 9
+          },
+          {
+            "file": "mlir/lib/Dialect/Affine/IR/AffineOps.cpp",
+            "count": 9
+          },
+          {
+            "file": "mlir/lib/Dialect/Affine/Utils/LoopUtils.cpp",
+            "count": 7
+          },
+          {
+            "file": "mlir/lib/Dialect/Affine/Utils/Utils.cpp",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:headers",
+        "assignments": 54,
+        "distinct_files": 104,
+        "file_pairs": 185,
+        "most_frequent_file": "clang/lib/Headers/hlsl/hlsl_intrinsics.h",
+        "most_frequent_file_count": 12,
+        "top5_file_share_pct": 21.622,
+        "top5_files": [
+          {
+            "file": "clang/lib/Headers/hlsl/hlsl_intrinsics.h",
+            "count": 12
+          },
+          {
+            "file": "clang/lib/Sema/SemaChecking.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang/lib/Headers/avx512fintrin.h",
+            "count": 7
+          },
+          {
+            "file": "clang/lib/CodeGen/CGBuiltin.cpp",
+            "count": 7
+          },
+          {
+            "file": "clang/lib/Headers/avx512bwintrin.h",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:AVR",
+        "assignments": 51,
+        "distinct_files": 36,
+        "file_pairs": 100,
+        "most_frequent_file": "llvm/lib/Target/AVR/AVRISelLowering.cpp",
+        "most_frequent_file_count": 12,
+        "top5_file_share_pct": 36.0,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/AVR/AVRISelLowering.cpp",
+            "count": 12
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/AVR.cpp",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/Target/AVR/AVRExpandPseudoInsts.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/Target/AVR/AVRInstrInfo.td",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/Target/AVR/AVRFrameLowering.cpp",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "lld:MachO",
+        "assignments": 51,
+        "distinct_files": 46,
+        "file_pairs": 172,
+        "most_frequent_file": "lld/MachO/Driver.cpp",
+        "most_frequent_file_count": 19,
+        "top5_file_share_pct": 36.628,
+        "top5_files": [
+          {
+            "file": "lld/MachO/Driver.cpp",
+            "count": 19
+          },
+          {
+            "file": "lld/MachO/InputFiles.cpp",
+            "count": 17
+          },
+          {
+            "file": "lld/MachO/Options.td",
+            "count": 9
+          },
+          {
+            "file": "lld/MachO/Config.h",
+            "count": 9
+          },
+          {
+            "file": "lld/MachO/UnwindInfoSection.cpp",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:core",
+        "assignments": 48,
+        "distinct_files": 238,
+        "file_pairs": 341,
+        "most_frequent_file": "mlir/tools/mlir-tblgen/OpFormatGen.cpp",
+        "most_frequent_file_count": 6,
+        "top5_file_share_pct": 7.331,
+        "top5_files": [
+          {
+            "file": "mlir/tools/mlir-tblgen/OpFormatGen.cpp",
+            "count": 6
+          },
+          {
+            "file": "mlir/lib/Dialect/StandardOps/IR/Ops.cpp",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Dialect/SCF/SCF.cpp",
+            "count": 5
+          },
+          {
+            "file": "mlir/include/mlir/IR/OpImplementation.h",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "coroutines",
+        "assignments": 46,
+        "distinct_files": 68,
+        "file_pairs": 129,
+        "most_frequent_file": "clang/lib/Sema/SemaCoroutine.cpp",
+        "most_frequent_file_count": 12,
+        "top5_file_share_pct": 33.333,
+        "top5_files": [
+          {
+            "file": "clang/lib/Sema/SemaCoroutine.cpp",
+            "count": 12
+          },
+          {
+            "file": "clang/lib/CodeGen/CGCoroutine.cpp",
+            "count": 11
+          },
+          {
+            "file": "llvm/lib/Transforms/Coroutines/CoroSplit.cpp",
+            "count": 8
+          },
+          {
+            "file": "clang/lib/CodeGen/CodeGenFunction.h",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/Transforms/Coroutines/CoroFrame.cpp",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:SystemZ",
+        "assignments": 38,
+        "distinct_files": 73,
+        "file_pairs": 115,
+        "most_frequent_file": "llvm/lib/Target/SystemZ/SystemZISelLowering.cpp",
+        "most_frequent_file_count": 19,
+        "top5_file_share_pct": 32.174,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/SystemZ/SystemZISelLowering.cpp",
+            "count": 19
+          },
+          {
+            "file": "llvm/lib/Target/SystemZ/SystemZISelLowering.h",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/Target/SystemZ/SystemZInstrInfo.cpp",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Target/SystemZ/SystemZISelDAGToDAG.cpp",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/SystemZ/AsmParser/SystemZAsmParser.cpp",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:spirv",
+        "assignments": 38,
+        "distinct_files": 69,
+        "file_pairs": 102,
+        "most_frequent_file": "mlir/lib/Dialect/SPIRV/Transforms/SPIRVConversion.cpp",
+        "most_frequent_file_count": 5,
+        "top5_file_share_pct": 17.647,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/SPIRV/Transforms/SPIRVConversion.cpp",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Conversion/ArithToSPIRV/ArithToSPIRV.cpp",
+            "count": 4
+          },
+          {
+            "file": "mlir/lib/Conversion/VectorToSPIRV/VectorToSPIRV.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Dialect/SPIRV/IR/SPIRVCanonicalization.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Dialect/SPIRV/IR/SPIRVOps.cpp",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:MIPS",
+        "assignments": 34,
+        "distinct_files": 51,
+        "file_pairs": 68,
+        "most_frequent_file": "llvm/lib/Target/Mips/MipsISelLowering.cpp",
+        "most_frequent_file_count": 12,
+        "top5_file_share_pct": 30.882,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/Mips/MipsISelLowering.cpp",
+            "count": 12
+          },
+          {
+            "file": "llvm/lib/Target/Mips/MipsISelLowering.h",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/Mips/Mips64InstrInfo.td",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Target/Mips/MipsDelaySlotFiller.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Target/Mips/MipsFastISel.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:Hexagon",
+        "assignments": 33,
+        "distinct_files": 28,
+        "file_pairs": 48,
+        "most_frequent_file": "llvm/lib/Target/Hexagon/HexagonPatterns.td",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 47.917,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/Hexagon/HexagonPatterns.td",
+            "count": 9
+          },
+          {
+            "file": "llvm/lib/Target/Hexagon/HexagonISelLowering.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/Target/Hexagon/HexagonISelLoweringHVX.cpp",
+            "count": 3
+          },
+          {
+            "file": "lld/ELF/Arch/Hexagon.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/Hexagon/HexagonCallingConv.td",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:linalg",
+        "assignments": 33,
+        "distinct_files": 104,
+        "file_pairs": 134,
+        "most_frequent_file": "mlir/lib/Dialect/Linalg/IR/LinalgOps.cpp",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 20.896,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Linalg/IR/LinalgOps.cpp",
+            "count": 9
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Linalg/Transforms/Transforms.h",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Dialect/Linalg/Transforms/Vectorization.cpp",
+            "count": 5
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Linalg/TransformOps/LinalgTransformOps.td",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Dialect/Linalg/TransformOps/LinalgTransformOps.cpp",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:ir",
+        "assignments": 33,
+        "distinct_files": 64,
+        "file_pairs": 82,
+        "most_frequent_file": "llvm/lib/IR/Verifier.cpp",
+        "most_frequent_file_count": 6,
+        "top5_file_share_pct": 20.732,
+        "top5_files": [
+          {
+            "file": "llvm/lib/IR/Verifier.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/IR/AsmWriter.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Transforms/Utils/InlineFunction.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/IR/Attributes.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/IR/ConstantRange.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "LTO",
+        "assignments": 30,
+        "distinct_files": 52,
+        "file_pairs": 61,
+        "most_frequent_file": "llvm/lib/Transforms/IPO/FunctionImport.cpp",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 22.951,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/IPO/FunctionImport.cpp",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/LTO/LTO.cpp",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Passes/PassBuilderPipelines.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Analysis/ModuleSummaryAnalysis.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/include/llvm-c/lto.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:llvm",
+        "assignments": 30,
+        "distinct_files": 52,
+        "file_pairs": 68,
+        "most_frequent_file": "mlir/lib/Target/LLVMIR/ModuleTranslation.cpp",
+        "most_frequent_file_count": 5,
+        "top5_file_share_pct": 25.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Target/LLVMIR/ModuleTranslation.cpp",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp",
+            "count": 4
+          },
+          {
+            "file": "mlir/lib/Conversion/StandardToLLVM/StandardToLLVM.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Conversion/VectorToLLVM/ConvertVectorToLLVM.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Target/LLVMIR/ConvertFromLLVMIR.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "lld:COFF",
+        "assignments": 29,
+        "distinct_files": 30,
+        "file_pairs": 64,
+        "most_frequent_file": "lld/COFF/Driver.cpp",
+        "most_frequent_file_count": 11,
+        "top5_file_share_pct": 43.75,
+        "top5_files": [
+          {
+            "file": "lld/COFF/Driver.cpp",
+            "count": 11
+          },
+          {
+            "file": "lld/COFF/InputFiles.cpp",
+            "count": 7
+          },
+          {
+            "file": "lld/COFF/SymbolTable.cpp",
+            "count": 4
+          },
+          {
+            "file": "lld/COFF/DLL.cpp",
+            "count": 3
+          },
+          {
+            "file": "lld/MinGW/Options.td",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:tosa",
+        "assignments": 29,
+        "distinct_files": 20,
+        "file_pairs": 47,
+        "most_frequent_file": "mlir/lib/Dialect/Tosa/IR/TosaOps.cpp",
+        "most_frequent_file_count": 10,
+        "top5_file_share_pct": 65.957,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Tosa/IR/TosaOps.cpp",
+            "count": 10
+          },
+          {
+            "file": "mlir/lib/Dialect/Tosa/IR/TosaCanonicalizations.cpp",
+            "count": 8
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Tosa/IR/TosaOps.td",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Conversion/TosaToLinalg/TosaToLinalg.cpp",
+            "count": 4
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Tosa/IR/TosaTypesBase.td",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:core",
+        "assignments": 24,
+        "distinct_files": 59,
+        "file_pairs": 63,
+        "most_frequent_file": "llvm/lib/IR/Constants.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 14.286,
+        "top5_files": [
+          {
+            "file": "llvm/lib/IR/Constants.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/IR/Verifier.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/IR/ConstantRange.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/include/llvm/Analysis/CGSCCPassManager.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/IR/PassManager.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:GVN",
+        "assignments": 24,
+        "distinct_files": 11,
+        "file_pairs": 29,
+        "most_frequent_file": "llvm/lib/Transforms/Scalar/NewGVN.cpp",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 79.31,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Scalar/NewGVN.cpp",
+            "count": 9
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/GVN.cpp",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/Transforms/Utils/Local.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/GVNHoist.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/GVNSink.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:loongarch",
+        "assignments": 24,
+        "distinct_files": 29,
+        "file_pairs": 48,
+        "most_frequent_file": "llvm/lib/Target/LoongArch/LoongArchISelLowering.cpp",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 47.917,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/LoongArch/LoongArchISelLowering.cpp",
+            "count": 9
+          },
+          {
+            "file": "llvm/lib/Target/LoongArch/LoongArchInstrInfo.td",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/LoongArch/LoongArchISelLowering.h",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/LoongArch/LoongArchLASXInstrInfo.td",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/LoongArch/LoongArchLSXInstrInfo.td",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:asan",
+        "assignments": 20,
+        "distinct_files": 27,
+        "file_pairs": 35,
+        "most_frequent_file": "llvm/lib/Transforms/Instrumentation/AddressSanitizer.cpp",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 34.286,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Instrumentation/AddressSanitizer.cpp",
+            "count": 4
+          },
+          {
+            "file": "clang/include/clang/Driver/Options.td",
+            "count": 2
+          },
+          {
+            "file": "clang/lib/Driver/SanitizerArgs.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/include/llvm/Transforms/Instrumentation/AddressSanitizer.h",
+            "count": 2
+          },
+          {
+            "file": "compiler-rt/lib/sanitizer_common/sanitizer_common_interceptors.inc",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "flang:driver",
+        "assignments": 20,
+        "distinct_files": 54,
+        "file_pairs": 81,
+        "most_frequent_file": "clang/include/clang/Driver/Options.td",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 34.568,
+        "top5_files": [
+          {
+            "file": "clang/include/clang/Driver/Options.td",
+            "count": 9
+          },
+          {
+            "file": "flang/lib/Frontend/CompilerInvocation.cpp",
+            "count": 7
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/Flang.cpp",
+            "count": 6
+          },
+          {
+            "file": "flang/lib/Frontend/FrontendActions.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/CommonArgs.cpp",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:openmp",
+        "assignments": 19,
+        "distinct_files": 9,
+        "file_pairs": 22,
+        "most_frequent_file": "clang/lib/Sema/SemaOpenMP.cpp",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 81.818,
+        "top5_files": [
+          {
+            "file": "clang/lib/Sema/SemaOpenMP.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang/lib/CodeGen/CGStmtOpenMP.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang/lib/Parse/ParseOpenMP.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang/lib/CodeGen/CGOpenMPRuntime.cpp",
+            "count": 2
+          },
+          {
+            "file": "clang/lib/CodeGen/CodeGenFunction.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:NVPTX",
+        "assignments": 18,
+        "distinct_files": 30,
+        "file_pairs": 52,
+        "most_frequent_file": "llvm/lib/Target/NVPTX/NVPTXISelLowering.cpp",
+        "most_frequent_file_count": 7,
+        "top5_file_share_pct": 36.538,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/NVPTX/NVPTXISelLowering.cpp",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/Target/NVPTX/NVPTXISelDAGToDAG.cpp",
+            "count": 5
+          },
+          {
+            "file": "llvm/lib/Target/NVPTX/NVPTXInstrInfo.td",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/NVPTX/NVPTXAssignValidGlobalNames.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Target/NVPTX/NVPTX.h",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:X86 Scheduler Models",
+        "assignments": 17,
+        "distinct_files": 21,
+        "file_pairs": 41,
+        "most_frequent_file": "llvm/lib/Target/X86/X86SchedIceLake.td",
+        "most_frequent_file_count": 6,
+        "top5_file_share_pct": 53.659,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/X86/X86SchedIceLake.td",
+            "count": 6
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86SchedSkylakeClient.td",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86SchedSkylakeServer.td",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86ScheduleZnver1.td",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/X86/X86ScheduleZnver2.td",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:openmp",
+        "assignments": 17,
+        "distinct_files": 17,
+        "file_pairs": 35,
+        "most_frequent_file": "mlir/lib/Target/LLVMIR/Dialect/OpenMP/OpenMPToLLVMIRTranslation.cpp",
+        "most_frequent_file_count": 14,
+        "top5_file_share_pct": 65.714,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Target/LLVMIR/Dialect/OpenMP/OpenMPToLLVMIRTranslation.cpp",
+            "count": 14
+          },
+          {
+            "file": "llvm/lib/Frontend/OpenMP/OMPIRBuilder.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/OpenMP/OpenMPOps.td",
+            "count": 3
+          },
+          {
+            "file": "llvm/include/llvm/Frontend/OpenMP/OMPIRBuilder.h",
+            "count": 2
+          },
+          {
+            "file": "flang/lib/Lower/OpenMP/ClauseProcessor.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:m68k",
+        "assignments": 16,
+        "distinct_files": 62,
+        "file_pairs": 77,
+        "most_frequent_file": "llvm/lib/Target/M68k/M68kISelDAGToDAG.cpp",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 19.481,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/M68k/M68kISelDAGToDAG.cpp",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/M68k/M68kISelLowering.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/M68k/M68kISelLowering.h",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/M68k/M68kInstrInfo.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Target/M68k/M68kInstrAtomics.td",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:tensor",
+        "assignments": 16,
+        "distinct_files": 22,
+        "file_pairs": 32,
+        "most_frequent_file": "mlir/lib/Dialect/Tensor/IR/TensorOps.cpp",
+        "most_frequent_file_count": 8,
+        "top5_file_share_pct": 46.875,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Tensor/IR/TensorOps.cpp",
+            "count": 8
+          },
+          {
+            "file": "mlir/lib/Dialect/MemRef/IR/MemRefOps.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Utils/StaticValueUtils.h",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/Utils/StaticValueUtils.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Conversion/ArithToSPIRV/ArithToSPIRV.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:vector",
+        "assignments": 16,
+        "distinct_files": 12,
+        "file_pairs": 20,
+        "most_frequent_file": "mlir/lib/Dialect/Vector/IR/VectorOps.cpp",
+        "most_frequent_file_count": 8,
+        "top5_file_share_pct": 65.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Vector/IR/VectorOps.cpp",
+            "count": 8
+          },
+          {
+            "file": "mlir/lib/Dialect/Vector/Transforms/VectorUnroll.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Conversion/VectorToSCF/VectorToSCF.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/MemRef/IR/MemRefOps.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/Vector/Transforms/VectorDropLeadUnitDim.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "lld:wasm",
+        "assignments": 15,
+        "distinct_files": 13,
+        "file_pairs": 28,
+        "most_frequent_file": "lld/wasm/Driver.cpp",
+        "most_frequent_file_count": 5,
+        "top5_file_share_pct": 60.714,
+        "top5_files": [
+          {
+            "file": "lld/wasm/Driver.cpp",
+            "count": 5
+          },
+          {
+            "file": "lld/wasm/Writer.cpp",
+            "count": 4
+          },
+          {
+            "file": "lld/wasm/SymbolTable.cpp",
+            "count": 3
+          },
+          {
+            "file": "lld/wasm/Options.td",
+            "count": 3
+          },
+          {
+            "file": "lld/wasm/InputFiles.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:bytecode",
+        "assignments": 14,
+        "distinct_files": 22,
+        "file_pairs": 48,
+        "most_frequent_file": "clang/lib/AST/ByteCode/Interp.h",
+        "most_frequent_file_count": 7,
+        "top5_file_share_pct": 47.917,
+        "top5_files": [
+          {
+            "file": "clang/lib/AST/ByteCode/Interp.h",
+            "count": 7
+          },
+          {
+            "file": "clang/lib/AST/ByteCode/Compiler.cpp",
+            "count": 5
+          },
+          {
+            "file": "clang/lib/AST/ByteCode/Interp.cpp",
+            "count": 5
+          },
+          {
+            "file": "clang/lib/AST/ByteCode/Compiler.h",
+            "count": 3
+          },
+          {
+            "file": "clang/lib/AST/ByteCode/EvalEmitter.cpp",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang-format",
+        "assignments": 13,
+        "distinct_files": 19,
+        "file_pairs": 26,
+        "most_frequent_file": "clang/tools/clang-format/ClangFormat.cpp",
+        "most_frequent_file_count": 8,
+        "top5_file_share_pct": 46.154,
+        "top5_files": [
+          {
+            "file": "clang/tools/clang-format/ClangFormat.cpp",
+            "count": 8
+          },
+          {
+            "file": "clang/include/clang/Format/Format.h",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Format/Format.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Format/UnwrappedLineFormatter.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/scudo/standalone/allocator_common.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:ubsan",
+        "assignments": 13,
+        "distinct_files": 25,
+        "file_pairs": 31,
+        "most_frequent_file": "clang/lib/CodeGen/CodeGenFunction.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 35.484,
+        "top5_files": [
+          {
+            "file": "clang/lib/CodeGen/CodeGenFunction.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang/lib/CodeGen/CGExpr.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang/lib/Driver/SanitizerArgs.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/CodeGen/AsmPrinter/AsmPrinter.cpp",
+            "count": 2
+          },
+          {
+            "file": "clang/lib/CodeGen/CodeGenFunction.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:Sparc",
+        "assignments": 12,
+        "distinct_files": 13,
+        "file_pairs": 21,
+        "most_frequent_file": "llvm/lib/Target/Sparc/SparcISelLowering.cpp",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 61.905,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/Sparc/SparcISelLowering.cpp",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/Sparc/SparcInstrInfo.td",
+            "count": 4
+          },
+          {
+            "file": "llvm/lib/Target/Sparc/SparcISelLowering.h",
+            "count": 2
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/Clang.cpp",
+            "count": 2
+          },
+          {
+            "file": "clang/lib/Basic/Targets/OSTargets.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:openmpirbuilder",
+        "assignments": 12,
+        "distinct_files": 8,
+        "file_pairs": 28,
+        "most_frequent_file": "llvm/lib/Frontend/OpenMP/OMPIRBuilder.cpp",
+        "most_frequent_file_count": 11,
+        "top5_file_share_pct": 89.286,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Frontend/OpenMP/OMPIRBuilder.cpp",
+            "count": 11
+          },
+          {
+            "file": "mlir/lib/Target/LLVMIR/Dialect/OpenMP/OpenMPToLLVMIRTranslation.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/include/llvm/Frontend/OpenMP/OMPIRBuilder.h",
+            "count": 4
+          },
+          {
+            "file": "llvm/include/llvm/Frontend/Atomic/Atomic.h",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Frontend/Atomic/Atomic.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:sparse",
+        "assignments": 11,
+        "distinct_files": 23,
+        "file_pairs": 24,
+        "most_frequent_file": "mlir/include/mlir/Dialect/SparseTensor/Pipelines/Passes.h",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 25.0,
+        "top5_files": [
+          {
+            "file": "mlir/include/mlir/Dialect/SparseTensor/Pipelines/Passes.h",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/SparseTensor/Transforms/SparseTensorConversion.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/ExecutionEngine/SparseTensorUtils.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/SparseTensor/Pipelines/SparseTensorPipelines.cpp",
+            "count": 1
+          },
+          {
+            "file": "utils/bazel/llvm-project-overlay/mlir/BUILD.bazel",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:memref",
+        "assignments": 11,
+        "distinct_files": 14,
+        "file_pairs": 18,
+        "most_frequent_file": "mlir/lib/Conversion/MemRefToLLVM/MemRefToLLVM.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 50.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Conversion/MemRefToLLVM/MemRefToLLVM.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Conversion/MemRefToSPIRV/MemRefToSPIRV.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/MemRef/IR/MemRefOps.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/SPIRV/Transforms/SPIRVConversion.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Conversion/MemRefToLLVM/AllocLikeConversion.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:arith",
+        "assignments": 11,
+        "distinct_files": 19,
+        "file_pairs": 25,
+        "most_frequent_file": "mlir/lib/Dialect/Arith/IR/ArithOps.cpp",
+        "most_frequent_file_count": 5,
+        "top5_file_share_pct": 44.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Arith/IR/ArithOps.cpp",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Dialect/Arith/IR/ArithCanonicalization.td",
+            "count": 2
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Arith/IR/ArithOps.td",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/Arith/Transforms/EmulateWideInt.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Conversion/ArithToSPIRV/ArithToSPIRV.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clangd",
+        "assignments": 10,
+        "distinct_files": 19,
+        "file_pairs": 25,
+        "most_frequent_file": "clang/lib/Sema/SemaCodeComplete.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 44.0,
+        "top5_files": [
+          {
+            "file": "clang/lib/Sema/SemaCodeComplete.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang-tools-extra/clangd/ClangdLSPServer.cpp",
+            "count": 2
+          },
+          {
+            "file": "clang-tools-extra/clangd/ClangdLSPServer.h",
+            "count": 2
+          },
+          {
+            "file": "clang-tools-extra/clangd/Protocol.cpp",
+            "count": 2
+          },
+          {
+            "file": "clang-tools-extra/clangd/Protocol.h",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "flang:runtime",
+        "assignments": 10,
+        "distinct_files": 64,
+        "file_pairs": 76,
+        "most_frequent_file": "flang/lib/Lower/Bridge.cpp",
+        "most_frequent_file_count": 4,
+        "top5_file_share_pct": 18.421,
+        "top5_files": [
+          {
+            "file": "flang/lib/Lower/Bridge.cpp",
+            "count": 4
+          },
+          {
+            "file": "flang-rt/include/flang-rt/runtime/type-info.h",
+            "count": 3
+          },
+          {
+            "file": "flang/lib/Semantics/runtime-type-info.cpp",
+            "count": 3
+          },
+          {
+            "file": "flang/lib/Lower/OpenMP/DataSharingProcessor.cpp",
+            "count": 2
+          },
+          {
+            "file": "flang-rt/lib/runtime/derived.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:temporal-safety",
+        "assignments": 10,
+        "distinct_files": 12,
+        "file_pairs": 20,
+        "most_frequent_file": "clang/lib/Sema/CheckExprLifetime.cpp",
+        "most_frequent_file_count": 9,
+        "top5_file_share_pct": 65.0,
+        "top5_files": [
+          {
+            "file": "clang/lib/Sema/CheckExprLifetime.cpp",
+            "count": 9
+          },
+          {
+            "file": "clang/lib/Sema/SemaDecl.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang/include/clang/Basic/DiagnosticSemaKinds.td",
+            "count": 1
+          },
+          {
+            "file": "clang/include/clang/AST/Decl.h",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Sema/SemaStmt.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:support",
+        "assignments": 9,
+        "distinct_files": 21,
+        "file_pairs": 21,
+        "most_frequent_file": "llvm/lib/Support/YAMLParser.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 23.81,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Support/YAMLParser.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/Support/raw_ostream.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/Support/CommandLine.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Support/FileUtilities.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/tools/llvm-cfi-verify/llvm-cfi-verify.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:regalloc",
+        "assignments": 9,
+        "distinct_files": 8,
+        "file_pairs": 11,
+        "most_frequent_file": "llvm/lib/CodeGen/RegisterCoalescer.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 72.727,
+        "top5_files": [
+          {
+            "file": "llvm/lib/CodeGen/RegisterCoalescer.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/CodeGen/RegAllocGreedy.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/CodeGen/RegAllocFast.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Target/RISCV/RISCVInsertVSETVLI.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/CodeGen/LiveRegMatrix.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:gpu",
+        "assignments": 9,
+        "distinct_files": 21,
+        "file_pairs": 24,
+        "most_frequent_file": "mlir/include/mlir/InitAllPasses.h",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 33.333,
+        "top5_files": [
+          {
+            "file": "mlir/include/mlir/InitAllPasses.h",
+            "count": 2
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/GPU/IR/GPUOps.td",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/GPU/IR/GPUDialect.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/include/mlir/Transforms/LoopUtils.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Transforms/Passes.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:tooling",
+        "assignments": 9,
+        "distinct_files": 23,
+        "file_pairs": 25,
+        "most_frequent_file": "clang/lib/ExtractAPI/DeclarationFragments.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 28.0,
+        "top5_files": [
+          {
+            "file": "clang/lib/ExtractAPI/DeclarationFragments.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang/include/clang/Tooling/DependencyScanning/DependencyScanningService.h",
+            "count": 1
+          },
+          {
+            "file": "clang/include/clang/Tooling/DependencyScanning/DependencyScanningTool.h",
+            "count": 1
+          },
+          {
+            "file": "clang/include/clang/Tooling/DependencyScanning/DependencyScanningWorker.h",
+            "count": 1
+          },
+          {
+            "file": "clang/include/clang/Tooling/DependencyScanning/ModuleDepCollector.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "PGO",
+        "assignments": 9,
+        "distinct_files": 24,
+        "file_pairs": 26,
+        "most_frequent_file": "llvm/lib/Transforms/Instrumentation/PGOInstrumentation.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 26.923,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Instrumentation/PGOInstrumentation.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/Transforms/Instrumentation/InstrProfiling.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/IR/Intrinsics.td",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/Scalar/LowerExpectIntrinsic.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/Utils/CallPromotionUtils.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:bufferization",
+        "assignments": 9,
+        "distinct_files": 7,
+        "file_pairs": 11,
+        "most_frequent_file": "mlir/lib/Dialect/Bufferization/Transforms/OwnershipBasedBufferDeallocation.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 81.818,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Bufferization/Transforms/OwnershipBasedBufferDeallocation.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Dialect/Bufferization/IR/BufferizationOps.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Dialect/SCF/Transforms/BufferizableOpInterfaceImpl.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Bufferization/Pipelines/Passes.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/Bufferization/Transforms/OneShotAnalysis.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:scf",
+        "assignments": 9,
+        "distinct_files": 13,
+        "file_pairs": 15,
+        "most_frequent_file": "mlir/lib/Dialect/SCF/Transforms/BufferizableOpInterfaceImpl.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 46.667,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/SCF/Transforms/BufferizableOpInterfaceImpl.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/SCF/Transforms/LoopPipelining.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/SCF/Transforms/Passes.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/SCF/Transforms/Passes.td",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/SCF/Transforms/ParallelLoopCollapsing.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:bitcode",
+        "assignments": 8,
+        "distinct_files": 26,
+        "file_pairs": 38,
+        "most_frequent_file": "llvm/lib/Bitcode/Reader/BitcodeReader.cpp",
+        "most_frequent_file_count": 7,
+        "top5_file_share_pct": 44.737,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Bitcode/Reader/BitcodeReader.cpp",
+            "count": 7
+          },
+          {
+            "file": "llvm/lib/Bitcode/Writer/ValueEnumerator.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/tools/verify-uselistorder/verify-uselistorder.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/lib/IR/AsmWriter.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Bitcode/Writer/BitcodeWriter.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:builtins",
+        "assignments": 7,
+        "distinct_files": 11,
+        "file_pairs": 13,
+        "most_frequent_file": "llvm/include/llvm/IR/RuntimeLibcalls.def",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 53.846,
+        "top5_files": [
+          {
+            "file": "llvm/include/llvm/IR/RuntimeLibcalls.def",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/CodeGen/TargetLoweringBase.cpp",
+            "count": 2
+          },
+          {
+            "file": "compiler-rt/lib/dfsan/dfsan_custom.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/builtins/trampoline_setup.c",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Target/AArch64/AArch64ISelLowering.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:asmparser",
+        "assignments": 7,
+        "distinct_files": 26,
+        "file_pairs": 29,
+        "most_frequent_file": "llvm/lib/AsmParser/LLParser.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 27.586,
+        "top5_files": [
+          {
+            "file": "llvm/lib/AsmParser/LLParser.cpp",
+            "count": 3
+          },
+          {
+            "file": "llvm/include/llvm/AsmParser/LLParser.h",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Target/ARM/AsmParser/ARMAsmParser.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/IR/Constants.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/IR/Use.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:BPF",
+        "assignments": 7,
+        "distinct_files": 11,
+        "file_pairs": 13,
+        "most_frequent_file": "llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 53.846,
+        "top5_files": [
+          {
+            "file": "llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Target/BPF/BTFDebug.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/Target/BPF/BPFAdjustOpt.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/AMDGPUISelLowering.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Target/AMDGPU/AMDGPUISelLowering.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:python",
+        "assignments": 7,
+        "distinct_files": 46,
+        "file_pairs": 52,
+        "most_frequent_file": "mlir/lib/Bindings/Python/IRCore.cpp",
+        "most_frequent_file_count": 5,
+        "top5_file_share_pct": 21.154,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Bindings/Python/IRCore.cpp",
+            "count": 5
+          },
+          {
+            "file": "mlir/lib/Bindings/Python/IRModule.h",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Bindings/Python/IRAttributes.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Bindings/Python/Globals.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Bindings/Python/IRModule.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:analysis",
+        "assignments": 7,
+        "distinct_files": 7,
+        "file_pairs": 7,
+        "most_frequent_file": "llvm/include/llvm/IR/PatternMatch.h",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 71.429,
+        "top5_files": [
+          {
+            "file": "llvm/include/llvm/IR/PatternMatch.h",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Analysis/ThreadSafetyCommon.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang/include/clang/Analysis/Analyses/ExprMutationAnalyzer.h",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Analysis/Consumed.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Analysis/CFG.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm::vectorcombine",
+        "assignments": 6,
+        "distinct_files": 3,
+        "file_pairs": 8,
+        "most_frequent_file": "llvm/lib/Transforms/Vectorize/VectorCombine.cpp",
+        "most_frequent_file_count": 6,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Vectorize/VectorCombine.cpp",
+            "count": 6
+          },
+          {
+            "file": "llvm/include/llvm/Transforms/Utils/LoopUtils.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/Utils/LoopUtils.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:openacc",
+        "assignments": 6,
+        "distinct_files": 5,
+        "file_pairs": 7,
+        "most_frequent_file": "clang/lib/Sema/SemaOpenACCClause.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "clang/lib/Sema/SemaOpenACCClause.cpp",
+            "count": 2
+          },
+          {
+            "file": "clang/lib/Sema/SemaOpenACC.cpp",
+            "count": 2
+          },
+          {
+            "file": "clang/include/clang/Basic/DiagnosticParseKinds.td",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Parse/ParseOpenACC.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Sema/JumpDiagnostics.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:transform_dialect",
+        "assignments": 5,
+        "distinct_files": 7,
+        "file_pairs": 8,
+        "most_frequent_file": "mlir/lib/Dialect/Transform/IR/TransformOps.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 75.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Transform/IR/TransformOps.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Transform/Transforms/TransformInterpreterUtils.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/Transform/Transforms/TransformInterpreterPassBase.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/Transform/Transforms/TransformInterpreterUtils.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Transform/IR/TransformInterfaces.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:tysan",
+        "assignments": 5,
+        "distinct_files": 4,
+        "file_pairs": 6,
+        "most_frequent_file": "compiler-rt/lib/tysan/tysan.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "compiler-rt/lib/tysan/tysan.cpp",
+            "count": 3
+          },
+          {
+            "file": "clang/lib/CodeGen/SanitizerMetadata.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/tysan/tysan_flags.inc",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/Instrumentation/TypeSanitizer.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:tsan",
+        "assignments": 4,
+        "distinct_files": 8,
+        "file_pairs": 10,
+        "most_frequent_file": "compiler-rt/lib/tsan/rtl/tsan_interceptors_posix.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 70.0,
+        "top5_files": [
+          {
+            "file": "compiler-rt/lib/tsan/rtl/tsan_interceptors_posix.cpp",
+            "count": 3
+          },
+          {
+            "file": "compiler-rt/lib/tsan/rtl/tsan_fd.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/tsan/rtl/tsan_fd.h",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/tsan/rtl/tsan_report.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/tsan/rtl/tsan_report.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:vectorops",
+        "assignments": 4,
+        "distinct_files": 3,
+        "file_pairs": 4,
+        "most_frequent_file": "mlir/lib/Conversion/VectorToLLVM/ConvertVectorToLLVM.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Conversion/VectorToLLVM/ConvertVectorToLLVM.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Dialect/Vector/IR/VectorOps.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/Vector/Transforms/VectorTransforms.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "flang:fir-hlfir",
+        "assignments": 4,
+        "distinct_files": 15,
+        "file_pairs": 15,
+        "most_frequent_file": "flang/lib/Lower/Support/Utils.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 33.333,
+        "top5_files": [
+          {
+            "file": "flang/lib/Lower/Support/Utils.cpp",
+            "count": 1
+          },
+          {
+            "file": "flang/include/flang/Optimizer/Builder/FIRBuilder.h",
+            "count": 1
+          },
+          {
+            "file": "flang/include/flang/Optimizer/Builder/LowLevelIntrinsics.h",
+            "count": 1
+          },
+          {
+            "file": "flang/include/flang/Optimizer/Support/DataLayout.h",
+            "count": 1
+          },
+          {
+            "file": "flang/lib/Lower/Bridge.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:math",
+        "assignments": 4,
+        "distinct_files": 3,
+        "file_pairs": 5,
+        "most_frequent_file": "mlir/lib/Dialect/Math/Transforms/ExpandPatterns.cpp",
+        "most_frequent_file_count": 3,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Math/Transforms/ExpandPatterns.cpp",
+            "count": 3
+          },
+          {
+            "file": "mlir/lib/Conversion/MathToFuncs/MathToFuncs.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Math/Transforms/Passes.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "flang:build",
+        "assignments": 3,
+        "distinct_files": 9,
+        "file_pairs": 9,
+        "most_frequent_file": "llvm/lib/Passes/PassBuilder.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 55.556,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Passes/PassBuilder.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/IPO/PassManagerBuilder.cpp",
+            "count": 1
+          },
+          {
+            "file": "flang/include/flang/Semantics/symbol.h",
+            "count": 1
+          },
+          {
+            "file": "flang/lib/Semantics/check-declarations.cpp",
+            "count": 1
+          },
+          {
+            "file": "flang/lib/Semantics/mod-file.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:msan",
+        "assignments": 3,
+        "distinct_files": 6,
+        "file_pairs": 7,
+        "most_frequent_file": "llvm/lib/Transforms/Instrumentation/MemorySanitizer.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 85.714,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Instrumentation/MemorySanitizer.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/include/llvm/IR/InstVisitor.h",
+            "count": 1
+          },
+          {
+            "file": "clang/lib/Driver/ToolChains/CommonArgs.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/msan/msan_interceptors.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/sanitizer_common/sanitizer_common_interceptors.inc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:emitc",
+        "assignments": 3,
+        "distinct_files": 2,
+        "file_pairs": 3,
+        "most_frequent_file": "mlir/lib/Target/Cpp/TranslateToCpp.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Target/Cpp/TranslateToCpp.cpp",
+            "count": 2
+          },
+          {
+            "file": "mlir/lib/Conversion/MemRefToEmitC/MemRefToEmitCPass.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:as-a-library",
+        "assignments": 2,
+        "distinct_files": 48,
+        "file_pairs": 48,
+        "most_frequent_file": "clang/tools/libclang/CIndex.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 10.417,
+        "top5_files": [
+          {
+            "file": "clang/tools/libclang/CIndex.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang-tools-extra/clang-change-namespace/ChangeNamespace.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang-tools-extra/clang-include-fixer/find-all-symbols/FindAllSymbols.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang-tools-extra/clang-tidy/bugprone/SizeofExpressionCheck.cpp",
+            "count": 1
+          },
+          {
+            "file": "clang-tools-extra/clang-tidy/bugprone/SmartPtrArrayMismatchCheck.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "openmp:libomptarget",
+        "assignments": 2,
+        "distinct_files": 3,
+        "file_pairs": 3,
+        "most_frequent_file": "llvm/lib/Transforms/IPO/AttributorAttributes.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/IPO/AttributorAttributes.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/IPO/OpenMPOpt.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Frontend/Offloading/OffloadWrapper.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:nvgpu",
+        "assignments": 2,
+        "distinct_files": 3,
+        "file_pairs": 3,
+        "most_frequent_file": "mlir/include/mlir/Dialect/LLVMIR/NVVMOps.td",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/include/mlir/Dialect/LLVMIR/NVVMOps.td",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Conversion/NVGPUToNVVM/NVGPUToNVVM.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/lib/Dialect/NVGPU/Transforms/OptimizeSharedMemory.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:hwasan",
+        "assignments": 2,
+        "distinct_files": 3,
+        "file_pairs": 4,
+        "most_frequent_file": "llvm/lib/Transforms/Instrumentation/HWAddressSanitizer.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/Instrumentation/HWAddressSanitizer.cpp",
+            "count": 2
+          },
+          {
+            "file": "llvm/lib/IR/DebugInfo.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/Utils/MemoryTaggingSupport.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm::Attributor",
+        "assignments": 2,
+        "distinct_files": 1,
+        "file_pairs": 2,
+        "most_frequent_file": "llvm/lib/Transforms/IPO/AttributorAttributes.cpp",
+        "most_frequent_file_count": 2,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Transforms/IPO/AttributorAttributes.cpp",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:cfi",
+        "assignments": 2,
+        "distinct_files": 5,
+        "file_pairs": 5,
+        "most_frequent_file": "llvm/lib/Passes/PassBuilderPipelines.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Passes/PassBuilderPipelines.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm/LTO/LTO.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/LTO/LTO.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/IPO/LowerTypeTests.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/Transforms/IPO/ThinLTOBitcodeWriter.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "llvm:as-a-library",
+        "assignments": 2,
+        "distinct_files": 6,
+        "file_pairs": 6,
+        "most_frequent_file": "llvm/include/llvm-c/DebugInfo.h",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 83.333,
+        "top5_files": [
+          {
+            "file": "llvm/include/llvm-c/DebugInfo.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/IR/DebugInfo.cpp",
+            "count": 1
+          },
+          {
+            "file": "llvm/tools/llvm-c-test/debuginfo.c",
+            "count": 1
+          },
+          {
+            "file": "llvm/include/llvm-c/Core.h",
+            "count": 1
+          },
+          {
+            "file": "llvm/lib/IR/Core.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:mesh",
+        "assignments": 2,
+        "distinct_files": 2,
+        "file_pairs": 2,
+        "most_frequent_file": "mlir/lib/Dialect/Mesh/Transforms/ShardingPropagation.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Mesh/Transforms/ShardingPropagation.cpp",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/Mesh/Transforms/Simplifications.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:ods",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "mlir/tools/mlir-tblgen/OpInterfacesGen.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/tools/mlir-tblgen/OpInterfacesGen.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "backend:VE",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "llvm/lib/Target/VE/VVPISelLowering.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "llvm/lib/Target/VE/VVPISelLowering.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:PCH",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "clang/lib/Serialization/ASTReaderDecl.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "clang/lib/Serialization/ASTReaderDecl.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:func",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "mlir/lib/Dialect/Func/Transforms/DuplicateFunctionElimination.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Func/Transforms/DuplicateFunctionElimination.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:nsan",
+        "assignments": 1,
+        "distinct_files": 2,
+        "file_pairs": 2,
+        "most_frequent_file": "compiler-rt/lib/nsan/nsan.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "compiler-rt/lib/nsan/nsan.cpp",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/nsan/nsan_flags.inc",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:amx",
+        "assignments": 1,
+        "distinct_files": 11,
+        "file_pairs": 11,
+        "most_frequent_file": "mlir/include/mlir/Dialect/AMX/AMX.td",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 45.455,
+        "top5_files": [
+          {
+            "file": "mlir/include/mlir/Dialect/AMX/AMX.td",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/AMX/AMXDialect.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/AMX/Transforms.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/LLVMIR/LLVMTypes.td",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/InitAllExtensions.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "compiler-rt:sanitizer",
+        "assignments": 1,
+        "distinct_files": 2,
+        "file_pairs": 2,
+        "most_frequent_file": "compiler-rt/lib/sanitizer_common/sanitizer_common_interceptors.inc",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "compiler-rt/lib/sanitizer_common/sanitizer_common_interceptors.inc",
+            "count": 1
+          },
+          {
+            "file": "compiler-rt/lib/sanitizer_common/sanitizer_platform_interceptors.h",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "openmp:libomp",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "openmp/runtime/src/kmp_affinity.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "openmp/runtime/src/kmp_affinity.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:openacc",
+        "assignments": 1,
+        "distinct_files": 3,
+        "file_pairs": 3,
+        "most_frequent_file": "flang/lib/Lower/DirectivesCommon.h",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "flang/lib/Lower/DirectivesCommon.h",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/OpenACC/OpenACCOps.td",
+            "count": 1
+          },
+          {
+            "file": "mlir/include/mlir/Dialect/OpenMP/OpenMPOps.td",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:sme",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "mlir/lib/Dialect/ArmSME/Transforms/VectorLegalization.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/ArmSME/Transforms/VectorLegalization.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "mlir:shape",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "mlir/lib/Dialect/Shape/IR/Shape.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "mlir/lib/Dialect/Shape/IR/Shape.cpp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "compiler": "llvm",
+        "component": "clang:HLSL:SPIRV",
+        "assignments": 1,
+        "distinct_files": 1,
+        "file_pairs": 1,
+        "most_frequent_file": "clang/lib/CodeGen/Targets/SPIR.cpp",
+        "most_frequent_file_count": 1,
+        "top5_file_share_pct": 100.0,
+        "top5_files": [
+          {
+            "file": "clang/lib/CodeGen/Targets/SPIR.cpp",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  }
+}

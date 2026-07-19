@@ -1,0 +1,7 @@
+category,count,pct_over_total,pct_over_classified
+Crash,8650,36.79,51.89
+Correctness,1754,7.46,10.52
+Miscompilation,2784,11.84,16.70
+Diagnostic,1594,6.78,9.56
+Misoptimization,1887,8.03,11.32
+Uncategorized,6840,29.10,

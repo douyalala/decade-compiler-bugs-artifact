@@ -1,0 +1,5 @@
+compiler,partition,partition_n,correctness_n,classified_n,share_of_classified_pct,correctness_share_pct
+GCC,scope,6937,1667,16669,41.616174,24.030561
+GCC,outside_scope,9732,87,16669,58.383826,0.893958
+LLVM,scope,956,125,5866,16.297307,13.075314
+LLVM,outside_scope,4910,83,5866,83.702693,1.690428

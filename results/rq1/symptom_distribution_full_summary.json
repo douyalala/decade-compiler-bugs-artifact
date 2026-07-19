@@ -1,0 +1,132 @@
+{
+  "GCC": {
+    "total_n": 23509,
+    "classified_n": 16669,
+    "uncategorized_n": 6840,
+    "coverage_pct": 70.9047598791952,
+    "overall_rows": [
+      {
+        "category": "Crash",
+        "count": 8650,
+        "pct_over_total": 36.7944191586201
+      },
+      {
+        "category": "Correctness",
+        "count": 1754,
+        "pct_over_total": 7.460972393551406
+      },
+      {
+        "category": "Miscompilation",
+        "count": 2784,
+        "pct_over_total": 11.84227317197669
+      },
+      {
+        "category": "Diagnostic",
+        "count": 1594,
+        "pct_over_total": 6.780381981368837
+      },
+      {
+        "category": "Misoptimization",
+        "count": 1887,
+        "pct_over_total": 8.026713173678166
+      },
+      {
+        "category": "Uncategorized",
+        "count": 6840,
+        "pct_over_total": 29.0952401208048
+      }
+    ],
+    "classified_rows": [
+      {
+        "category": "Crash",
+        "count": 8650,
+        "pct_over_classified": 51.89273501709761
+      },
+      {
+        "category": "Correctness",
+        "count": 1754,
+        "pct_over_classified": 10.522526846241526
+      },
+      {
+        "category": "Miscompilation",
+        "count": 2784,
+        "pct_over_classified": 16.701661767352572
+      },
+      {
+        "category": "Diagnostic",
+        "count": 1594,
+        "pct_over_classified": 9.56266122742816
+      },
+      {
+        "category": "Misoptimization",
+        "count": 1887,
+        "pct_over_classified": 11.320415141880137
+      }
+    ]
+  },
+  "LLVM": {
+    "total_n": 15447,
+    "classified_n": 5866,
+    "uncategorized_n": 9581,
+    "coverage_pct": 37.975011329060656,
+    "overall_rows": [
+      {
+        "category": "Crash",
+        "count": 3310,
+        "pct_over_total": 21.428109017932286
+      },
+      {
+        "category": "Correctness",
+        "count": 208,
+        "pct_over_total": 1.3465397811872855
+      },
+      {
+        "category": "Miscompilation",
+        "count": 952,
+        "pct_over_total": 6.163008998511038
+      },
+      {
+        "category": "Diagnostic",
+        "count": 669,
+        "pct_over_total": 4.330938046222568
+      },
+      {
+        "category": "Misoptimization",
+        "count": 727,
+        "pct_over_total": 4.706415485207484
+      },
+      {
+        "category": "Uncategorized",
+        "count": 9581,
+        "pct_over_total": 62.024988670939344
+      }
+    ],
+    "classified_rows": [
+      {
+        "category": "Crash",
+        "count": 3310,
+        "pct_over_classified": 56.42686668939652
+      },
+      {
+        "category": "Correctness",
+        "count": 208,
+        "pct_over_classified": 3.5458574838049777
+      },
+      {
+        "category": "Miscompilation",
+        "count": 952,
+        "pct_over_classified": 16.2291169451074
+      },
+      {
+        "category": "Diagnostic",
+        "count": 669,
+        "pct_over_classified": 11.404705080122742
+      },
+      {
+        "category": "Misoptimization",
+        "count": 727,
+        "pct_over_classified": 12.39345380156836
+      }
+    ]
+  }
+}

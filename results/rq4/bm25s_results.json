@@ -1,0 +1,976 @@
+{
+  "protocol": "strict leakage-free BM25s report/fingerprint retrieval with file-level component fusion",
+  "params": {
+    "temporal_test_split": "created_at >= 2025-01-01",
+    "validation_split": "2024-01-01 <= created_at < 2025-01-01 inside the training pool",
+    "top_neighbors": 10,
+    "component_inference": "all positive report scores over training metadata assignments",
+    "component_file_distribution": "all eligible training fix files conditioned on metadata assignments",
+    "multi_component_unit": "one (bug, metadata-component) assignment",
+    "struct_grid": [
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "prior_grid": [
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ]
+  },
+  "leakage_guard": {
+    "gcc_query_fields": [
+      "problem_statement_after_strict_sanitization"
+    ],
+    "llvm_query_fields": [
+      "problem_statement_after_strict_sanitization",
+      "initial_issue_body_after_strict_sanitization"
+    ],
+    "forbidden_query_fields": [
+      "test_patch",
+      "test_path",
+      "fix_patch",
+      "fix_files",
+      "keywords",
+      "labels",
+      "priority",
+      "tracker_component"
+    ],
+    "sanitizer_removed": [
+      "unified_diff_blocks",
+      "repo_test_paths",
+      "SUITE_path_tokens"
+    ],
+    "component_prior": "Component probabilities use all positive report-channel BM25 scores and the metadata components of matched training bugs. Component-to-file frequencies use their eligible fix files. Multiple LLVM components remain separate assignments, and the held-out query bug's component metadata is never read.",
+    "report_struct": "Structured tokens are extracted from sanitized report text with empty component, keywords, and labels."
+  },
+  "tuning": {
+    "selected": {
+      "alpha": 1.5,
+      "beta": 0.25,
+      "macro_File@5": 0.38935516242683055,
+      "per_compiler": {
+        "gcc": {
+          "File@1": 0.27041499330655955,
+          "File@5": 0.47925033467202144,
+          "File@10": 0.5475234270414994
+        },
+        "llvm": {
+          "File@1": 0.14727540500736377,
+          "File@5": 0.29945999018163966,
+          "File@10": 0.3696612665684831
+        }
+      }
+    },
+    "trials": [
+      {
+        "alpha": 0.25,
+        "beta": 0.05,
+        "macro_File@5": 0.347765140089075,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.23427041499330656,
+            "File@5": 0.41767068273092367,
+            "File@10": 0.4966532797858099
+          },
+          "llvm": {
+            "File@1": 0.12665684830633284,
+            "File@5": 0.2778595974472263,
+            "File@10": 0.34609720176730485
+          }
+        }
+      },
+      {
+        "alpha": 0.25,
+        "beta": 0.1,
+        "macro_File@5": 0.3571586296092568,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.23427041499330656,
+            "File@5": 0.43105756358768405,
+            "File@10": 0.5020080321285141
+          },
+          "llvm": {
+            "File@1": 0.12714776632302405,
+            "File@5": 0.28325969563082964,
+            "File@10": 0.3490427098674521
+          }
+        }
+      },
+      {
+        "alpha": 0.25,
+        "beta": 0.25,
+        "macro_File@5": 0.3553960564890884,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.23828647925033467,
+            "File@5": 0.42704149933065594,
+            "File@10": 0.5087014725568942
+          },
+          "llvm": {
+            "File@1": 0.12812960235640647,
+            "File@5": 0.28375061364752086,
+            "File@10": 0.35198821796759944
+          }
+        }
+      },
+      {
+        "alpha": 0.25,
+        "beta": 0.5,
+        "macro_File@5": 0.35191527031050074,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.23694779116465864,
+            "File@5": 0.42302543507362783,
+            "File@10": 0.5073627844712182
+          },
+          "llvm": {
+            "File@1": 0.12567501227295041,
+            "File@5": 0.2808051055473736,
+            "File@10": 0.3544428080510555
+          }
+        }
+      },
+      {
+        "alpha": 0.25,
+        "beta": 1.0,
+        "macro_File@5": 0.3373898145355107,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.20615796519410978,
+            "File@5": 0.4042838018741633,
+            "File@10": 0.49531459170013387
+          },
+          "llvm": {
+            "File@1": 0.13156602847324497,
+            "File@5": 0.2704958271968581,
+            "File@10": 0.35247913598429065
+          }
+        }
+      },
+      {
+        "alpha": 0.25,
+        "beta": 2.0,
+        "macro_File@5": 0.31614824541169095,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.08165997322623829,
+            "File@5": 0.37751004016064255,
+            "File@10": 0.4779116465863454
+          },
+          "llvm": {
+            "File@1": 0.07118311242022582,
+            "File@5": 0.2547864506627393,
+            "File@10": 0.3382425135002455
+          }
+        }
+      },
+      {
+        "alpha": 0.5,
+        "beta": 0.05,
+        "macro_File@5": 0.3586087107388809,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2463186077643909,
+            "File@5": 0.4364123159303882,
+            "File@10": 0.5167336010709505
+          },
+          "llvm": {
+            "File@1": 0.13991163475699558,
+            "File@5": 0.2808051055473736,
+            "File@10": 0.3480608738340697
+          }
+        }
+      },
+      {
+        "alpha": 0.5,
+        "beta": 0.1,
+        "macro_File@5": 0.3619110708913218,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.24364123159303883,
+            "File@5": 0.4390896921017403,
+            "File@10": 0.5167336010709505
+          },
+          "llvm": {
+            "File@1": 0.13794796269023074,
+            "File@5": 0.2847324496809033,
+            "File@10": 0.35002454590083454
+          }
+        }
+      },
+      {
+        "alpha": 0.5,
+        "beta": 0.25,
+        "macro_File@5": 0.36362928394974103,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2463186077643909,
+            "File@5": 0.4390896921017403,
+            "File@10": 0.5247657295850067
+          },
+          "llvm": {
+            "File@1": 0.13696612665684832,
+            "File@5": 0.28816887579774175,
+            "File@10": 0.35689739813451155
+          }
+        }
+      },
+      {
+        "alpha": 0.5,
+        "beta": 0.5,
+        "macro_File@5": 0.35825185868658727,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.23962516733601072,
+            "File@5": 0.43373493975903615,
+            "File@10": 0.5287817938420348
+          },
+          "llvm": {
+            "File@1": 0.13696612665684832,
+            "File@5": 0.28276877761413843,
+            "File@10": 0.35247913598429065
+          }
+        }
+      },
+      {
+        "alpha": 0.5,
+        "beta": 1.0,
+        "macro_File@5": 0.3442173209282885,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.22757697456492637,
+            "File@5": 0.4149933065595716,
+            "File@10": 0.5046854082998661
+          },
+          "llvm": {
+            "File@1": 0.13745704467353953,
+            "File@5": 0.27344133529700543,
+            "File@10": 0.3539518900343643
+          }
+        }
+      },
+      {
+        "alpha": 0.5,
+        "beta": 2.0,
+        "macro_File@5": 0.3185131295924986,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.08433734939759036,
+            "File@5": 0.38420348058902276,
+            "File@10": 0.47925033467202144
+          },
+          "llvm": {
+            "File@1": 0.07265586647029947,
+            "File@5": 0.25282277859597446,
+            "File@10": 0.33529700540009816
+          }
+        }
+      },
+      {
+        "alpha": 1.0,
+        "beta": 0.05,
+        "macro_File@5": 0.37451721466129617,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2744310575635877,
+            "File@5": 0.46184738955823296,
+            "File@10": 0.536813922356091
+          },
+          "llvm": {
+            "File@1": 0.14629356897398135,
+            "File@5": 0.28718703976435933,
+            "File@10": 0.35640648011782033
+          }
+        }
+      },
+      {
+        "alpha": 1.0,
+        "beta": 0.1,
+        "macro_File@5": 0.37866734488272186,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2784471218206158,
+            "File@5": 0.46720214190093706,
+            "File@10": 0.5381526104417671
+          },
+          "llvm": {
+            "File@1": 0.14727540500736377,
+            "File@5": 0.29013254786450665,
+            "File@10": 0.3642611683848797
+          }
+        }
+      },
+      {
+        "alpha": 1.0,
+        "beta": 0.25,
+        "macro_File@5": 0.38685621228162526,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.27309236947791166,
+            "File@5": 0.47523427041499333,
+            "File@10": 0.5461847389558233
+          },
+          "llvm": {
+            "File@1": 0.14972999509081983,
+            "File@5": 0.29847815414825724,
+            "File@10": 0.36573392243495334
+          }
+        }
+      },
+      {
+        "alpha": 1.0,
+        "beta": 0.5,
+        "macro_File@5": 0.38611983525658844,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.27710843373493976,
+            "File@5": 0.47523427041499333,
+            "File@10": 0.5448460508701473
+          },
+          "llvm": {
+            "File@1": 0.14972999509081983,
+            "File@5": 0.2970054000981836,
+            "File@10": 0.36524300441826213
+          }
+        }
+      },
+      {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "macro_File@5": 0.3684704453553044,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.25301204819277107,
+            "File@5": 0.45515394912985274,
+            "File@10": 0.5287817938420348
+          },
+          "llvm": {
+            "File@1": 0.14236622484045164,
+            "File@5": 0.281786941580756,
+            "File@10": 0.36180657830142365
+          }
+        }
+      },
+      {
+        "alpha": 1.0,
+        "beta": 2.0,
+        "macro_File@5": 0.34624704019810215,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.07898259705488621,
+            "File@5": 0.428380187416332,
+            "File@10": 0.5167336010709505
+          },
+          "llvm": {
+            "File@1": 0.07658321060382917,
+            "File@5": 0.26411389297987237,
+            "File@10": 0.34167893961708395
+          }
+        }
+      },
+      {
+        "alpha": 1.5,
+        "beta": 0.05,
+        "macro_File@5": 0.37431611571469975,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.26907630522088355,
+            "File@5": 0.46586345381526106,
+            "File@10": 0.536813922356091
+          },
+          "llvm": {
+            "File@1": 0.14236622484045164,
+            "File@5": 0.28276877761413843,
+            "File@10": 0.35738831615120276
+          }
+        }
+      },
+      {
+        "alpha": 1.5,
+        "beta": 0.1,
+        "macro_File@5": 0.378042360901633,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.27041499330655955,
+            "File@5": 0.46987951807228917,
+            "File@10": 0.5421686746987951
+          },
+          "llvm": {
+            "File@1": 0.14432989690721648,
+            "File@5": 0.2862052037309769,
+            "File@10": 0.3627884143348061
+          }
+        }
+      },
+      {
+        "alpha": 1.5,
+        "beta": 0.25,
+        "macro_File@5": 0.38935516242683055,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.27041499330655955,
+            "File@5": 0.47925033467202144,
+            "File@10": 0.5475234270414994
+          },
+          "llvm": {
+            "File@1": 0.14727540500736377,
+            "File@5": 0.29945999018163966,
+            "File@10": 0.3696612665684831
+          }
+        }
+      },
+      {
+        "alpha": 1.5,
+        "beta": 0.5,
+        "macro_File@5": 0.3845356881625668,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2717536813922356,
+            "File@5": 0.4725568942436412,
+            "File@10": 0.5568942436412316
+          },
+          "llvm": {
+            "File@1": 0.14432989690721648,
+            "File@5": 0.2965144820814924,
+            "File@10": 0.3642611683848797
+          }
+        }
+      },
+      {
+        "alpha": 1.5,
+        "beta": 1.0,
+        "macro_File@5": 0.37054551046601725,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.24765729585006693,
+            "File@5": 0.4578313253012048,
+            "File@10": 0.535475234270415
+          },
+          "llvm": {
+            "File@1": 0.14138438880706922,
+            "File@5": 0.28325969563082964,
+            "File@10": 0.36622484045164455
+          }
+        }
+      },
+      {
+        "alpha": 1.5,
+        "beta": 2.0,
+        "macro_File@5": 0.3438377959555453,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.07764390896921017,
+            "File@5": 0.41767068273092367,
+            "File@10": 0.5234270414993306
+          },
+          "llvm": {
+            "File@1": 0.07511045655375552,
+            "File@5": 0.2700049091801669,
+            "File@10": 0.34118802160039274
+          }
+        }
+      },
+      {
+        "alpha": 2.0,
+        "beta": 0.05,
+        "macro_File@5": 0.36942960846823725,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2838018741633199,
+            "File@5": 0.4605087014725569,
+            "File@10": 0.5381526104417671
+          },
+          "llvm": {
+            "File@1": 0.1404025527736868,
+            "File@5": 0.27835051546391754,
+            "File@10": 0.3490427098674521
+          }
+        }
+      },
+      {
+        "alpha": 2.0,
+        "beta": 0.1,
+        "macro_File@5": 0.37572183678257454,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2838018741633199,
+            "File@5": 0.46720214190093706,
+            "File@10": 0.5408299866131191
+          },
+          "llvm": {
+            "File@1": 0.14187530682376043,
+            "File@5": 0.28424153166421207,
+            "File@10": 0.35346097201767307
+          }
+        }
+      },
+      {
+        "alpha": 2.0,
+        "beta": 0.25,
+        "macro_File@5": 0.3800730659505967,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2824631860776439,
+            "File@5": 0.4685408299866131,
+            "File@10": 0.5435073627844712
+          },
+          "llvm": {
+            "File@1": 0.14236622484045164,
+            "File@5": 0.2916053019145803,
+            "File@10": 0.3598429062346588
+          }
+        }
+      },
+      {
+        "alpha": 2.0,
+        "beta": 0.5,
+        "macro_File@5": 0.3753206246685318,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2824631860776439,
+            "File@5": 0.4605087014725569,
+            "File@10": 0.5461847389558233
+          },
+          "llvm": {
+            "File@1": 0.14138438880706922,
+            "File@5": 0.29013254786450665,
+            "File@10": 0.35738831615120276
+          }
+        }
+      },
+      {
+        "alpha": 2.0,
+        "beta": 1.0,
+        "macro_File@5": 0.360950921999239,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.24765729585006693,
+            "File@5": 0.4484605087014726,
+            "File@10": 0.5327978580990629
+          },
+          "llvm": {
+            "File@1": 0.140893470790378,
+            "File@5": 0.27344133529700543,
+            "File@10": 0.3559155621011291
+          }
+        }
+      },
+      {
+        "alpha": 2.0,
+        "beta": 2.0,
+        "macro_File@5": 0.34013323790991157,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.08299866131191433,
+            "File@5": 0.42302543507362783,
+            "File@10": 0.5100401606425703
+          },
+          "llvm": {
+            "File@1": 0.07756504663721159,
+            "File@5": 0.25724104074619536,
+            "File@10": 0.33038782523318605
+          }
+        }
+      },
+      {
+        "alpha": 3.0,
+        "beta": 0.05,
+        "macro_File@5": 0.3581168069430397,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2744310575635877,
+            "File@5": 0.45113788487282463,
+            "File@10": 0.535475234270415
+          },
+          "llvm": {
+            "File@1": 0.13892979872361316,
+            "File@5": 0.2650957290132548,
+            "File@10": 0.34069710358370153
+          }
+        }
+      },
+      {
+        "alpha": 3.0,
+        "beta": 0.1,
+        "macro_File@5": 0.3647215272479215,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.27041499330655955,
+            "File@5": 0.4564926372155288,
+            "File@10": 0.535475234270415
+          },
+          "llvm": {
+            "File@1": 0.14138438880706922,
+            "File@5": 0.27295041728031416,
+            "File@10": 0.34609720176730485
+          }
+        }
+      },
+      {
+        "alpha": 3.0,
+        "beta": 0.25,
+        "macro_File@5": 0.3680238874003624,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.2757697456492637,
+            "File@5": 0.45917001338688085,
+            "File@10": 0.5394912985274432
+          },
+          "llvm": {
+            "File@1": 0.140893470790378,
+            "File@5": 0.2768777614138439,
+            "File@10": 0.3470790378006873
+          }
+        }
+      },
+      {
+        "alpha": 3.0,
+        "beta": 0.5,
+        "macro_File@5": 0.36630567434194317,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.27309236947791166,
+            "File@5": 0.45917001338688085,
+            "File@10": 0.5475234270414994
+          },
+          "llvm": {
+            "File@1": 0.140893470790378,
+            "File@5": 0.27344133529700543,
+            "File@10": 0.3431516936671576
+          }
+        }
+      },
+      {
+        "alpha": 3.0,
+        "beta": 1.0,
+        "macro_File@5": 0.35976798701926016,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.24364123159303883,
+            "File@5": 0.4524765729585007,
+            "File@10": 0.5421686746987951
+          },
+          "llvm": {
+            "File@1": 0.14187530682376043,
+            "File@5": 0.26705940108001963,
+            "File@10": 0.34560628375061364
+          }
+        }
+      },
+      {
+        "alpha": 3.0,
+        "beta": 2.0,
+        "macro_File@5": 0.3411594340050432,
+        "per_compiler": {
+          "gcc": {
+            "File@1": 0.08433734939759036,
+            "File@5": 0.42704149933065594,
+            "File@10": 0.5234270414993306
+          },
+          "llvm": {
+            "File@1": 0.07854688267059401,
+            "File@5": 0.2552773686794305,
+            "File@10": 0.3235149729995091
+          }
+        }
+      }
+    ]
+  },
+  "compilers": {
+    "gcc": {
+      "experiments": {
+        "BM25s": {
+          "metrics": {
+            "File@1": 0.1721311475409836,
+            "File@5": 0.3333333333333333,
+            "File@10": 0.40437158469945356
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 46,
+              "File@1": 0.13043478260869565,
+              "File@5": 0.34782608695652173,
+              "File@10": 0.43478260869565216
+            },
+            "non-fuzzer-marked": {
+              "count": 320,
+              "File@1": 0.178125,
+              "File@5": 0.33125,
+              "File@10": 0.4
+            }
+          }
+        },
+        "BM25s+Struct": {
+          "metrics": {
+            "File@1": 0.24043715846994534,
+            "File@5": 0.453551912568306,
+            "File@10": 0.5027322404371585
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 46,
+              "File@1": 0.2826086956521739,
+              "File@5": 0.5,
+              "File@10": 0.5652173913043478
+            },
+            "non-fuzzer-marked": {
+              "count": 320,
+              "File@1": 0.234375,
+              "File@5": 0.446875,
+              "File@10": 0.49375
+            }
+          }
+        },
+        "BM25s+Prior": {
+          "metrics": {
+            "File@1": 0.18032786885245902,
+            "File@5": 0.36065573770491804,
+            "File@10": 0.43169398907103823
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 46,
+              "File@1": 0.13043478260869565,
+              "File@5": 0.41304347826086957,
+              "File@10": 0.45652173913043476
+            },
+            "non-fuzzer-marked": {
+              "count": 320,
+              "File@1": 0.1875,
+              "File@5": 0.353125,
+              "File@10": 0.428125
+            }
+          }
+        },
+        "BM25s+Struct+Prior": {
+          "metrics": {
+            "File@1": 0.2459016393442623,
+            "File@5": 0.46174863387978143,
+            "File@10": 0.5300546448087432
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 46,
+              "File@1": 0.2826086956521739,
+              "File@5": 0.5,
+              "File@10": 0.5869565217391305
+            },
+            "non-fuzzer-marked": {
+              "count": 320,
+              "File@1": 0.240625,
+              "File@5": 0.45625,
+              "File@10": 0.521875
+            }
+          }
+        }
+      },
+      "significance": {
+        "BM25s+Struct vs BM25s": {
+          "better": 59,
+          "worse": 15,
+          "p": 2.553422007441105e-07,
+          "delta_pp": 12.02185792349727
+        },
+        "BM25s+Prior vs BM25s": {
+          "better": 14,
+          "worse": 4,
+          "p": 0.0308837890625,
+          "delta_pp": 2.732240437158473
+        },
+        "BM25s+Struct+Prior vs BM25s": {
+          "better": 62,
+          "worse": 15,
+          "p": 6.083249930070788e-08,
+          "delta_pp": 12.841530054644812
+        },
+        "Full vs Component/File": {
+          "better": 53,
+          "worse": 16,
+          "p": 9.095063055186201e-06,
+          "delta_pp": 10.10928961748634
+        }
+      },
+      "data": {
+        "total": 11491,
+        "core_train": 10378,
+        "validation": 747,
+        "train": 11125,
+        "test": 366,
+        "struct_nonempty_train": 10343,
+        "struct_nonempty_test": 344,
+        "fuzzer_train": 1155,
+        "fuzzer_test": 46,
+        "component_labeled_train": 11125,
+        "component_labeled_test": 366,
+        "sanitizer": {
+          "raw_chars": 19213462,
+          "clean_chars": 18098721,
+          "records_with_diff_marker": 127,
+          "records_with_test_path": 2758,
+          "records_with_suite_token": 0,
+          "post_records_with_diff_marker": 0,
+          "post_records_with_test_path": 0,
+          "post_records_with_suite_token": 0,
+          "dropped_diff_lines": 384,
+          "test_path_replacements": 5971,
+          "suite_token_replacements": 0,
+          "struct_nonempty": 10687,
+          "records": 11491,
+          "train_size": 11125,
+          "test_size": 366
+        }
+      }
+    },
+    "llvm": {
+      "experiments": {
+        "BM25s": {
+          "metrics": {
+            "File@1": 0.15963659961064244,
+            "File@5": 0.30045425048669694,
+            "File@10": 0.3575600259571707
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 70,
+              "File@1": 0.2571428571428571,
+              "File@5": 0.5142857142857142,
+              "File@10": 0.5714285714285714
+            },
+            "non-fuzzer-marked": {
+              "count": 1471,
+              "File@1": 0.1549966009517335,
+              "File@5": 0.2902787219578518,
+              "File@10": 0.34738273283480625
+            }
+          }
+        },
+        "BM25s+Struct": {
+          "metrics": {
+            "File@1": 0.17585983127839067,
+            "File@5": 0.31148604802076574,
+            "File@10": 0.3737832576249189
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 70,
+              "File@1": 0.3142857142857143,
+              "File@5": 0.4857142857142857,
+              "File@10": 0.5714285714285714
+            },
+            "non-fuzzer-marked": {
+              "count": 1471,
+              "File@1": 0.16927260367097213,
+              "File@5": 0.30319510537049627,
+              "File@10": 0.36437797416723317
+            }
+          }
+        },
+        "BM25s+Prior": {
+          "metrics": {
+            "File@1": 0.1628812459441921,
+            "File@5": 0.3121349772874757,
+            "File@10": 0.37637897469175857
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 70,
+              "File@1": 0.2857142857142857,
+              "File@5": 0.5428571428571428,
+              "File@10": 0.5857142857142857
+            },
+            "non-fuzzer-marked": {
+              "count": 1471,
+              "File@1": 0.15703602991162474,
+              "File@5": 0.30115567641060503,
+              "File@10": 0.3664174031271244
+            }
+          }
+        },
+        "BM25s+Struct+Prior": {
+          "metrics": {
+            "File@1": 0.1765087605451006,
+            "File@5": 0.32511356262167423,
+            "File@10": 0.38286826735885787
+          },
+          "fuzzer_user": {
+            "fuzzer-found": {
+              "count": 70,
+              "File@1": 0.3142857142857143,
+              "File@5": 0.5571428571428572,
+              "File@10": 0.5857142857142857
+            },
+            "non-fuzzer-marked": {
+              "count": 1471,
+              "File@1": 0.1699524133242692,
+              "File@5": 0.3140720598232495,
+              "File@10": 0.37321549966009515
+            }
+          }
+        }
+      },
+      "significance": {
+        "BM25s+Struct vs BM25s": {
+          "better": 119,
+          "worse": 102,
+          "p": 0.28177589429577987,
+          "delta_pp": 1.10317975340688
+        },
+        "BM25s+Prior vs BM25s": {
+          "better": 28,
+          "worse": 10,
+          "p": 0.0050976432976312935,
+          "delta_pp": 1.1680726800778751
+        },
+        "BM25s+Struct+Prior vs BM25s": {
+          "better": 129,
+          "worse": 91,
+          "p": 0.012436087066195716,
+          "delta_pp": 2.4659312134977296
+        },
+        "Full vs Component/File": {
+          "better": 116,
+          "worse": 96,
+          "p": 0.1917961748699361,
+          "delta_pp": 1.2978585334198545
+        }
+      },
+      "data": {
+        "total": 8381,
+        "core_train": 4803,
+        "validation": 2037,
+        "train": 6840,
+        "test": 1541,
+        "struct_nonempty_train": 6185,
+        "struct_nonempty_test": 1413,
+        "fuzzer_train": 340,
+        "fuzzer_test": 70,
+        "component_labeled_train": 5640,
+        "component_labeled_test": 1393,
+        "sanitizer": {
+          "raw_chars": 22833240,
+          "clean_chars": 21851662,
+          "records_with_diff_marker": 79,
+          "records_with_test_path": 349,
+          "records_with_suite_token": 0,
+          "post_records_with_diff_marker": 0,
+          "post_records_with_test_path": 0,
+          "post_records_with_suite_token": 0,
+          "dropped_diff_lines": 364,
+          "test_path_replacements": 671,
+          "suite_token_replacements": 0,
+          "struct_nonempty": 7598,
+          "records": 8381,
+          "train_size": 6840,
+          "test_size": 1541
+        }
+      }
+    }
+  }
+}

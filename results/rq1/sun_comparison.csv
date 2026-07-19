@@ -1,0 +1,13 @@
+compiler,metric,sun,ours,abs_delta,pct_delta
+GCC,T2--T4 mean (days),200.0,380.81,180.81,90.4
+GCC,T2--T4 median (days),28.0,29.18,1.18,4.2
+GCC,T2--T4 max (days),5686.0,9264.46,3578.46,62.9
+GCC,T2--T3 median (days),N/R,36.4,N/A,N/A
+GCC,T3--T4 median (days),N/R,7.22,N/A,N/A
+GCC,"T1--T2 mean (days, GCC regressions)",163.0,556.08,393.08,241.2
+GCC,"T1--T2 median (days, GCC regressions)",20.0,273.0,253.0,1265.0
+LLVM,T2--T4 mean (days),111.0,195.94,84.94,76.5
+LLVM,T2--T4 median (days),7.0,9.06,2.06,29.4
+LLVM,T2--T4 max (days),2967.0,6626.32,3659.32,123.3
+LLVM,T2--T3 median (days),N/R,15.99,N/A,N/A
+LLVM,T3--T4 median (days),N/R,9.27,N/A,N/A

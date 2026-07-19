@@ -1,0 +1,73 @@
+# Data
+
+The data are distributed as JSON shards. Every shard contains one JSON array
+of bug records.
+
+## Layout and record counts
+
+| Directory | Records | Description |
+|---|---:|---|
+| `dataset_full/gcc` | 23,509 | GCC tracker reports and discussion metadata |
+| `dataset_full/llvm` | 15,447 | LLVM tracker reports and discussion metadata |
+| `dataset_patch/gcc` | 12,858 | GCC bugs linked to fix and regression-test patches |
+| `dataset_patch/llvm` | 8,420 | LLVM bugs linked to fix and regression-test patches |
+
+LLVM Dataset-Patch has 8,377 unique `instance_id` values. Multiple rows for
+one issue represent distinct linked fix commits and are intentionally retained.
+
+## Common fields
+
+| Field | Meaning |
+|---|---|
+| `instance_id` | Dataset record identifier |
+| `created_at` | Report creation date or Unix timestamp |
+| `fix_commit` | Fix commit hash, when available |
+| `repo` | Compiler repository identifier |
+| `product` | Tracker product or project |
+| `component` | GCC tracker component |
+| `label` | LLVM tracker labels |
+| `keywords` | GCC tracker keywords |
+| `priority` | GCC tracker priority |
+| `duplicate` | Duplicate-report metadata |
+
+## Dataset-Full fields
+
+Dataset-Full contains tracker-level records used for symptom, lifecycle,
+component, and discovery-channel analyses.
+
+| Field | Meaning |
+|---|---|
+| `summary` | Report title |
+| `comment_details` | Ordered comments with `ID`, `Commenter`, `Time`, and `Text` |
+| `fix_commit_candidates` | Candidate fix commits associated with the report |
+| `commit_contexts` | Commit-linking context |
+| `status`, `resolution`, `version` | Tracker metadata |
+| `known_to_fail`, `known_to_work` | GCC regression-version metadata |
+
+Additional tracker-specific fields retain their source names, including LLVM
+fields prefixed with `bz_`.
+
+## Dataset-Patch fields
+
+Dataset-Patch contains records with both a fix patch and a committed regression
+test.
+
+| Field | Meaning |
+|---|---|
+| `problem_statement` | Initial report text available before the fix |
+| `problem_statement_source` | Provenance of the initial report text, when present |
+| `fix_patch` | Unified diff of the fix |
+| `test_patch` | Unified diff containing the regression test |
+| `buggy_commit` | Bug-inducing or pre-fix commit metadata |
+| `fix_at`, `last_fix_at` | Fix timestamps used by lifecycle analyses |
+| `regression` | Regression-version metadata |
+| `fail2pass` | Paths of committed regression-test files |
+
+For LLVM, `problem_statement` is the issue title followed by the initial issue
+body, and `problem_statement_source` is
+`tracker_title_and_initial_body`. GCC `problem_statement` is stored directly in
+the distributed Dataset-Patch records.
+
+Credential-shaped strings embedded in upstream public tracker build logs are
+redacted in this public release. These redactions do not affect any field or
+text marker used by the analyses.

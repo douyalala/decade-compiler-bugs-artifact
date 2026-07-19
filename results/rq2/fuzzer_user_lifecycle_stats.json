@@ -1,0 +1,80 @@
+{
+  "gcc": {
+    "n_fuzzer": 1790,
+    "n_user": 21719,
+    "mwu": {
+      "T2_T4_days": {
+        "n_fuzzer": 1790,
+        "n_user": 21718,
+        "median_fuzzer": 11.62,
+        "median_user": 32.0,
+        "mean_fuzzer": 151.94,
+        "mean_user": 399.68,
+        "U": 16138949.0,
+        "p": 6.266843259908492e-33,
+        "rank_biserial": 0.17
+      },
+      "T2_T3_days": {
+        "n_fuzzer": 518,
+        "n_user": 6532,
+        "median_fuzzer": 8.21,
+        "median_user": 41.64,
+        "mean_fuzzer": 79.04,
+        "mean_user": 359.04,
+        "U": 1213622.0,
+        "p": 7.855853795198428e-27,
+        "rank_biserial": 0.283
+      },
+      "T3_T4_days": {
+        "n_fuzzer": 506,
+        "n_user": 6322,
+        "median_fuzzer": 3.19,
+        "median_user": 7.66,
+        "mean_fuzzer": 83.89,
+        "mean_user": 250.82,
+        "U": 1459457.5,
+        "p": 0.0010326404202666965,
+        "rank_biserial": 0.088
+      }
+    }
+  },
+  "llvm": {
+    "n_fuzzer": 571,
+    "n_user": 14876,
+    "mwu": {
+      "T2_T4_days": {
+        "n_fuzzer": 571,
+        "n_user": 14871,
+        "median_fuzzer": 4.85,
+        "median_user": 9.39,
+        "mean_fuzzer": 129.71,
+        "mean_user": 198.48,
+        "U": 4014812.5,
+        "p": 0.027215376086769286,
+        "rank_biserial": 0.054
+      },
+      "T2_T3_days": {
+        "n_fuzzer": 65,
+        "n_user": 2092,
+        "median_fuzzer": 5.66,
+        "median_user": 16.8,
+        "mean_fuzzer": 75.71,
+        "mean_user": 185.98,
+        "U": 57019.0,
+        "p": 0.026522717301623124,
+        "rank_biserial": 0.161
+      },
+      "T3_T4_days": {
+        "n_fuzzer": 59,
+        "n_user": 1729,
+        "median_fuzzer": 4.67,
+        "median_user": 9.43,
+        "mean_fuzzer": 164.21,
+        "mean_user": 203.66,
+        "U": 47814.0,
+        "p": 0.4132092563816788,
+        "rank_biserial": 0.063
+      }
+    }
+  }
+}

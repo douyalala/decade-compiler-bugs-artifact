@@ -1,0 +1,3 @@
+group,total,Crash_count,Correctness_count,Miscompilation_count,Diagnostic_count,Misoptimization_count,Uncategorized_count,Crash_pct,Correctness_pct,Miscompilation_pct,Diagnostic_pct,Misoptimization_pct,Uncategorized_pct
+fuzzer-found,1790,1230,3,503,15,10,29,68.72,0.17,28.10,0.84,0.56,1.62
+non-fuzzer-marked,21719,7420,1751,2281,1579,1877,6811,34.16,8.06,10.50,7.27,8.64,31.36
