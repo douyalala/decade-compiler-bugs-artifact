@@ -142,8 +142,6 @@ def sanitize_report_text(text: str) -> tuple[str, dict[str, int]]:
 
 
 def load_fuzzer_map(compiler: str) -> dict[str, bool]:
-    if not os.path.exists(FUZZER_PATCH_PATH):
-        return {}
     data = read_json(FUZZER_PATCH_PATH)
     key = "GCC" if compiler == "gcc" else "LLVM"
     return {row["instance_id"]: bool(row.get("is_fuzzer")) for row in data.get(key, [])}
@@ -196,7 +194,7 @@ def load_gcc_records() -> list[dict[str, Any]]:
                     "query_text": ps,
                     "fix_files": fix_files,
                     "metadata_components": metadata_components(item, "gcc"),
-                    "is_fuzzer": fuzzer_map.get(bug_id, False),
+                    "is_fuzzer": fuzzer_map[bug_id],
                 }
             )
     normalize_gcc_renames(records)
@@ -231,7 +229,7 @@ def load_llvm_records() -> list[dict[str, Any]]:
                     "query_text": query,
                     "fix_files": fix_files,
                     "metadata_components": metadata_components(item, "llvm"),
-                    "is_fuzzer": fuzzer_map.get(bug_id, False),
+                    "is_fuzzer": fuzzer_map[bug_id],
                 }
             )
     return records

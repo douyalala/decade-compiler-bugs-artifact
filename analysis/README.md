@@ -24,9 +24,11 @@ outputs are written to the matching directory under `results/`.
 | `rq2/analyze_fuzzer_user_lifecycle.py` | Lifecycle comparisons |
 | `rq2/analyze_fuzzer_user_component.py` | Component comparisons |
 
-The classifier applies one fuzzing-marker vocabulary to reporter identities
-and report text. A report is `fuzzer-found` when any marker matches; otherwise
-it is `non-fuzzer-marked`.
+The classifier checks the reporter and report text and also matches tracker IDs
+against attributed discoveries in published papers and official tool lists.
+`common/discovery_sources.json` records each attribution, source URL and table or
+list location, including verified GitHub-to-Bugzilla aliases. Unmarked reports
+can have unknown origins. Dataset-Patch inherits the Full label by tracker ID.
 
 ## RQ3
 

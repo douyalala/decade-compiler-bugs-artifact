@@ -18,20 +18,23 @@ Marker rules:
      - Case-sensitive tokens: EMI, SPE (to avoid emit/speculation)
      - Case-insensitive phrases: fuzz(word variants), 'randomly generated'
 
-A bug is fuzzer-found if either signal fires; otherwise non-fuzzer-marked.
+  3. Published issue-level attribution in discovery_sources.json. LLVM Bugzilla
+     keys are resolved using verified unique migration-header mappings.
+
+A bug is fuzzer-found if any signal fires; otherwise non-fuzzer-marked.
 
 Dataset-Full is classified directly. Dataset-Patch labels are joined from
-Dataset-Full by fix commit.
+Dataset-Full by normalized tracker ID.
 
 Outputs in results/rq2:
 
   - fuzzer_user_classification_full.json
       per-bug records: [{compiler, instance_id, is_fuzzer,
-                         matched_by(reporter|keyword|both), reporter,
+                         matched_by(reporter|text|both|registry), reporter, registry_keys,
                          keyword_hit, fix_commit}]
       based on Dataset-Full.
   - fuzzer_user_classification_patch.json
-      same shape but for Dataset-Patch, populated by fix_commit lookup
+      same shape but for Dataset-Patch, populated by tracker ID lookup
       into the Dataset-Full result.
   - fuzzer_user_summary.csv
       compiler, dataset (Full/Patch), total, fuzzer_count, fuzzer_pct.
@@ -103,15 +106,24 @@ def classify_full(instances, compiler):
     """Classify Dataset-Full instances.  Returns a list of records with
     fields: {instance_id, is_fuzzer, matched_by, reporter, keyword_hit,
              fix_commit}."""
+    with open(os.path.join(SRC_DIR, 'common', 'discovery_sources.json'), encoding='utf-8') as fp:
+        registry = json.load(fp)
     records = []
     for inst in instances:
         reporter = _reporter_of(inst)
         text = _text_bundle(inst)
         match = match_fuzzing_markers(compiler, reporter, text)
+        number = str(inst['instance_id']).removeprefix('issue-')
+        keys = ['gcc:' + number] if compiler == 'gcc' else ['llvm-gh:' + number]
+        legacy = registry['github_to_bugzilla'].get(number)
+        if compiler == 'llvm' and legacy:
+            keys.append('llvm-bz:' + legacy)
+        sources = [key for key in keys if key in registry['issues']]
         records.append({
             'instance_id': inst.get('instance_id'),
-            'is_fuzzer': match['is_fuzzer'],
-            'matched_by': match['matched_source'],
+            'is_fuzzer': bool(match['is_fuzzer'] or sources),
+            'registry_keys': sources,
+            'matched_by': match['matched_source'] or ('registry' if sources else ''),
             'reporter': reporter,
             'identity_marker': match['identity_marker'],
             'keyword_hit': match['text_marker'],
@@ -121,22 +133,14 @@ def classify_full(instances, compiler):
 
 
 def classify_patch_from_full(patch_instances, full_records):
-    """Join Dataset-Patch bugs to Dataset-Full labels by fix commit.
-
-    Rows without a matching fix commit are marked non-fuzzer-marked with empty
-    marker details.
-    """
-    by_fix = {}
-    for r in full_records:
-        fix = r.get('fix_commit')
-        if fix:
-            by_fix[fix] = r
-
+    """Transfer labels for the same tracker issue, including repeated Patch rows."""
+    by_id = {r['instance_id']: r for r in full_records}
     out = []
     missing = 0
     for inst in patch_instances:
         fix = inst.get('fix_commit')
-        src = by_fix.get(fix) if fix else None
+        issue = str(inst['instance_id']).removeprefix('gcc-').removeprefix('llvm-')
+        src = by_id.get(issue)
         if src is None:
             missing += 1
             out.append({
@@ -147,6 +151,7 @@ def classify_patch_from_full(patch_instances, full_records):
                 'keyword_hit': '',
                 'fix_commit': fix,
                 'source': 'missing',
+                'registry_keys': [],
             })
         else:
             out.append({
@@ -157,10 +162,11 @@ def classify_patch_from_full(patch_instances, full_records):
                 'keyword_hit': src['keyword_hit'],
                 'fix_commit': fix,
                 'source': 'linked',
+                'registry_keys': src['registry_keys'],
             })
     if missing:
         print(f'  WARNING: {missing} Dataset-Patch bugs had no matching '
-              f'Dataset-Full fix_commit; conservatively marked non-fuzzer-marked.')
+              f'Dataset-Full tracker ID; conservatively marked non-fuzzer-marked.')
     return out
 
 

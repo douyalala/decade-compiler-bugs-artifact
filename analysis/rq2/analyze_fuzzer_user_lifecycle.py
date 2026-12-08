@@ -69,13 +69,15 @@ def main():
     gcc = pd.read_csv(GCC_CSV)
     llvm = pd.read_csv(LLVM_CSV)
 
+    with open(os.path.join(OUTPUT_DIR, "fuzzer_user_classification_full.json")) as source:
+        classifications = json.load(source)
     rows = []
     stats = {}
     for compiler, df in (('gcc', gcc), ('llvm', llvm)):
-        # Coerce is_fuzzer to bool (CSV may have True/False strings)
-        df['is_fuzzer'] = df['is_fuzzer'].map(
-            lambda v: True if str(v).lower() == 'true' else False
-            if str(v).lower() == 'false' else None)
+        labels = {row['instance_id']: row['is_fuzzer'] for row in classifications[compiler.upper()]}
+        df['is_fuzzer'] = df['instance_id'].astype(str).map(labels)
+        if df['is_fuzzer'].isna().any():
+            raise ValueError(f'{compiler}: lifecycle row without a Dataset-Full issue')
         n_fz = int((df['is_fuzzer'] == True).sum())
         n_us = int((df['is_fuzzer'] == False).sum())
         print(f'[{compiler.upper()}] fuzzer-found: {n_fz}, non-fuzzer-marked: {n_us}')
