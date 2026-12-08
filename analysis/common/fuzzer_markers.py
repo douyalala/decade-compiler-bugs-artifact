@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 
 
+# Per-reporter sources and tracker account mappings: reporter-sources.md
 IDENTITY_MARKERS = {
     "gcc": {
         "zhendong su",

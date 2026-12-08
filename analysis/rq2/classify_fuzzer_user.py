@@ -3,7 +3,7 @@
 Marker rules:
 
   1. Reporter identity marker:
-     - GCC reporters known to be fuzzer-driven researchers:
+     - GCC reporter keys (source and evidence scope: common/reporter-sources.md):
          Zhendong Su, Chengnian Sun, Qirun Zhang,
          Vsevolod Livinskii, John Regehr, Zdenek Sojka
      - LLVM reporters (GitHub handles):
