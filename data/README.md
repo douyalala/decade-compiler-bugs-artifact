@@ -71,3 +71,7 @@ the distributed Dataset-Patch records.
 Credential-shaped strings embedded in upstream public tracker build logs are
 redacted in this public release. These redactions do not affect any field or
 text marker used by the analyses.
+
+## LLVM T1
+
+`data/llvm_t1/` contains qualified bug-by-release outcomes, regression-version fields, and release dates. The lifecycle analysis joins these fields by instance ID. LLVM versions use exact date matching; GCC retains its existing normalization. T1 intervals are computed only when their timestamps are chronologically valid.

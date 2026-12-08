@@ -1,0 +1,60 @@
+{
+  "unit": "unique LLVM Dataset-Patch instance_id \u00d7 tested version label",
+  "population_source": "summaries/instance-t1-qualified/llvm-instances.jsonl",
+  "rule": "any qualified fail => fail; otherwise any qualified pass => pass; otherwise unsupported",
+  "precision": "exact counts",
+  "uses": [
+    "results/llvm_bug_version_results.csv",
+    "results/llvm_regression.json"
+  ],
+  "unsupported": "includes unknown, unadapted, execution errors, missing observations and excluded version labels; not a claim that execution occurred",
+  "at": "2026-12-07T07:21:10.437693+00:00",
+  "instance_count": 8377,
+  "version_columns": 125,
+  "cells": 1047125,
+  "status_counts": {
+    "unsupported": 807228,
+    "pass": 174561,
+    "fail": 65336
+  },
+  "instances_with_known_to_fail": 1925,
+  "release_date_count": 124,
+  "excluded_release_labels": [
+    {
+      "version": "18.1.0",
+      "date": "2024-03-05",
+      "source": "official-release-index",
+      "excluded": {
+        "observed_version": "18.1.0rc",
+        "reason": "CE binary is prerelease, not final 18.1.0",
+        "evidence": "validation/ce18-release-identity-caveat.json"
+      }
+    }
+  ],
+  "inputs": {
+    "summaries/instance-t1-qualified/llvm-instances.jsonl": "eb162b5c1be9be0d6560e16e2dee7b95a9413d48a395c7cfabae95966153cea1",
+    "summaries/instance-t1-qualified/llvm-instance-versions.jsonl": "4c40ed0daf1ba338ad4d67e5cfcda8b70aceb4c23121803225968e177991db99",
+    "summaries/instance-t1-qualified/release-dates.json": "3ee2be3e651c53c621b1c3a1f7684836592a67baafaff72a09b6b1797075dde5",
+    "summaries/instance-t1-qualified/effective-test-version-matrix.npz": "115215a71e931041ff51e4cc1a29d3a309afa3e6e64dbdc965368f1ad96bd2b0"
+  },
+  "outputs": {
+    "llvm_bug_version_results.csv": {
+      "bytes": 11040358,
+      "sha256": "54c98e294d0dbb2380932515b8a9675893550180a5ec3e786b32e08668eae770"
+    },
+    "llvm_regression.json": {
+      "bytes": 5959966,
+      "sha256": "cd3adae060d96536a23c089776c143fddb20faa605f22b258aaf2b7c8831e593"
+    },
+    "llvm_version_release_dates.json": {
+      "bytes": 3191,
+      "sha256": "9e00863f413a5d1ead14f95c14ac45ab1bba327b0602db3daa13a484f9d729e2"
+    },
+    "llvm_version_releases.py": {
+      "bytes": 3796,
+      "sha256": "0249415c5bc78c370d2965a62c7d550d6a355d10484916d72d2a7a13e5105692"
+    }
+  },
+  "export_script_sha256": "9948b5f3c0eb48643eeb74b60fe4504e7ea316b1cff192cbaabeab8bd23b7d3a",
+  "validation": "all cells round-tripped; counts/known fields match validated instance inputs; all known versions have dates; every output below 100000000 bytes"
+}

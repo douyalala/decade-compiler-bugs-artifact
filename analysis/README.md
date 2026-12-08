@@ -52,3 +52,7 @@ uv run python analysis/rq1/analyze_symptoms_full.py
 ```
 
 Use `run_all.py` to satisfy cross-analysis dependencies automatically.
+
+## LLVM T1
+
+`data/llvm_t1/` contains qualified bug-by-release outcomes, regression-version fields, and release dates. The lifecycle analysis joins these fields by instance ID. LLVM versions use exact date matching; GCC retains its existing normalization. T1 intervals are computed only when their timestamps are chronologically valid.

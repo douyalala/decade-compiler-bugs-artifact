@@ -130,7 +130,7 @@ def main():
                 'pct_delta': 'N/A',
             })
 
-        # T1--T2 for GCC regressions only
+        # T1--T2 with the available historical baseline
         if s_sun['T1_T2_regressions']:
             sun_t1t2 = s_sun['T1_T2_regressions']
             us_t1t2 = phases.get('T1_T2', {})
@@ -150,6 +150,13 @@ def main():
                 'abs_delta': abs_delta(us_t1t2.get('median'), sun_t1t2['median']),
                 'pct_delta': pct_delta(us_t1t2.get('median'), sun_t1t2['median']),
             })
+
+        if not s_sun['T1_T2_regressions']:
+            for statistic in ('mean', 'median'):
+                rows.append({'compiler': compiler.upper(),
+                             'metric': f'T1--T2 {statistic} (days, T1-valid bugs)',
+                             'sun': 'N/R', 'ours': phases.get('T1_T2', {}).get(statistic),
+                             'abs_delta': 'N/A', 'pct_delta': 'N/A'})
 
     # Write CSV
     import csv

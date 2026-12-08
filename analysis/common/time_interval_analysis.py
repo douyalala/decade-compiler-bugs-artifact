@@ -340,3 +340,136 @@ def classify_by_symptom_category_llvm(labels: List[str]) -> List[str]:
                 break
     
     return matched if matched else ['Uncategorized']
+
+
+"""LLVM release dates for qualified R1-1 results; excluded RC labels omitted."""
+from datetime import datetime
+
+LLVM_VERSION_RELEASES = """LLVM 2.6.0	October 23, 2009
+LLVM 2.7.0	April 27, 2010
+LLVM 2.8.0	October 05, 2010
+LLVM 2.9.0	April 06, 2011
+LLVM 3.0.0	December 01, 2011
+LLVM 3.1.0	May 22, 2012
+LLVM 3.2.0	December 20, 2012
+LLVM 3.3.0	June 17, 2013
+LLVM 3.4.0	January 02, 2014
+LLVM 3.4.1	May 07, 2014
+LLVM 3.5.0	September 03, 2014
+LLVM 3.5.1	January 20, 2015
+LLVM 3.5.2	April 02, 2015
+LLVM 3.6.0	February 27, 2015
+LLVM 3.6.1	May 26, 2015
+LLVM 3.6.2	July 16, 2015
+LLVM 3.7.0	September 01, 2015
+LLVM 3.7.1	January 05, 2016
+LLVM 3.8.0	March 08, 2016
+LLVM 3.8.1	July 11, 2016
+LLVM 3.9.0	September 02, 2016
+LLVM 3.9.1	December 23, 2016
+LLVM 4.0.0	March 13, 2017
+LLVM 4.0.1	July 04, 2017
+LLVM 5.0.0	September 07, 2017
+LLVM 5.0.1	December 21, 2017
+LLVM 5.0.2	May 16, 2018
+LLVM 6.0.0	March 08, 2018
+LLVM 6.0.1	July 05, 2018
+LLVM 7.0.0	September 19, 2018
+LLVM 7.0.1	December 21, 2018
+LLVM 7.1.0	May 10, 2019
+LLVM 8.0.0	March 20, 2019
+LLVM 8.0.1	July 19, 2019
+LLVM 9.0.0	September 19, 2019
+LLVM 9.0.1	December 20, 2019
+LLVM 10.0.0	March 24, 2020
+LLVM 10.0.1	August 06, 2020
+LLVM 11.0.0	October 12, 2020
+LLVM 11.0.1	January 14, 2021
+LLVM 11.1.0	February 25, 2021
+LLVM 12.0.0	April 14, 2021
+LLVM 12.0.1	July 08, 2021
+LLVM 13.0.0	October 04, 2021
+LLVM 13.0.1	February 07, 2022
+LLVM 14.0.0	March 25, 2022
+LLVM 14.0.1	April 12, 2022
+LLVM 14.0.2	April 26, 2022
+LLVM 14.0.3	April 29, 2022
+LLVM 14.0.4	May 24, 2022
+LLVM 14.0.5	June 10, 2022
+LLVM 14.0.6	June 24, 2022
+LLVM 15.0.0	September 06, 2022
+LLVM 15.0.1	September 20, 2022
+LLVM 15.0.2	October 04, 2022
+LLVM 15.0.3	October 18, 2022
+LLVM 15.0.4	November 02, 2022
+LLVM 15.0.5	November 16, 2022
+LLVM 15.0.6	November 29, 2022
+LLVM 15.0.7	January 12, 2023
+LLVM 16.0.0	March 17, 2023
+LLVM 16.0.1	April 05, 2023
+LLVM 16.0.2	April 19, 2023
+LLVM 16.0.3	May 03, 2023
+LLVM 16.0.4	May 16, 2023
+LLVM 16.0.5	June 02, 2023
+LLVM 16.0.6	June 13, 2023
+LLVM 17.0.1	September 09, 2023
+LLVM 17.0.2	October 03, 2023
+LLVM 17.0.3	October 17, 2023
+LLVM 17.0.4	October 31, 2023
+LLVM 17.0.5	November 14, 2023
+LLVM 17.0.6	November 28, 2023
+LLVM 18.1.1	March 08, 2024
+LLVM 18.1.2	March 19, 2024
+LLVM 18.1.3	April 04, 2024
+LLVM 18.1.4	April 17, 2024
+LLVM 18.1.5	May 02, 2024
+LLVM 18.1.6	May 18, 2024
+LLVM 18.1.7	June 06, 2024
+LLVM 18.1.8	June 20, 2024
+LLVM 19.1.0	September 17, 2024
+LLVM 19.1.1	October 01, 2024
+LLVM 19.1.2	October 15, 2024
+LLVM 19.1.3	October 30, 2024
+LLVM 19.1.4	November 19, 2024
+LLVM 19.1.5	December 03, 2024
+LLVM 19.1.6	December 17, 2024
+LLVM 19.1.7	January 14, 2025
+LLVM 20.1.0	March 04, 2025
+LLVM 20.1.1	March 18, 2025
+LLVM 20.1.2	April 02, 2025
+LLVM 20.1.3	April 16, 2025
+LLVM 20.1.4	April 30, 2025
+LLVM 20.1.5	May 14, 2025
+LLVM 20.1.6	May 28, 2025
+LLVM 20.1.7	June 13, 2025
+LLVM 20.1.8	July 09, 2025
+LLVM 21.1.0	August 26, 2025
+LLVM 21.1.1	September 10, 2025
+LLVM 21.1.2	September 23, 2025
+LLVM 21.1.3	October 07, 2025
+LLVM 21.1.4	October 21, 2025
+LLVM 21.1.5	November 04, 2025
+LLVM 21.1.6	November 18, 2025
+LLVM 21.1.7	December 02, 2025
+LLVM 21.1.8	December 16, 2025
+LLVM 22.1.0	February 24, 2026
+LLVM 22.1.1	March 10, 2026
+LLVM 22.1.2	March 24, 2026
+LLVM 22.1.3	April 07, 2026
+LLVM 22.1.4	April 21, 2026
+LLVM 22.1.5	May 05, 2026
+LLVM 22.1.6	May 19, 2026
+LLVM 22.1.7	June 02, 2026
+LLVM 22.1.8	June 16, 2026
+LLVM 23.1.0	July 25, 2026
+LLVM 23.1.1	September 08, 2026
+LLVM 23.1.2	September 22, 2026
+LLVM 23.1.3	October 06, 2026
+LLVM 23.1.4	October 20, 2026
+LLVM 23.1.5	November 03, 2026
+LLVM 23.1.6	November 17, 2026
+LLVM 23.1.7	December 02, 2026"""
+
+def build_llvm_version_map():
+    return {version.removeprefix("LLVM "): datetime.strptime(date, "%B %d, %Y")
+            for version, date in (line.split("\t") for line in LLVM_VERSION_RELEASES.splitlines())}

@@ -66,8 +66,8 @@
   "llvm": {
     "compiler": "llvm",
     "total_bugs": 15447,
-    "t1_available": 0,
-    "t1_coverage_pct": 0.0,
+    "t1_available": 1925,
+    "t1_coverage_pct": 12.46,
     "t3_valid_count": 2157,
     "t3_valid_pct": 13.96,
     "t4_present_count": 15447,
@@ -86,12 +86,12 @@
     },
     "phases": {
       "T1_T2": {
-        "n": 0,
-        "mean": null,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "max": null
+        "n": 1541,
+        "mean": 1119.24,
+        "median": 689.0,
+        "p25": 280.0,
+        "p75": 1531.0,
+        "max": 5551.0
       },
       "T2_T3": {
         "n": 2157,
@@ -118,12 +118,12 @@
         "max": 6626.32
       },
       "T1_T4": {
-        "n": 0,
-        "mean": null,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "max": null
+        "n": 1691,
+        "mean": 1152.4,
+        "median": 719.03,
+        "p25": 294.29,
+        "p75": 1553.25,
+        "max": 5555.49
       }
     }
   }

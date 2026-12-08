@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compute per-bug T1, T2, T3, and T4 lifecycle timestamps.
 
-T1 is the earliest GCC release in `known_to_fail`; T2 is report creation; T3
+T1 is the earliest GCC or LLVM release in `known_to_fail`; T2 is report creation; T3
 is the first PELT/BIC comment-acceleration point; and T4 is obtained from the
 linked Dataset-Patch fix time, a close-event comment, or the last comment.
 CSV records and JSON summaries are written to ``results/rq1``.
@@ -29,13 +29,15 @@ from common.time_interval_analysis import (
     extract_comment_timestamps,
     get_first_acceleration_time,
     build_gcc_version_map,
+    build_llvm_version_map,
+    HAS_RUPTURES,
     classify_by_symptom_category_gcc,
     classify_by_symptom_category_llvm,
 )
 from common.component_keyword_analysis import is_llvm_component
 from common.paths import (  # noqa: E402
     GCC_FULL_DIR, GCC_PATCH_DIR, LLVM_FULL_DIR, LLVM_PATCH_DIR, RESULTS_ROOT,
-    result_dir,
+    result_dir, DATA_ROOT,
 )
 
 
@@ -210,7 +212,7 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
     For a single compiler, walk every Dataset-Full bug and compute
     (T1, T2, T3, T4, T4-source, phases, metadata).
     """
-    version_map = build_gcc_version_map() if compiler_type == 'gcc' else {}
+    version_map = build_gcc_version_map() if compiler_type == 'gcc' else build_llvm_version_map()
     fix_commit_map = build_fix_commit_t4_map(patch_bugs, compiler_type)
 
     if limit is not None:
@@ -262,7 +264,7 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
                     t4_source = 'C'
         t4_source_counter[t4_source] += 1
 
-        # T1 (GCC only) via cf_known_to_fail
+        # T1 from GCC tracker metadata or LLVM release-binary experiments
         t1 = None
         if compiler_type == 'gcc':
             known_to_fail = bug.get('known_to_fail') or (
@@ -271,6 +273,10 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
             if known_to_fail:
                 t1 = get_t1_from_regression_norm(
                     known_to_fail, version_map)
+        if compiler_type == 'llvm':
+            record = regression_cache.get('llvm-' + raw_id.removeprefix('llvm-'), {})
+            known = record.get('known_to_fail') or []
+            t1 = min((version_map[v] for v in known if v in version_map), default=None)
         if t1 is not None:
             t1_count += 1
 
@@ -402,9 +408,12 @@ def main():
     parser.add_argument('--skip-gcc', action='store_true',
                         help='Skip GCC (small-sample only)')
     args = parser.parse_args()
+    if not HAS_RUPTURES:
+        raise SystemExit("Install the declared ruptures dependency before computing lifecycle results.")
 
     # GCC regression-version fields are read from Dataset-Full.
-    reg_cache = {}
+    with (DATA_ROOT / 'llvm_t1' / 'llvm_regression.json').open() as handle:
+        reg_cache = {r['instance_id']: r['regression'] for r in json.load(handle)}
 
     # ---- Load fuzzer/user classification ----
     fuzzer_map = load_fuzzer_user_map()
