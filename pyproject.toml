@@ -13,5 +13,8 @@ dependencies = [
   "seaborn==0.13.2",
 ]
 
+[project.optional-dependencies]
+localization = ["torch>=2.6,<3", "transformers>=4.51,<5"]
+
 [tool.uv]
 python-preference = "managed"

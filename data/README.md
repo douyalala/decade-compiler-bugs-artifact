@@ -75,3 +75,5 @@ text marker used by the analyses.
 ## LLVM T1
 
 `data/llvm_t1/` contains qualified bug-by-release outcomes, regression-version fields, and release dates. The lifecycle analysis joins these fields by instance ID. LLVM versions use exact date matching; GCC retains its existing normalization. T1 intervals are computed only when their timestamps are chronologically valid.
+
+For localization subgroup evaluation, `localization_discovery_labels.json` stores the curated discovery classification keyed by compiler and report ID (true for fuzzer-found). It is joined only after retrieval and ranking.

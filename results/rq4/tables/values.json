@@ -1,0 +1,3762 @@
+[
+  {
+    "table": "main",
+    "row": "gcc-bm25-base",
+    "display": "19.40",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_base/hit1",
+    "numerator": 71,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-base",
+    "display": "33.88",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_base/hit5",
+    "numerator": 124,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-base",
+    "display": "40.16",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_base/hit10",
+    "numerator": 147,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-base",
+    "display": "0.2223",
+    "unit": "MAP",
+    "source": "2024/gcc/all/bm25_base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-full",
+    "display": "24.86",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_full/hit1",
+    "numerator": 91,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-full",
+    "display": "46.45",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_full/hit5",
+    "numerator": 170,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-full",
+    "display": "53.01",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_full/hit10",
+    "numerator": 194,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-full",
+    "display": "0.3138",
+    "unit": "MAP",
+    "source": "2024/gcc/all/bm25_full/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-absolute",
+    "display": "+5.46",
+    "unit": "pp",
+    "source": "2024/gcc/all/bm25: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-absolute",
+    "display": "+12.57",
+    "unit": "pp",
+    "source": "2024/gcc/all/bm25: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-absolute",
+    "display": "+12.84",
+    "unit": "pp",
+    "source": "2024/gcc/all/bm25: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-absolute",
+    "display": "+0.0915",
+    "unit": "MAP difference",
+    "source": "2024/gcc/all/bm25: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-relative",
+    "display": "+28.17",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bm25: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-relative",
+    "display": "+37.10",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bm25: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-relative",
+    "display": "+31.97",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bm25: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bm25-relative",
+    "display": "+41.17",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bm25: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-base",
+    "display": "18.31",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_base/hit1",
+    "numerator": 67,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-base",
+    "display": "35.25",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_base/hit5",
+    "numerator": 129,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-base",
+    "display": "43.44",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_base/hit10",
+    "numerator": 159,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-base",
+    "display": "0.2284",
+    "unit": "MAP",
+    "source": "2024/gcc/all/bge_base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-full",
+    "display": "19.13",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_full/hit1",
+    "numerator": 70,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-full",
+    "display": "37.98",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_full/hit5",
+    "numerator": 139,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-full",
+    "display": "49.73",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_full/hit10",
+    "numerator": 182,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-full",
+    "display": "0.2593",
+    "unit": "MAP",
+    "source": "2024/gcc/all/bge_full/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-absolute",
+    "display": "+0.82",
+    "unit": "pp",
+    "source": "2024/gcc/all/bge: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-absolute",
+    "display": "+2.73",
+    "unit": "pp",
+    "source": "2024/gcc/all/bge: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-absolute",
+    "display": "+6.28",
+    "unit": "pp",
+    "source": "2024/gcc/all/bge: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-absolute",
+    "display": "+0.0309",
+    "unit": "MAP difference",
+    "source": "2024/gcc/all/bge: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-relative",
+    "display": "+4.48",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bge: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-relative",
+    "display": "+7.75",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bge: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-relative",
+    "display": "+14.47",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bge: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-bge-relative",
+    "display": "+13.54",
+    "unit": "relative %",
+    "source": "2024/gcc/all/bge: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-base",
+    "display": "21.58",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_base/hit1",
+    "numerator": 79,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-base",
+    "display": "35.52",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_base/hit5",
+    "numerator": 130,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-base",
+    "display": "44.81",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_base/hit10",
+    "numerator": 164,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-base",
+    "display": "0.2422",
+    "unit": "MAP",
+    "source": "2024/gcc/all/hybrid_base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-full",
+    "display": "23.22",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_full/hit1",
+    "numerator": 85,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-full",
+    "display": "44.26",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_full/hit5",
+    "numerator": 162,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-full",
+    "display": "56.01",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_full/hit10",
+    "numerator": 205,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-full",
+    "display": "0.3013",
+    "unit": "MAP",
+    "source": "2024/gcc/all/hybrid_full/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-absolute",
+    "display": "+1.64",
+    "unit": "pp",
+    "source": "2024/gcc/all/hybrid: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-absolute",
+    "display": "+8.74",
+    "unit": "pp",
+    "source": "2024/gcc/all/hybrid: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-absolute",
+    "display": "+11.20",
+    "unit": "pp",
+    "source": "2024/gcc/all/hybrid: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-absolute",
+    "display": "+0.0590",
+    "unit": "MAP difference",
+    "source": "2024/gcc/all/hybrid: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-relative",
+    "display": "+7.59",
+    "unit": "relative %",
+    "source": "2024/gcc/all/hybrid: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-relative",
+    "display": "+24.62",
+    "unit": "relative %",
+    "source": "2024/gcc/all/hybrid: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-relative",
+    "display": "+25.00",
+    "unit": "relative %",
+    "source": "2024/gcc/all/hybrid: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-hybrid-relative",
+    "display": "+24.36",
+    "unit": "relative %",
+    "source": "2024/gcc/all/hybrid: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-popularity",
+    "display": "5.46",
+    "unit": "%",
+    "source": "2024/gcc/all/popularity/hit1",
+    "numerator": 20,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-popularity",
+    "display": "18.58",
+    "unit": "%",
+    "source": "2024/gcc/all/popularity/hit5",
+    "numerator": 68,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-popularity",
+    "display": "27.32",
+    "unit": "%",
+    "source": "2024/gcc/all/popularity/hit10",
+    "numerator": 100,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "gcc-popularity",
+    "display": "0.1057",
+    "unit": "MAP",
+    "source": "2024/gcc/all/popularity/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "gcc-oracle",
+    "display": "98.09",
+    "unit": "%",
+    "source": "2024/gcc/all/covered",
+    "numerator": 359,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-base",
+    "display": "15.96",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_base/hit1",
+    "numerator": 246,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-base",
+    "display": "30.18",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_base/hit5",
+    "numerator": 465,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-base",
+    "display": "36.47",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_base/hit10",
+    "numerator": 562,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-base",
+    "display": "0.1806",
+    "unit": "MAP",
+    "source": "2024/llvm/all/bm25_base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-full",
+    "display": "17.91",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_full/hit1",
+    "numerator": 276,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-full",
+    "display": "32.12",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_full/hit5",
+    "numerator": 495,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-full",
+    "display": "38.09",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_full/hit10",
+    "numerator": 587,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-full",
+    "display": "0.2011",
+    "unit": "MAP",
+    "source": "2024/llvm/all/bm25_full/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-absolute",
+    "display": "+1.95",
+    "unit": "pp",
+    "source": "2024/llvm/all/bm25: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-absolute",
+    "display": "+1.95",
+    "unit": "pp",
+    "source": "2024/llvm/all/bm25: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-absolute",
+    "display": "+1.62",
+    "unit": "pp",
+    "source": "2024/llvm/all/bm25: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-absolute",
+    "display": "+0.0206",
+    "unit": "MAP difference",
+    "source": "2024/llvm/all/bm25: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-relative",
+    "display": "+12.20",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bm25: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-relative",
+    "display": "+6.45",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bm25: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-relative",
+    "display": "+4.45",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bm25: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bm25-relative",
+    "display": "+11.40",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bm25: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-base",
+    "display": "17.33",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_base/hit1",
+    "numerator": 267,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-base",
+    "display": "31.34",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_base/hit5",
+    "numerator": 483,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-base",
+    "display": "37.44",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_base/hit10",
+    "numerator": 577,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-base",
+    "display": "0.1911",
+    "unit": "MAP",
+    "source": "2024/llvm/all/bge_base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-full",
+    "display": "16.42",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_full/hit1",
+    "numerator": 253,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-full",
+    "display": "34.07",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_full/hit5",
+    "numerator": 525,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-full",
+    "display": "40.95",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_full/hit10",
+    "numerator": 631,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-full",
+    "display": "0.1997",
+    "unit": "MAP",
+    "source": "2024/llvm/all/bge_full/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-absolute",
+    "display": "-0.91",
+    "unit": "pp",
+    "source": "2024/llvm/all/bge: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-absolute",
+    "display": "+2.73",
+    "unit": "pp",
+    "source": "2024/llvm/all/bge: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-absolute",
+    "display": "+3.50",
+    "unit": "pp",
+    "source": "2024/llvm/all/bge: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-absolute",
+    "display": "+0.0086",
+    "unit": "MAP difference",
+    "source": "2024/llvm/all/bge: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-relative",
+    "display": "-5.24",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bge: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-relative",
+    "display": "+8.70",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bge: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-relative",
+    "display": "+9.36",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bge: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-bge-relative",
+    "display": "+4.48",
+    "unit": "relative %",
+    "source": "2024/llvm/all/bge: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-base",
+    "display": "18.49",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_base/hit1",
+    "numerator": 285,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-base",
+    "display": "32.84",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_base/hit5",
+    "numerator": 506,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-base",
+    "display": "40.30",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_base/hit10",
+    "numerator": 621,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-base",
+    "display": "0.2042",
+    "unit": "MAP",
+    "source": "2024/llvm/all/hybrid_base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-full",
+    "display": "19.47",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_full/hit1",
+    "numerator": 300,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-full",
+    "display": "35.76",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_full/hit5",
+    "numerator": 551,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-full",
+    "display": "42.50",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_full/hit10",
+    "numerator": 655,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-full",
+    "display": "0.2235",
+    "unit": "MAP",
+    "source": "2024/llvm/all/hybrid_full/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-absolute",
+    "display": "+0.97",
+    "unit": "pp",
+    "source": "2024/llvm/all/hybrid: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-absolute",
+    "display": "+2.92",
+    "unit": "pp",
+    "source": "2024/llvm/all/hybrid: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-absolute",
+    "display": "+2.21",
+    "unit": "pp",
+    "source": "2024/llvm/all/hybrid: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-absolute",
+    "display": "+0.0192",
+    "unit": "MAP difference",
+    "source": "2024/llvm/all/hybrid: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-relative",
+    "display": "+5.26",
+    "unit": "relative %",
+    "source": "2024/llvm/all/hybrid: full vs base/hit1",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-relative",
+    "display": "+8.89",
+    "unit": "relative %",
+    "source": "2024/llvm/all/hybrid: full vs base/hit5",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-relative",
+    "display": "+5.48",
+    "unit": "relative %",
+    "source": "2024/llvm/all/hybrid: full vs base/hit10",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-hybrid-relative",
+    "display": "+9.43",
+    "unit": "relative %",
+    "source": "2024/llvm/all/hybrid: full vs base/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-popularity",
+    "display": "1.75",
+    "unit": "%",
+    "source": "2024/llvm/all/popularity/hit1",
+    "numerator": 27,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-popularity",
+    "display": "10.51",
+    "unit": "%",
+    "source": "2024/llvm/all/popularity/hit5",
+    "numerator": 162,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-popularity",
+    "display": "15.38",
+    "unit": "%",
+    "source": "2024/llvm/all/popularity/hit10",
+    "numerator": 237,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "main",
+    "row": "llvm-popularity",
+    "display": "0.0534",
+    "unit": "MAP",
+    "source": "2024/llvm/all/popularity/MAP",
+    "numerator": null,
+    "denominator": null,
+    "precision": 4
+  },
+  {
+    "table": "main",
+    "row": "llvm-oracle",
+    "display": "88.12",
+    "unit": "%",
+    "source": "2024/llvm/all/covered",
+    "numerator": 1358,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "+9.84",
+    "unit": "pp",
+    "source": "2022/gcc/all/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "29.78",
+    "unit": "%",
+    "source": "2022/gcc/all/bm25_base/hit5",
+    "numerator": 109,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "39.62",
+    "unit": "%",
+    "source": "2022/gcc/all/bm25_full/hit5",
+    "numerator": 145,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "+9.02",
+    "unit": "pp",
+    "source": "2023/gcc/all/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "31.69",
+    "unit": "%",
+    "source": "2023/gcc/all/bm25_base/hit5",
+    "numerator": 116,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "40.71",
+    "unit": "%",
+    "source": "2023/gcc/all/bm25_full/hit5",
+    "numerator": 149,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "+12.57",
+    "unit": "pp",
+    "source": "2024/gcc/all/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "33.88",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_base/hit5",
+    "numerator": 124,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bm25-time",
+    "display": "46.45",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_full/hit5",
+    "numerator": 170,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "+3.83",
+    "unit": "pp",
+    "source": "2022/gcc/all/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "33.33",
+    "unit": "%",
+    "source": "2022/gcc/all/bge_base/hit5",
+    "numerator": 122,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "37.16",
+    "unit": "%",
+    "source": "2022/gcc/all/bge_full/hit5",
+    "numerator": 136,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "+4.64",
+    "unit": "pp",
+    "source": "2023/gcc/all/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "32.79",
+    "unit": "%",
+    "source": "2023/gcc/all/bge_base/hit5",
+    "numerator": 120,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "37.43",
+    "unit": "%",
+    "source": "2023/gcc/all/bge_full/hit5",
+    "numerator": 137,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "+2.73",
+    "unit": "pp",
+    "source": "2024/gcc/all/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "35.25",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_base/hit5",
+    "numerator": 129,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-bge-time",
+    "display": "37.98",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_full/hit5",
+    "numerator": 139,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "+4.64",
+    "unit": "pp",
+    "source": "2022/gcc/all/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "33.06",
+    "unit": "%",
+    "source": "2022/gcc/all/hybrid_base/hit5",
+    "numerator": 121,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "37.70",
+    "unit": "%",
+    "source": "2022/gcc/all/hybrid_full/hit5",
+    "numerator": 138,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "+6.28",
+    "unit": "pp",
+    "source": "2023/gcc/all/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "34.43",
+    "unit": "%",
+    "source": "2023/gcc/all/hybrid_base/hit5",
+    "numerator": 126,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "40.71",
+    "unit": "%",
+    "source": "2023/gcc/all/hybrid_full/hit5",
+    "numerator": 149,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "+8.74",
+    "unit": "pp",
+    "source": "2024/gcc/all/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "35.52",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_base/hit5",
+    "numerator": 130,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "gcc-hybrid-time",
+    "display": "44.26",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_full/hit5",
+    "numerator": 162,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "+4.22",
+    "unit": "pp",
+    "source": "2022/llvm/all/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "18.36",
+    "unit": "%",
+    "source": "2022/llvm/all/bm25_base/hit5",
+    "numerator": 283,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "22.58",
+    "unit": "%",
+    "source": "2022/llvm/all/bm25_full/hit5",
+    "numerator": 348,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "+3.63",
+    "unit": "pp",
+    "source": "2023/llvm/all/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "23.30",
+    "unit": "%",
+    "source": "2023/llvm/all/bm25_base/hit5",
+    "numerator": 359,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "26.93",
+    "unit": "%",
+    "source": "2023/llvm/all/bm25_full/hit5",
+    "numerator": 415,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "+1.95",
+    "unit": "pp",
+    "source": "2024/llvm/all/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "30.18",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_base/hit5",
+    "numerator": 465,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bm25-time",
+    "display": "32.12",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_full/hit5",
+    "numerator": 495,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "+3.70",
+    "unit": "pp",
+    "source": "2022/llvm/all/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "19.01",
+    "unit": "%",
+    "source": "2022/llvm/all/bge_base/hit5",
+    "numerator": 293,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "22.71",
+    "unit": "%",
+    "source": "2022/llvm/all/bge_full/hit5",
+    "numerator": 350,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "+2.40",
+    "unit": "pp",
+    "source": "2023/llvm/all/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "23.75",
+    "unit": "%",
+    "source": "2023/llvm/all/bge_base/hit5",
+    "numerator": 366,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "26.15",
+    "unit": "%",
+    "source": "2023/llvm/all/bge_full/hit5",
+    "numerator": 403,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "+2.73",
+    "unit": "pp",
+    "source": "2024/llvm/all/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "31.34",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_base/hit5",
+    "numerator": 483,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-bge-time",
+    "display": "34.07",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_full/hit5",
+    "numerator": 525,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "+2.14",
+    "unit": "pp",
+    "source": "2022/llvm/all/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "21.16",
+    "unit": "%",
+    "source": "2022/llvm/all/hybrid_base/hit5",
+    "numerator": 326,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "23.30",
+    "unit": "%",
+    "source": "2022/llvm/all/hybrid_full/hit5",
+    "numerator": 359,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "+4.41",
+    "unit": "pp",
+    "source": "2023/llvm/all/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "24.79",
+    "unit": "%",
+    "source": "2023/llvm/all/hybrid_base/hit5",
+    "numerator": 382,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "29.20",
+    "unit": "%",
+    "source": "2023/llvm/all/hybrid_full/hit5",
+    "numerator": 450,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "+2.92",
+    "unit": "pp",
+    "source": "2024/llvm/all/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "32.84",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_base/hit5",
+    "numerator": 506,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "temporal",
+    "row": "llvm-hybrid-time",
+    "display": "35.76",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_full/hit5",
+    "numerator": 551,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bm25",
+    "display": "33.88",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_base/hit5",
+    "numerator": 124,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bm25",
+    "display": "43.72",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_fingerprint/hit5",
+    "numerator": 160,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bm25",
+    "display": "37.16",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_component/hit5",
+    "numerator": 136,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bm25",
+    "display": "46.45",
+    "unit": "%",
+    "source": "2024/gcc/all/bm25_full/hit5",
+    "numerator": 170,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bge",
+    "display": "35.25",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_base/hit5",
+    "numerator": 129,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bge",
+    "display": "36.34",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_fingerprint/hit5",
+    "numerator": 133,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bge",
+    "display": "38.25",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_component/hit5",
+    "numerator": 140,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-bge",
+    "display": "37.98",
+    "unit": "%",
+    "source": "2024/gcc/all/bge_full/hit5",
+    "numerator": 139,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-hybrid",
+    "display": "35.52",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_base/hit5",
+    "numerator": 130,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-hybrid",
+    "display": "42.62",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_fingerprint/hit5",
+    "numerator": 156,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-hybrid",
+    "display": "38.52",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_component/hit5",
+    "numerator": 141,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-gcc-hybrid",
+    "display": "44.26",
+    "unit": "%",
+    "source": "2024/gcc/all/hybrid_full/hit5",
+    "numerator": 162,
+    "denominator": 366,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bm25",
+    "display": "30.18",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_base/hit5",
+    "numerator": 465,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bm25",
+    "display": "30.95",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_fingerprint/hit5",
+    "numerator": 477,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bm25",
+    "display": "31.67",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_component/hit5",
+    "numerator": 488,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bm25",
+    "display": "32.12",
+    "unit": "%",
+    "source": "2024/llvm/all/bm25_full/hit5",
+    "numerator": 495,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bge",
+    "display": "31.34",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_base/hit5",
+    "numerator": 483,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bge",
+    "display": "33.29",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_fingerprint/hit5",
+    "numerator": 513,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bge",
+    "display": "32.84",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_component/hit5",
+    "numerator": 506,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-bge",
+    "display": "34.07",
+    "unit": "%",
+    "source": "2024/llvm/all/bge_full/hit5",
+    "numerator": 525,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-hybrid",
+    "display": "32.84",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_base/hit5",
+    "numerator": 506,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-hybrid",
+    "display": "33.87",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_fingerprint/hit5",
+    "numerator": 522,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-hybrid",
+    "display": "34.00",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_component/hit5",
+    "numerator": 524,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "ablation",
+    "row": "ablation-llvm-hybrid",
+    "display": "35.76",
+    "unit": "%",
+    "source": "2024/llvm/all/hybrid_full/hit5",
+    "numerator": 551,
+    "denominator": 1541,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bm25-lifecycle",
+    "display": "450",
+    "unit": "reports",
+    "source": "lifecycle/gcc/2024_short/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bm25-lifecycle",
+    "display": "35.11",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_short/bm25_base/hit5",
+    "numerator": 158,
+    "denominator": 450,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bm25-lifecycle",
+    "display": "49.11",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_short/bm25_full/hit5",
+    "numerator": 221,
+    "denominator": 450,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bm25-lifecycle",
+    "display": "+14.00",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bm25-lifecycle",
+    "display": "9.56",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bm25-lifecycle",
+    "display": "18.44",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bge-lifecycle",
+    "display": "41.78",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_short/bge_base/hit5",
+    "numerator": 188,
+    "denominator": 450,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bge-lifecycle",
+    "display": "43.56",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_short/bge_full/hit5",
+    "numerator": 196,
+    "denominator": 450,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bge-lifecycle",
+    "display": "+1.78",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bge-lifecycle",
+    "display": "-1.56",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-bge-lifecycle",
+    "display": "5.11",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-hybrid-lifecycle",
+    "display": "43.11",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_short/hybrid_base/hit5",
+    "numerator": 194,
+    "denominator": 450,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-hybrid-lifecycle",
+    "display": "46.22",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_short/hybrid_full/hit5",
+    "numerator": 208,
+    "denominator": 450,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-hybrid-lifecycle",
+    "display": "+3.11",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-hybrid-lifecycle",
+    "display": "0.00",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_short-hybrid-lifecycle",
+    "display": "6.22",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_short/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bm25-lifecycle",
+    "display": "297",
+    "unit": "reports",
+    "source": "lifecycle/gcc/2024_long/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bm25-lifecycle",
+    "display": "38.38",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_long/bm25_base/hit5",
+    "numerator": 114,
+    "denominator": 297,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bm25-lifecycle",
+    "display": "47.47",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_long/bm25_full/hit5",
+    "numerator": 141,
+    "denominator": 297,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bm25-lifecycle",
+    "display": "+9.09",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bm25-lifecycle",
+    "display": "4.04",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bm25-lifecycle",
+    "display": "14.48",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bge-lifecycle",
+    "display": "40.40",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_long/bge_base/hit5",
+    "numerator": 120,
+    "denominator": 297,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bge-lifecycle",
+    "display": "45.45",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_long/bge_full/hit5",
+    "numerator": 135,
+    "denominator": 297,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bge-lifecycle",
+    "display": "+5.05",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bge-lifecycle",
+    "display": "1.35",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-bge-lifecycle",
+    "display": "8.75",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-hybrid-lifecycle",
+    "display": "47.14",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_long/hybrid_base/hit5",
+    "numerator": 140,
+    "denominator": 297,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-hybrid-lifecycle",
+    "display": "49.49",
+    "unit": "%",
+    "source": "lifecycle/gcc/2024_long/hybrid_full/hit5",
+    "numerator": 147,
+    "denominator": 297,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-hybrid-lifecycle",
+    "display": "+2.36",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-hybrid-lifecycle",
+    "display": "-1.68",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2024_long-hybrid-lifecycle",
+    "display": "6.40",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2024_long/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bm25-lifecycle",
+    "display": "277",
+    "unit": "reports",
+    "source": "lifecycle/gcc/2025_short/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bm25-lifecycle",
+    "display": "31.05",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_short/bm25_base/hit5",
+    "numerator": 86,
+    "denominator": 277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bm25-lifecycle",
+    "display": "40.79",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_short/bm25_full/hit5",
+    "numerator": 113,
+    "denominator": 277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bm25-lifecycle",
+    "display": "+9.75",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bm25-lifecycle",
+    "display": "4.69",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bm25-lifecycle",
+    "display": "14.80",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bge-lifecycle",
+    "display": "32.85",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_short/bge_base/hit5",
+    "numerator": 91,
+    "denominator": 277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bge-lifecycle",
+    "display": "38.27",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_short/bge_full/hit5",
+    "numerator": 106,
+    "denominator": 277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bge-lifecycle",
+    "display": "+5.42",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bge-lifecycle",
+    "display": "1.44",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-bge-lifecycle",
+    "display": "9.75",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-hybrid-lifecycle",
+    "display": "35.38",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_short/hybrid_base/hit5",
+    "numerator": 98,
+    "denominator": 277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-hybrid-lifecycle",
+    "display": "41.52",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_short/hybrid_full/hit5",
+    "numerator": 115,
+    "denominator": 277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-hybrid-lifecycle",
+    "display": "+6.14",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-hybrid-lifecycle",
+    "display": "2.17",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_short-hybrid-lifecycle",
+    "display": "10.11",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_short/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bm25-lifecycle",
+    "display": "89",
+    "unit": "reports",
+    "source": "lifecycle/gcc/2025_long/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bm25-lifecycle",
+    "display": "33.71",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_long/bm25_base/hit5",
+    "numerator": 30,
+    "denominator": 89,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bm25-lifecycle",
+    "display": "40.45",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_long/bm25_full/hit5",
+    "numerator": 36,
+    "denominator": 89,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bm25-lifecycle",
+    "display": "+6.74",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bm25-lifecycle",
+    "display": "-2.25",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bm25-lifecycle",
+    "display": "15.73",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bge-lifecycle",
+    "display": "32.58",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_long/bge_base/hit5",
+    "numerator": 29,
+    "denominator": 89,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bge-lifecycle",
+    "display": "34.83",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_long/bge_full/hit5",
+    "numerator": 31,
+    "denominator": 89,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bge-lifecycle",
+    "display": "+2.25",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bge-lifecycle",
+    "display": "-4.49",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-bge-lifecycle",
+    "display": "8.99",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-hybrid-lifecycle",
+    "display": "31.46",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_long/hybrid_base/hit5",
+    "numerator": 28,
+    "denominator": 89,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-hybrid-lifecycle",
+    "display": "38.20",
+    "unit": "%",
+    "source": "lifecycle/gcc/2025_long/hybrid_full/hit5",
+    "numerator": 34,
+    "denominator": 89,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-hybrid-lifecycle",
+    "display": "+6.74",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-hybrid-lifecycle",
+    "display": "0.00",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "gcc-2025_long-hybrid-lifecycle",
+    "display": "13.48",
+    "unit": "pp",
+    "source": "lifecycle/gcc/2025_long/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bm25-lifecycle",
+    "display": "1277",
+    "unit": "reports",
+    "source": "lifecycle/llvm/2024_short/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bm25-lifecycle",
+    "display": "23.57",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_short/bm25_base/hit5",
+    "numerator": 301,
+    "denominator": 1277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bm25-lifecycle",
+    "display": "30.70",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_short/bm25_full/hit5",
+    "numerator": 392,
+    "denominator": 1277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bm25-lifecycle",
+    "display": "+7.13",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bm25-lifecycle",
+    "display": "4.86",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bm25-lifecycle",
+    "display": "9.40",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bge-lifecycle",
+    "display": "28.82",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_short/bge_base/hit5",
+    "numerator": 368,
+    "denominator": 1277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bge-lifecycle",
+    "display": "32.73",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_short/bge_full/hit5",
+    "numerator": 418,
+    "denominator": 1277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bge-lifecycle",
+    "display": "+3.92",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bge-lifecycle",
+    "display": "2.11",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-bge-lifecycle",
+    "display": "5.72",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-hybrid-lifecycle",
+    "display": "28.97",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_short/hybrid_base/hit5",
+    "numerator": 370,
+    "denominator": 1277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-hybrid-lifecycle",
+    "display": "34.06",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_short/hybrid_full/hit5",
+    "numerator": 435,
+    "denominator": 1277,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-hybrid-lifecycle",
+    "display": "+5.09",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-hybrid-lifecycle",
+    "display": "3.37",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_short-hybrid-lifecycle",
+    "display": "6.89",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_short/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bm25-lifecycle",
+    "display": "760",
+    "unit": "reports",
+    "source": "lifecycle/llvm/2024_long/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bm25-lifecycle",
+    "display": "29.34",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_long/bm25_base/hit5",
+    "numerator": 223,
+    "denominator": 760,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bm25-lifecycle",
+    "display": "29.47",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_long/bm25_full/hit5",
+    "numerator": 224,
+    "denominator": 760,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bm25-lifecycle",
+    "display": "+0.13",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bm25-lifecycle",
+    "display": "-2.37",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bm25-lifecycle",
+    "display": "2.63",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bge-lifecycle",
+    "display": "28.29",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_long/bge_base/hit5",
+    "numerator": 215,
+    "denominator": 760,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bge-lifecycle",
+    "display": "31.32",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_long/bge_full/hit5",
+    "numerator": 238,
+    "denominator": 760,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bge-lifecycle",
+    "display": "+3.03",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bge-lifecycle",
+    "display": "0.92",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-bge-lifecycle",
+    "display": "5.26",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-hybrid-lifecycle",
+    "display": "33.03",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_long/hybrid_base/hit5",
+    "numerator": 251,
+    "denominator": 760,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-hybrid-lifecycle",
+    "display": "34.08",
+    "unit": "%",
+    "source": "lifecycle/llvm/2024_long/hybrid_full/hit5",
+    "numerator": 259,
+    "denominator": 760,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-hybrid-lifecycle",
+    "display": "+1.05",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-hybrid-lifecycle",
+    "display": "-1.05",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2024_long-hybrid-lifecycle",
+    "display": "3.16",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2024_long/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bm25-lifecycle",
+    "display": "1217",
+    "unit": "reports",
+    "source": "lifecycle/llvm/2025_short/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bm25-lifecycle",
+    "display": "23.66",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_short/bm25_base/hit5",
+    "numerator": 288,
+    "denominator": 1217,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bm25-lifecycle",
+    "display": "27.94",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_short/bm25_full/hit5",
+    "numerator": 340,
+    "denominator": 1217,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bm25-lifecycle",
+    "display": "+4.27",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bm25-lifecycle",
+    "display": "2.22",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bm25-lifecycle",
+    "display": "6.33",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bge-lifecycle",
+    "display": "24.82",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_short/bge_base/hit5",
+    "numerator": 302,
+    "denominator": 1217,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bge-lifecycle",
+    "display": "27.44",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_short/bge_full/hit5",
+    "numerator": 334,
+    "denominator": 1217,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bge-lifecycle",
+    "display": "+2.63",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bge-lifecycle",
+    "display": "0.90",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-bge-lifecycle",
+    "display": "4.44",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-hybrid-lifecycle",
+    "display": "25.47",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_short/hybrid_base/hit5",
+    "numerator": 310,
+    "denominator": 1217,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-hybrid-lifecycle",
+    "display": "29.99",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_short/hybrid_full/hit5",
+    "numerator": 365,
+    "denominator": 1217,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-hybrid-lifecycle",
+    "display": "+4.52",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-hybrid-lifecycle",
+    "display": "2.96",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_short-hybrid-lifecycle",
+    "display": "6.08",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_short/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bm25-lifecycle",
+    "display": "324",
+    "unit": "reports",
+    "source": "lifecycle/llvm/2025_long/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bm25-lifecycle",
+    "display": "21.91",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_long/bm25_base/hit5",
+    "numerator": 71,
+    "denominator": 324,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bm25-lifecycle",
+    "display": "23.15",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_long/bm25_full/hit5",
+    "numerator": 75,
+    "denominator": 324,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bm25-lifecycle",
+    "display": "+1.23",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bm25-lifecycle",
+    "display": "-2.47",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bm25-lifecycle",
+    "display": "5.25",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bge-lifecycle",
+    "display": "19.75",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_long/bge_base/hit5",
+    "numerator": 64,
+    "denominator": 324,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bge-lifecycle",
+    "display": "21.30",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_long/bge_full/hit5",
+    "numerator": 69,
+    "denominator": 324,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bge-lifecycle",
+    "display": "+1.54",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bge-lifecycle",
+    "display": "-1.54",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-bge-lifecycle",
+    "display": "4.64",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-hybrid-lifecycle",
+    "display": "22.22",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_long/hybrid_base/hit5",
+    "numerator": 72,
+    "denominator": 324,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-hybrid-lifecycle",
+    "display": "26.23",
+    "unit": "%",
+    "source": "lifecycle/llvm/2025_long/hybrid_full/hit5",
+    "numerator": 85,
+    "denominator": 324,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-hybrid-lifecycle",
+    "display": "+4.01",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-hybrid-lifecycle",
+    "display": "0.93",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "lifecycle",
+    "row": "llvm-2025_long-hybrid-lifecycle",
+    "display": "7.10",
+    "unit": "pp",
+    "source": "lifecycle/llvm/2025_long/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bm25-channel",
+    "display": "46",
+    "unit": "reports",
+    "source": "2024/gcc/fuzzer/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bm25-channel",
+    "display": "32.61",
+    "unit": "%",
+    "source": "2024/gcc/fuzzer/bm25_base/hit5",
+    "numerator": 15,
+    "denominator": 46,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bm25-channel",
+    "display": "50.00",
+    "unit": "%",
+    "source": "2024/gcc/fuzzer/bm25_full/hit5",
+    "numerator": 23,
+    "denominator": 46,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bm25-channel",
+    "display": "+17.39",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bm25-channel",
+    "display": "4.35",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bm25-channel",
+    "display": "30.43",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bge-channel",
+    "display": "39.13",
+    "unit": "%",
+    "source": "2024/gcc/fuzzer/bge_base/hit5",
+    "numerator": 18,
+    "denominator": 46,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bge-channel",
+    "display": "41.30",
+    "unit": "%",
+    "source": "2024/gcc/fuzzer/bge_full/hit5",
+    "numerator": 19,
+    "denominator": 46,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bge-channel",
+    "display": "+2.17",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bge-channel",
+    "display": "0.00",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-bge-channel",
+    "display": "6.52",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-hybrid-channel",
+    "display": "32.61",
+    "unit": "%",
+    "source": "2024/gcc/fuzzer/hybrid_base/hit5",
+    "numerator": 15,
+    "denominator": 46,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-hybrid-channel",
+    "display": "45.65",
+    "unit": "%",
+    "source": "2024/gcc/fuzzer/hybrid_full/hit5",
+    "numerator": 21,
+    "denominator": 46,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-hybrid-channel",
+    "display": "+13.04",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-hybrid-channel",
+    "display": "2.17",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-fuzzer-hybrid-channel",
+    "display": "23.91",
+    "unit": "pp",
+    "source": "2024/gcc/fuzzer/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bm25-channel",
+    "display": "320",
+    "unit": "reports",
+    "source": "2024/gcc/unmarked/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bm25-channel",
+    "display": "34.06",
+    "unit": "%",
+    "source": "2024/gcc/unmarked/bm25_base/hit5",
+    "numerator": 109,
+    "denominator": 320,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bm25-channel",
+    "display": "45.94",
+    "unit": "%",
+    "source": "2024/gcc/unmarked/bm25_full/hit5",
+    "numerator": 147,
+    "denominator": 320,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bm25-channel",
+    "display": "+11.88",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bm25-channel",
+    "display": "7.50",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bm25-channel",
+    "display": "16.25",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bge-channel",
+    "display": "34.69",
+    "unit": "%",
+    "source": "2024/gcc/unmarked/bge_base/hit5",
+    "numerator": 111,
+    "denominator": 320,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bge-channel",
+    "display": "37.50",
+    "unit": "%",
+    "source": "2024/gcc/unmarked/bge_full/hit5",
+    "numerator": 120,
+    "denominator": 320,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bge-channel",
+    "display": "+2.81",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bge-channel",
+    "display": "-0.94",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-bge-channel",
+    "display": "6.56",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-hybrid-channel",
+    "display": "35.94",
+    "unit": "%",
+    "source": "2024/gcc/unmarked/hybrid_base/hit5",
+    "numerator": 115,
+    "denominator": 320,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-hybrid-channel",
+    "display": "44.06",
+    "unit": "%",
+    "source": "2024/gcc/unmarked/hybrid_full/hit5",
+    "numerator": 141,
+    "denominator": 320,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-hybrid-channel",
+    "display": "+8.12",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-hybrid-channel",
+    "display": "3.12",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "gcc-unmarked-hybrid-channel",
+    "display": "13.12",
+    "unit": "pp",
+    "source": "2024/gcc/unmarked/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bm25-channel",
+    "display": "75",
+    "unit": "reports",
+    "source": "2024/llvm/fuzzer/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bm25-channel",
+    "display": "48.00",
+    "unit": "%",
+    "source": "2024/llvm/fuzzer/bm25_base/hit5",
+    "numerator": 36,
+    "denominator": 75,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bm25-channel",
+    "display": "54.67",
+    "unit": "%",
+    "source": "2024/llvm/fuzzer/bm25_full/hit5",
+    "numerator": 41,
+    "denominator": 75,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bm25-channel",
+    "display": "+6.67",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bm25-channel",
+    "display": "-1.33",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bm25-channel",
+    "display": "14.67",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bge-channel",
+    "display": "53.33",
+    "unit": "%",
+    "source": "2024/llvm/fuzzer/bge_base/hit5",
+    "numerator": 40,
+    "denominator": 75,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bge-channel",
+    "display": "50.67",
+    "unit": "%",
+    "source": "2024/llvm/fuzzer/bge_full/hit5",
+    "numerator": 38,
+    "denominator": 75,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bge-channel",
+    "display": "-2.67",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bge-channel",
+    "display": "-10.67",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-bge-channel",
+    "display": "4.00",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-hybrid-channel",
+    "display": "56.00",
+    "unit": "%",
+    "source": "2024/llvm/fuzzer/hybrid_base/hit5",
+    "numerator": 42,
+    "denominator": 75,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-hybrid-channel",
+    "display": "54.67",
+    "unit": "%",
+    "source": "2024/llvm/fuzzer/hybrid_full/hit5",
+    "numerator": 41,
+    "denominator": 75,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-hybrid-channel",
+    "display": "-1.33",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-hybrid-channel",
+    "display": "-9.33",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-fuzzer-hybrid-channel",
+    "display": "6.67",
+    "unit": "pp",
+    "source": "2024/llvm/fuzzer/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bm25-channel",
+    "display": "1466",
+    "unit": "reports",
+    "source": "2024/llvm/unmarked/bm25/n",
+    "numerator": null,
+    "denominator": null,
+    "precision": 0
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bm25-channel",
+    "display": "29.26",
+    "unit": "%",
+    "source": "2024/llvm/unmarked/bm25_base/hit5",
+    "numerator": 429,
+    "denominator": 1466,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bm25-channel",
+    "display": "30.97",
+    "unit": "%",
+    "source": "2024/llvm/unmarked/bm25_full/hit5",
+    "numerator": 454,
+    "denominator": 1466,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bm25-channel",
+    "display": "+1.71",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/bm25/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bm25-channel",
+    "display": "-0.34",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/bm25/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bm25-channel",
+    "display": "3.75",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/bm25/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bge-channel",
+    "display": "30.22",
+    "unit": "%",
+    "source": "2024/llvm/unmarked/bge_base/hit5",
+    "numerator": 443,
+    "denominator": 1466,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bge-channel",
+    "display": "33.22",
+    "unit": "%",
+    "source": "2024/llvm/unmarked/bge_full/hit5",
+    "numerator": 487,
+    "denominator": 1466,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bge-channel",
+    "display": "+3.00",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/bge/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bge-channel",
+    "display": "1.30",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/bge/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-bge-channel",
+    "display": "4.71",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/bge/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-hybrid-channel",
+    "display": "31.65",
+    "unit": "%",
+    "source": "2024/llvm/unmarked/hybrid_base/hit5",
+    "numerator": 464,
+    "denominator": 1466,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-hybrid-channel",
+    "display": "34.79",
+    "unit": "%",
+    "source": "2024/llvm/unmarked/hybrid_full/hit5",
+    "numerator": 510,
+    "denominator": 1466,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-hybrid-channel",
+    "display": "+3.14",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/hybrid/delta_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-hybrid-channel",
+    "display": "1.30",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/hybrid/lo_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  },
+  {
+    "table": "channel",
+    "row": "llvm-unmarked-hybrid-channel",
+    "display": "4.98",
+    "unit": "pp",
+    "source": "2024/llvm/unmarked/hybrid/hi_pp",
+    "numerator": null,
+    "denominator": null,
+    "precision": 2
+  }
+]

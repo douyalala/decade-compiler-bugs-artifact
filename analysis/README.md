@@ -41,9 +41,12 @@ can have unknown origins. Dataset-Patch inherits the Full label by tracker ID.
 
 | Script | Output |
 |---|---|
-| `rq4/run_bm25s_fl.py` | BM25 file-localization experiments |
-| `rq4/generate_bm25s_tables.py` | LaTeX localization tables |
-| `rq4/analyze_lifecycle_localization.py` | Lifecycle-stratified localization results |
+| `rq4/localize.py` | Validation grids, selected parameters, UTC splits, file dictionaries and complete rankings by method and time window |
+| `rq4/summarize_localization.py` | Per-report outcomes, Top-1/5/10, MAP, popularity and oracle references, paired McNemar and bootstrap results, and LaTeX tables |
+
+Use `uv run --extra localization python analysis/rq4/localize.py` for retrieval, or `uv run python analysis/rq4/summarize_localization.py` to rebuild statistics from the distributed rankings. RQ1 supplies the lifecycle durations and the curated Dataset-Patch report labels in `data/localization_discovery_labels.json` supply the discovery groups. BGE downloads the pinned model on first use and caches document and query embeddings locally. The reported encoding used FP16 on an RTX 5090; CPU encoding uses FP32. The ranking entry point uses one BLAS thread per process to reproduce the ordering of near-tied dense scores. Use fewer validation workers on memory-constrained machines.
+
+In each split, `files.json` maps file indices to paths. Each `ranking` matrix in an NPZ file has one row per test query in `split.json`, in the same order. Nonnegative entries index the file dictionary; trailing -1 entries mark unused positions. `popularity.json` is the shared query-independent ranking. The input manifests identify source shard and array offset for each eligible row. The 2024 results are the main evaluation. The lifecycle directory uses the 2023 winners with the extended 2024–2025 test window.
 
 For example, run one script with:
 

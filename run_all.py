@@ -28,11 +28,11 @@ def run(relative: str, *args: str) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--skip-rq4", action="store_true", help="Skip the slower BM25 experiments")
+    parser.add_argument("--skip-rq4", action="store_true", help="Skip the file-localization experiments")
     parser.add_argument("--threads", type=int, default=8)
     args = parser.parse_args()
 
-    # RQ2 classification is an input to lifecycle slices and RQ4.
+    # RQ2 classification supplies the discovery-channel analyses.
     run("rq2/classify_fuzzer_user.py")
 
     run("rq1/analyze_symptoms_full.py")
@@ -51,9 +51,7 @@ def main() -> None:
     run("rq3/compute_lift.py")
 
     if not args.skip_rq4:
-        run("rq4/run_bm25s_fl.py", "--n-threads", str(args.threads))
-        run("rq4/generate_bm25s_tables.py")
-        run("rq4/analyze_lifecycle_localization.py", "--n-threads", str(args.threads))
+        run("rq4/localize.py", "--workers", str(min(args.threads, 4)))
 
 
 if __name__ == "__main__":

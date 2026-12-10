@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Top-5 by discovery channel on the 2025 test set. Intervals are paired bootstrap intervals for Full minus Base.}
+\label{tab:fl-channel}
+\begin{tabular}{llrlrrrl}
+\hline
+Project & Group & $n$ & Retriever & Base (\%) & Full (\%) & Gain (pp) & 95\% CI (pp) \\ \hline
+GCC & Fuzzer-found & 46 & BM25 & 32.61 & 50.00 & +17.39 & [4.35, 30.43] \\ % gcc-fuzzer-bm25-channel
+ &  &  & BGE & 39.13 & 41.30 & +2.17 & [0.00, 6.52] \\ % gcc-fuzzer-bge-channel
+ &  &  & Hybrid & 32.61 & 45.65 & +13.04 & [2.17, 23.91] \\ % gcc-fuzzer-hybrid-channel
+GCC & Non-fuzzer-marked & 320 & BM25 & 34.06 & 45.94 & +11.88 & [7.50, 16.25] \\ % gcc-unmarked-bm25-channel
+ &  &  & BGE & 34.69 & 37.50 & +2.81 & [-0.94, 6.56] \\ % gcc-unmarked-bge-channel
+ &  &  & Hybrid & 35.94 & 44.06 & +8.12 & [3.12, 13.12] \\ % gcc-unmarked-hybrid-channel
+LLVM & Fuzzer-found & 75 & BM25 & 48.00 & 54.67 & +6.67 & [-1.33, 14.67] \\ % llvm-fuzzer-bm25-channel
+ &  &  & BGE & 53.33 & 50.67 & -2.67 & [-10.67, 4.00] \\ % llvm-fuzzer-bge-channel
+ &  &  & Hybrid & 56.00 & 54.67 & -1.33 & [-9.33, 6.67] \\ % llvm-fuzzer-hybrid-channel
+LLVM & Non-fuzzer-marked & 1466 & BM25 & 29.26 & 30.97 & +1.71 & [-0.34, 3.75] \\ % llvm-unmarked-bm25-channel
+ &  &  & BGE & 30.22 & 33.22 & +3.00 & [1.30, 4.71] \\ % llvm-unmarked-bge-channel
+ &  &  & Hybrid & 31.65 & 34.79 & +3.14 & [1.30, 4.98] \\ % llvm-unmarked-hybrid-channel
+\hline
+\end{tabular}
+\end{table}

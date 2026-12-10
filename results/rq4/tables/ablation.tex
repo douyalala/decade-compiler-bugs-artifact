@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Top-5 hit rates (percent) for report text alone (Base), either additional signal, and both signals (Full). Each partial configuration uses the retrieval parameters selected for its Full model.}
+\label{tab:fl-ablation}
+\begin{tabular}{llrrrr}
+\hline
+Project & Retriever & Base & +Fingerprint & +Component & Full \\ \hline
+GCC & BM25 & 33.88 & 43.72 & 37.16 & 46.45 \\ % ablation-gcc-bm25
+GCC & BGE & 35.25 & 36.34 & 38.25 & 37.98 \\ % ablation-gcc-bge
+GCC & Hybrid & 35.52 & 42.62 & 38.52 & 44.26 \\ % ablation-gcc-hybrid
+LLVM & BM25 & 30.18 & 30.95 & 31.67 & 32.12 \\ % ablation-llvm-bm25
+LLVM & BGE & 31.34 & 33.29 & 32.84 & 34.07 \\ % ablation-llvm-bge
+LLVM & Hybrid & 32.84 & 33.87 & 34.00 & 35.76 \\ % ablation-llvm-hybrid
+\hline
+\end{tabular}
+\end{table}

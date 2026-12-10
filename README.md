@@ -37,12 +37,18 @@ Run RQ1–RQ3:
 uv run python run_all.py --skip-rq4
 ```
 
-Run all analyses, including the BM25 localization experiments:
+Run all analyses, including BM25, dense BGE, and hybrid file localization:
 
 ```bash
-uv run python run_all.py --threads 8
+uv run --extra localization python run_all.py --threads 8
 ```
 
 Outputs are written to `results/rq1` through `results/rq4`. Individual
 scripts can also be run from the repository root as documented in
 `analysis/README.md`.
+
+To recompute all localization tables and paired statistics from the published file rankings (no encoder or GPU required):
+
+```bash
+uv run python analysis/rq4/summarize_localization.py
+```

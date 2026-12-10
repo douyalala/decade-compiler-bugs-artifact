@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Top-5 by creation year and total resolution lifetime on the 2024--2025 test set. Intervals are paired bootstrap intervals for Full minus Base.}
+\label{tab:fl-lifecycle}
+\begin{tabular}{llrlrrrl}
+\hline
+Project & Group & $n$ & Retriever & Base (\%) & Full (\%) & Gain (pp) & 95\% CI (pp) \\ \hline
+GCC & 2024 short & 450 & BM25 & 35.11 & 49.11 & +14.00 & [9.56, 18.44] \\ % gcc-2024_short-bm25-lifecycle
+ &  &  & BGE & 41.78 & 43.56 & +1.78 & [-1.56, 5.11] \\ % gcc-2024_short-bge-lifecycle
+ &  &  & Hybrid & 43.11 & 46.22 & +3.11 & [0.00, 6.22] \\ % gcc-2024_short-hybrid-lifecycle
+GCC & 2024 long & 297 & BM25 & 38.38 & 47.47 & +9.09 & [4.04, 14.48] \\ % gcc-2024_long-bm25-lifecycle
+ &  &  & BGE & 40.40 & 45.45 & +5.05 & [1.35, 8.75] \\ % gcc-2024_long-bge-lifecycle
+ &  &  & Hybrid & 47.14 & 49.49 & +2.36 & [-1.68, 6.40] \\ % gcc-2024_long-hybrid-lifecycle
+GCC & 2025 short & 277 & BM25 & 31.05 & 40.79 & +9.75 & [4.69, 14.80] \\ % gcc-2025_short-bm25-lifecycle
+ &  &  & BGE & 32.85 & 38.27 & +5.42 & [1.44, 9.75] \\ % gcc-2025_short-bge-lifecycle
+ &  &  & Hybrid & 35.38 & 41.52 & +6.14 & [2.17, 10.11] \\ % gcc-2025_short-hybrid-lifecycle
+GCC & 2025 long & 89 & BM25 & 33.71 & 40.45 & +6.74 & [-2.25, 15.73] \\ % gcc-2025_long-bm25-lifecycle
+ &  &  & BGE & 32.58 & 34.83 & +2.25 & [-4.49, 8.99] \\ % gcc-2025_long-bge-lifecycle
+ &  &  & Hybrid & 31.46 & 38.20 & +6.74 & [0.00, 13.48] \\ % gcc-2025_long-hybrid-lifecycle
+LLVM & 2024 short & 1277 & BM25 & 23.57 & 30.70 & +7.13 & [4.86, 9.40] \\ % llvm-2024_short-bm25-lifecycle
+ &  &  & BGE & 28.82 & 32.73 & +3.92 & [2.11, 5.72] \\ % llvm-2024_short-bge-lifecycle
+ &  &  & Hybrid & 28.97 & 34.06 & +5.09 & [3.37, 6.89] \\ % llvm-2024_short-hybrid-lifecycle
+LLVM & 2024 long & 760 & BM25 & 29.34 & 29.47 & +0.13 & [-2.37, 2.63] \\ % llvm-2024_long-bm25-lifecycle
+ &  &  & BGE & 28.29 & 31.32 & +3.03 & [0.92, 5.26] \\ % llvm-2024_long-bge-lifecycle
+ &  &  & Hybrid & 33.03 & 34.08 & +1.05 & [-1.05, 3.16] \\ % llvm-2024_long-hybrid-lifecycle
+LLVM & 2025 short & 1217 & BM25 & 23.66 & 27.94 & +4.27 & [2.22, 6.33] \\ % llvm-2025_short-bm25-lifecycle
+ &  &  & BGE & 24.82 & 27.44 & +2.63 & [0.90, 4.44] \\ % llvm-2025_short-bge-lifecycle
+ &  &  & Hybrid & 25.47 & 29.99 & +4.52 & [2.96, 6.08] \\ % llvm-2025_short-hybrid-lifecycle
+LLVM & 2025 long & 324 & BM25 & 21.91 & 23.15 & +1.23 & [-2.47, 5.25] \\ % llvm-2025_long-bm25-lifecycle
+ &  &  & BGE & 19.75 & 21.30 & +1.54 & [-1.54, 4.64] \\ % llvm-2025_long-bge-lifecycle
+ &  &  & Hybrid & 22.22 & 26.23 & +4.01 & [0.93, 7.10] \\ % llvm-2025_long-hybrid-lifecycle
+\hline
+\end{tabular}
+\end{table}
