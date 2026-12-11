@@ -15,6 +15,13 @@ of bug records.
 LLVM Dataset-Patch has 8,377 unique `instance_id` values. Multiple rows for
 one issue represent distinct linked fix commits and are intentionally retained.
 
+## Ground truth and model records
+
+| Path | Contents |
+|---|---|
+| `human-annotations/gcc.jsonl`, `human-annotations/llvm.jsonl` | Author labels for the 240-report validation sample: `id`, `channel` (four-way), `symptom` (six-way). Nothing else is recorded; the review protocol is documented in the manuscript. |
+| `models/bge-large-en.json` | Encoder identity and configuration (max positions, hidden size, layers) used by the RQ2 classifier and the R2-6 retrieval. |
+
 ## Common fields
 
 | Field | Meaning |

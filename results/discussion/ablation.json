@@ -1,0 +1,52 @@
+{
+  "confirmed": {
+    "with_reporter": {
+      "n": 177,
+      "tp": 48,
+      "fp": 28,
+      "tn": 101,
+      "fn": 0,
+      "accuracy": 0.8418079096045198,
+      "precision": 0.631578947368421,
+      "recall": 1.0
+    },
+    "without_reporter": {
+      "n": 177,
+      "tp": 44,
+      "fp": 18,
+      "tn": 111,
+      "fn": 4,
+      "accuracy": 0.8757062146892656,
+      "precision": 0.7096774193548387,
+      "recall": 0.9166666666666666
+    }
+  },
+  "including_likely": {
+    "with_reporter": {
+      "n": 226,
+      "tp": 91,
+      "fp": 28,
+      "tn": 101,
+      "fn": 6,
+      "accuracy": 0.8495575221238938,
+      "precision": 0.7647058823529411,
+      "recall": 0.9381443298969072
+    },
+    "without_reporter": {
+      "n": 226,
+      "tp": 50,
+      "fp": 18,
+      "tn": 111,
+      "fn": 47,
+      "accuracy": 0.7123893805309734,
+      "precision": 0.7352941176470589,
+      "recall": 0.5154639175257731
+    }
+  },
+  "changed_by_author_label": {
+    "likely-fuzzer": 37,
+    "non-fuzzer": 10,
+    "unknown": 1,
+    "fuzzer": 4
+  }
+}

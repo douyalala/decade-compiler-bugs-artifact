@@ -1,0 +1,245 @@
+{
+  "gcc": {
+    "n": 120,
+    "classes": {
+      "Crash": {
+        "correct": 39,
+        "predicted": 39,
+        "author": 48
+      },
+      "Correctness": {
+        "correct": 3,
+        "predicted": 3,
+        "author": 11
+      },
+      "Miscompilation": {
+        "correct": 18,
+        "predicted": 18,
+        "author": 24
+      },
+      "Diagnostic": {
+        "correct": 0,
+        "predicted": 1,
+        "author": 6
+      },
+      "Misoptimization": {
+        "correct": 9,
+        "predicted": 9,
+        "author": 15
+      }
+    },
+    "outside_unassigned": 16,
+    "confusion": {
+      "Crash": {
+        "Crash": 39,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 1,
+        "Misoptimization": 0,
+        "Uncategorized": 8
+      },
+      "Correctness": {
+        "Crash": 0,
+        "Correctness": 3,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 8
+      },
+      "Miscompilation": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 18,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 6
+      },
+      "Diagnostic": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 6
+      },
+      "Misoptimization": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 9,
+        "Uncategorized": 6
+      },
+      "outside": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 16
+      }
+    }
+  },
+  "llvm": {
+    "n": 120,
+    "classes": {
+      "Crash": {
+        "correct": 39,
+        "predicted": 39,
+        "author": 47
+      },
+      "Correctness": {
+        "correct": 1,
+        "predicted": 1,
+        "author": 6
+      },
+      "Miscompilation": {
+        "correct": 22,
+        "predicted": 22,
+        "author": 29
+      },
+      "Diagnostic": {
+        "correct": 3,
+        "predicted": 3,
+        "author": 8
+      },
+      "Misoptimization": {
+        "correct": 4,
+        "predicted": 5,
+        "author": 7
+      }
+    },
+    "outside_unassigned": 23,
+    "confusion": {
+      "Crash": {
+        "Crash": 39,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 1,
+        "Uncategorized": 7
+      },
+      "Correctness": {
+        "Crash": 0,
+        "Correctness": 1,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 5
+      },
+      "Miscompilation": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 22,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 7
+      },
+      "Diagnostic": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 3,
+        "Misoptimization": 0,
+        "Uncategorized": 5
+      },
+      "Misoptimization": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 4,
+        "Uncategorized": 3
+      },
+      "outside": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 23
+      }
+    }
+  },
+  "all": {
+    "n": 240,
+    "classes": {
+      "Crash": {
+        "correct": 78,
+        "predicted": 78,
+        "author": 95
+      },
+      "Correctness": {
+        "correct": 4,
+        "predicted": 4,
+        "author": 17
+      },
+      "Miscompilation": {
+        "correct": 40,
+        "predicted": 40,
+        "author": 53
+      },
+      "Diagnostic": {
+        "correct": 3,
+        "predicted": 4,
+        "author": 14
+      },
+      "Misoptimization": {
+        "correct": 13,
+        "predicted": 14,
+        "author": 22
+      }
+    },
+    "outside_unassigned": 39,
+    "confusion": {
+      "Crash": {
+        "Crash": 78,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 1,
+        "Misoptimization": 1,
+        "Uncategorized": 15
+      },
+      "Correctness": {
+        "Crash": 0,
+        "Correctness": 4,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 13
+      },
+      "Miscompilation": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 40,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 13
+      },
+      "Diagnostic": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 3,
+        "Misoptimization": 0,
+        "Uncategorized": 11
+      },
+      "Misoptimization": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 13,
+        "Uncategorized": 9
+      },
+      "outside": {
+        "Crash": 0,
+        "Correctness": 0,
+        "Miscompilation": 0,
+        "Diagnostic": 0,
+        "Misoptimization": 0,
+        "Uncategorized": 39
+      }
+    }
+  }
+}

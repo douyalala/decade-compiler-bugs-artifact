@@ -1,0 +1,6 @@
+{
+  "discussion/fuzzer_user_classification_full.json": "11ef165af635a0df072d0a89a2014b44acb193d828d333b4e18c27383fa780f9",
+  "discussion/human-label-decisions.jsonl": "15f43abb9a897c6d1851ac81db6e155a0aa2cfec364fcc8b9345adf67d8c3b41",
+  "discussion/fuzzer_user_symptom_gcc.csv": "154edd25493e175f3d90e7dd910405baddf75df406413df8081c245385b5eb40",
+  "discussion/fuzzer_user_symptom_llvm.csv": "fe6bdbe2ae4694c1609e398da6e8a9ce1ba65f8bf4c236e28a38854e6eeb63f5"
+}

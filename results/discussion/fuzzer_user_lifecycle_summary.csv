@@ -1,0 +1,13 @@
+compiler,phase,group,n,mean,median,p25,p75
+gcc,T2_T4_days,fuzzer,1874,150.95,11.78,2.95,82.72
+gcc,T2_T4_days,user,21634,400.72,32.06,4.07,275.45
+gcc,T2_T3_days,fuzzer,552,79.69,8.21,2.48,58.19
+gcc,T2_T3_days,user,6498,360.44,42.22,4.7,285.31
+gcc,T3_T4_days,fuzzer,538,84.84,3.22,0.42,35.37
+gcc,T3_T4_days,user,6290,251.59,7.66,0.36,115.34
+llvm,T2_T4_days,fuzzer,705,129.3,5.69,1.95,51.93
+llvm,T2_T4_days,user,14737,199.12,9.3,1.21,90.83
+llvm,T2_T3_days,fuzzer,78,70.01,6.15,2.72,56.05
+llvm,T2_T3_days,user,2079,186.89,16.77,3.68,111.82
+llvm,T3_T4_days,fuzzer,71,162.92,5.08,0.83,109.96
+llvm,T3_T4_days,user,1717,203.99,9.39,1.35,73.06

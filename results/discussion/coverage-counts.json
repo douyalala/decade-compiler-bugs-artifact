@@ -1,0 +1,16 @@
+{
+  "gcc": {
+    "total": 23509,
+    "component_labelled": 0,
+    "symptom_classified": 16669,
+    "component_input": "data/dataset_full/gcc/*.json",
+    "symptom_input": "results/rq1/gcc_symptom_distribution_full.csv"
+  },
+  "llvm": {
+    "total": 15447,
+    "component_labelled": 11412,
+    "symptom_classified": 5866,
+    "component_input": "data/dataset_full/llvm/*.json",
+    "symptom_input": "results/rq1/llvm_symptom_distribution_full.csv"
+  }
+}

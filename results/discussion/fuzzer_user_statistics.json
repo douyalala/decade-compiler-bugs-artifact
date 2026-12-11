@@ -1,0 +1,78 @@
+{
+  "GCC_symptom": {
+    "compiler": "GCC",
+    "fuzzer_n": 1874,
+    "user_n": 21635,
+    "chi2": 1838.9928461144275,
+    "p_value": 0.0,
+    "dof": 5,
+    "cramers_v": 0.27968742588131,
+    "fuzzer_counts": {
+      "Crash": 1259,
+      "Correctness": 3,
+      "Miscompilation": 528,
+      "Diagnostic": 17,
+      "Misoptimization": 32,
+      "Uncategorized": 35
+    },
+    "user_counts": {
+      "Crash": 7391,
+      "Correctness": 1751,
+      "Miscompilation": 2256,
+      "Diagnostic": 1577,
+      "Misoptimization": 1855,
+      "Uncategorized": 6805
+    }
+  },
+  "LLVM_symptom": {
+    "compiler": "LLVM",
+    "fuzzer_n": 705,
+    "user_n": 14742,
+    "chi2": 1096.8243816356842,
+    "p_value": 6.513636164960951e-235,
+    "dof": 5,
+    "cramers_v": 0.2664688666011864,
+    "fuzzer_counts": {
+      "Crash": 379,
+      "Correctness": 16,
+      "Miscompilation": 179,
+      "Diagnostic": 0,
+      "Misoptimization": 8,
+      "Uncategorized": 123
+    },
+    "user_counts": {
+      "Crash": 2931,
+      "Correctness": 192,
+      "Miscompilation": 773,
+      "Diagnostic": 669,
+      "Misoptimization": 719,
+      "Uncategorized": 9458
+    }
+  },
+  "GCC_priority": {
+    "fuzzer_n": 1874,
+    "user_n": 21635,
+    "chi2": 379.0765422084264,
+    "chi_p_value": 9.216307791202503e-81,
+    "chi_dof": 4,
+    "cramers_v": 0.12698323218794866,
+    "mannwhitney_u": 15998099.5,
+    "mannwhitney_p_value": 5.3252888482974765e-79,
+    "fuzzer_mean_score": 2.4135538954108857,
+    "user_mean_score": 2.755303905708343,
+    "fuzzer_counts": {
+      "P1": 392,
+      "P2": 369,
+      "P3": 1062,
+      "P4": 48,
+      "P5": 3
+    },
+    "user_counts": {
+      "P1": 2038,
+      "P2": 2733,
+      "P3": 15459,
+      "P4": 1295,
+      "P5": 110
+    }
+  }
+}

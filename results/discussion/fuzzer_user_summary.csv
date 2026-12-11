@@ -1,0 +1,5 @@
+compiler,dataset,total,fuzzer_count,user_count,fuzzer_pct,matched_by_reporter,matched_by_keyword
+GCC,Full,23509,1874,21635,7.97,1618,179
+GCC,Patch,12858,1342,11516,10.44,1209,83
+LLVM,Full,15447,705,14742,4.56,232,371
+LLVM,Patch,8420,515,7905,6.12,169,271

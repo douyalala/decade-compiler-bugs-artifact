@@ -20,7 +20,7 @@ if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 from common.paths import RESULTS_ROOT, result_dir  # noqa: E402
 
-OUTPUT_DIR = str(result_dir('rq2'))
+OUTPUT_DIR = str(result_dir(os.environ.get('DECADE_BUGS_RESULT_SUBDIR', 'rq2')))
 GCC_CSV = str(RESULTS_ROOT / 'rq1' / 'time_intervals_full_gcc.csv')
 LLVM_CSV = str(RESULTS_ROOT / 'rq1' / 'time_intervals_full_llvm.csv')
 CSV_OUT = os.path.join(OUTPUT_DIR, 'fuzzer_user_lifecycle_summary.csv')

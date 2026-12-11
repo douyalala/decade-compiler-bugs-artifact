@@ -1,0 +1,42 @@
+{
+  "gcc": {
+    "groups": {
+      "fuzzer-found": {
+        "numerator": 1787,
+        "total": 1874,
+        "classified": 1839,
+        "overall_share": 0.9535752401280683,
+        "classified_share": 0.9717237629146275
+      },
+      "non-fuzzer-marked": {
+        "numerator": 9647,
+        "total": 21635,
+        "classified": 14830,
+        "overall_share": 0.44589785070487636,
+        "classified_share": 0.6505057316250843
+      }
+    },
+    "overall_ratio": 2.138550878010859,
+    "classified_ratio": 1.4937973882060667
+  },
+  "llvm": {
+    "groups": {
+      "fuzzer-found": {
+        "numerator": 558,
+        "total": 705,
+        "classified": 582,
+        "overall_share": 0.7914893617021277,
+        "classified_share": 0.9587628865979382
+      },
+      "non-fuzzer-marked": {
+        "numerator": 3704,
+        "total": 14742,
+        "classified": 5284,
+        "overall_share": 0.2512549179215846,
+        "classified_share": 0.7009841029523088
+      }
+    },
+    "overall_ratio": 3.1501447543770964,
+    "classified_ratio": 1.3677384159782682
+  }
+}

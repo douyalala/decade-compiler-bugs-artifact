@@ -14,9 +14,12 @@ import sys
 from collections import Counter
 
 import numpy as np
-import matplotlib
-matplotlib.use('Agg')
-import matplotlib.pyplot as plt
+try:
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+except ImportError:  # figures are optional; the statistics below are not
+    plt = None
 from scipy.stats import chi2_contingency, mannwhitneyu
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -33,7 +36,7 @@ from common.component_keyword_analysis import (  # noqa: E402
 from common.paths import DATA_ROOT, result_dir  # noqa: E402
 
 DATASET_ROOT = str(DATA_ROOT)
-OUTPUT_DIR = str(result_dir('rq2'))
+OUTPUT_DIR = str(result_dir(os.environ.get('DECADE_BUGS_RESULT_SUBDIR', 'rq2')))
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 CATEGORIES = ['Crash', 'Correctness', 'Miscompilation',
@@ -110,6 +113,8 @@ def _write_symptom_csv(csv_path, fuzzer_ct, user_ct):
 
 
 def _bar_chart(fuzzer_ct, user_ct, out_path, title=None):
+    if plt is None:
+        return
     fuzzer_n = max(sum(fuzzer_ct.values()), 1)
     user_n = max(sum(user_ct.values()), 1)
     fuzzer_pct = [100.0 * fuzzer_ct[c] / fuzzer_n for c in CATEGORIES]
@@ -218,35 +223,38 @@ def _run_priority_gcc(instances, fuzzer_map):
             w.writerow([label, n] + counts + [f'{q:.2f}' for q in pcts])
 
     # Priority chart
-    x = np.arange(len(PRIORITIES))
-    width = 0.38
-    fuzzer_n = max(sum(fuzzer_ct.values()), 1)
-    user_n = max(sum(user_ct.values()), 1)
-    fuzzer_pct = [100.0 * fuzzer_ct[p] / fuzzer_n for p in PRIORITIES]
-    user_pct = [100.0 * user_ct[p] / user_n for p in PRIORITIES]
+    if plt is None:
+        print('  matplotlib unavailable; skipping figure')
+    else:
+        x = np.arange(len(PRIORITIES))
+        width = 0.38
+        fuzzer_n = max(sum(fuzzer_ct.values()), 1)
+        user_n = max(sum(user_ct.values()), 1)
+        fuzzer_pct = [100.0 * fuzzer_ct[p] / fuzzer_n for p in PRIORITIES]
+        user_pct = [100.0 * user_ct[p] / user_n for p in PRIORITIES]
 
-    fig, ax = plt.subplots(figsize=(9, 5))
-    b1 = ax.bar(x - width / 2, fuzzer_pct, width, label='fuzzer-found',
-                color=GROUP_COLORS['fuzzer-found'])
-    b2 = ax.bar(x + width / 2, user_pct, width, label='non-fuzzer-marked',
-                color=GROUP_COLORS['non-fuzzer-marked'])
-    ax.set_xticks(x)
-    ax.set_xticklabels(PRIORITIES, fontsize=16)
-    ax.set_ylabel('Share within group (%)', fontsize=18)
-    ax.tick_params(axis='y', labelsize=14)
-    ax.grid(axis='y', linestyle=':', alpha=0.5)
-    ax.legend(fontsize=15, frameon=False, loc='upper right')
-    for bars, pcts in [(b1, fuzzer_pct), (b2, user_pct)]:
-        for bar, pct in zip(bars, pcts):
-            if pct >= 1.5:
-                ax.text(bar.get_x() + bar.get_width() / 2,
-                        bar.get_height() + 0.5,
-                        f'{pct:.1f}%', ha='center', va='bottom', fontsize=11)
-    png_path = os.path.join(OUTPUT_DIR, 'fuzzer_user_priority_gcc.png')
-    fig.tight_layout()
-    fig.savefig(png_path, dpi=300, bbox_inches='tight')
-    plt.close(fig)
-    print(f'  Saved to: {png_path}')
+        fig, ax = plt.subplots(figsize=(9, 5))
+        b1 = ax.bar(x - width / 2, fuzzer_pct, width, label='fuzzer-found',
+                    color=GROUP_COLORS['fuzzer-found'])
+        b2 = ax.bar(x + width / 2, user_pct, width, label='non-fuzzer-marked',
+                    color=GROUP_COLORS['non-fuzzer-marked'])
+        ax.set_xticks(x)
+        ax.set_xticklabels(PRIORITIES, fontsize=16)
+        ax.set_ylabel('Share within group (%)', fontsize=18)
+        ax.tick_params(axis='y', labelsize=14)
+        ax.grid(axis='y', linestyle=':', alpha=0.5)
+        ax.legend(fontsize=15, frameon=False, loc='upper right')
+        for bars, pcts in [(b1, fuzzer_pct), (b2, user_pct)]:
+            for bar, pct in zip(bars, pcts):
+                if pct >= 1.5:
+                    ax.text(bar.get_x() + bar.get_width() / 2,
+                            bar.get_height() + 0.5,
+                            f'{pct:.1f}%', ha='center', va='bottom', fontsize=11)
+        png_path = os.path.join(OUTPUT_DIR, 'fuzzer_user_priority_gcc.png')
+        fig.tight_layout()
+        fig.savefig(png_path, dpi=300, bbox_inches='tight')
+        plt.close(fig)
+        print(f'  Saved to: {png_path}')
 
     print('\n=== GCC priority contingency ===')
     print(f'  fuzzer_n = {sum(fuzzer_ct.values())}, user_n = {sum(user_ct.values())}')

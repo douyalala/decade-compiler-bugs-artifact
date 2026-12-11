@@ -30,6 +30,21 @@ against attributed discoveries in published papers and official tool lists.
 list location, including verified GitHub-to-Bugzilla aliases. Unmarked reports
 can have unknown origins. Dataset-Patch inherits the Full label by tracker ID.
 
+## Discussion
+
+| Script | Output |
+|---|---|
+| `discussion/build_revised_labels.py` | Revised fuzzer/non-fuzzer labels from attributed discoveries |
+| `discussion/evaluate_human_labels.py` | Classifier accuracy and recall against the author labels |
+| `discussion/evaluate_symptom_labels.py` | Symptom confusion matrix against the author labels |
+| `discussion/summarise_channels.py` | Fuzzer share on Dataset-Full and Dataset-Patch |
+| `discussion/ablation_reporter.py` | Reporter ablation and classified-symptom comparisons |
+| `discussion/coverage_counts.py` | Component and symptom label coverage |
+
+These scripts score the classifier against `data/human-annotations` and write to
+`results/discussion`, leaving the published `results/rq2` numbers untouched. See
+[discussion/README.md](discussion/README.md) for the run order.
+
 ## RQ3
 
 | Script | Output |

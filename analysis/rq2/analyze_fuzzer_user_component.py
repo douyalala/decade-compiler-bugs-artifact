@@ -18,8 +18,9 @@ from scipy.stats import chi2_contingency
 
 GCC_DIR = str(GCC_FULL_DIR)
 LLVM_DIR = str(LLVM_FULL_DIR)
-OUT = str(result_dir('rq2'))
-CLASSIF = str(RESULTS_ROOT / 'rq2' / 'fuzzer_user_classification_full.json')
+RESULT_SUBDIR = os.environ.get('DECADE_BUGS_RESULT_SUBDIR', 'rq2')
+OUT = str(result_dir(RESULT_SUBDIR))
+CLASSIF = str(RESULTS_ROOT / RESULT_SUBDIR / 'fuzzer_user_classification_full.json')
 os.makedirs(OUT, exist_ok=True)
 
 
@@ -84,8 +85,7 @@ def compute(bugs, is_fuzzer_map, get_components, top_n=10, min_group_count=30):
 
     # Sort components by total count desc; report top N
     rows_out = []
-    for c in sorted(all_comps, key=lambda x: comp_counts_fuzzer[x] + comp_counts_user[x],
-                    reverse=True):
+    for c in sorted(all_comps, key=lambda x: (-(comp_counts_fuzzer[x] + comp_counts_user[x]), x)):
         f = comp_counts_fuzzer[c]
         u = comp_counts_user[c]
         fz_share = f / n_fuzzer if n_fuzzer else 0
@@ -108,7 +108,7 @@ def compute(bugs, is_fuzzer_map, get_components, top_n=10, min_group_count=30):
         'p_value': float(p),
         'dof': int(dof),
         'cramers_v': float(v),
-        'components_in_test': [c for c in filtered],
+        'components_in_test': sorted(filtered),
     }
 
 
