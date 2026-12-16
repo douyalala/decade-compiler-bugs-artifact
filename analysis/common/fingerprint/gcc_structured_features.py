@@ -1,17 +1,16 @@
-"""
-结构化测试特征提取模块。
+"""Extract structured features from GCC regression tests.
 
-从编译器 bug 的 test_patch 中提取三类结构化特征：
-1. 编译选项 (Compiler Options): 从 dg-options / dg-additional-options 提取编译 flag
-2. 语言特征 (Language Features): 从测试代码中提取语言关键字 + 测试套件类别
-3. 测试指令 (Test Directives): DejaGnu 指令全覆盖
-   - 执行类型 (dg-do compile/run/link)
-   - 期望诊断 (dg-error/warning/bogus + 诊断关键词分类)
-   - Scan dump pass 名称 (scan-tree-dump "..." "pass_name")
-   - Effective target 需求 (dg-require-effective-target)
-   - 其他指令 (dg-output, dg-module-cmi, dg-lto-*, dg-optimized)
+The extractor reads the test_patch field and produces three groups of
+prefixed tokens for TF-IDF retrieval.
 
-每类特征编码为带前缀的 token，供 TF-IDF 检索使用。
+1. Compiler options come from dg-options and dg-additional-options.
+2. Language features include keywords in the test code and the test suite
+   category inferred from its path.
+3. DejaGnu directives specify the test action (compile, run, or link),
+   expected diagnostics (dg-error, dg-warning, and dg-bogus), dump pass
+   names, and target requirements (dg-require-effective-target). The
+   extractor also handles dg-output, dg-module-cmi, dg-lto-*, and
+   dg-optimized and classifies diagnostic patterns by keyword.
 """
 
 import re
@@ -25,7 +24,7 @@ class StructuredFeatures(NamedTuple):
 
 
 # ============================================================
-# 1. 编译选项提取
+# 1. Compiler options
 # ============================================================
 
 _DG_OPTIONS_RE = re.compile(
@@ -50,7 +49,7 @@ def extract_compiler_options(test_code_lines: list[str]) -> list[str]:
 
 
 # ============================================================
-# 2. 语言特征提取 + 测试套件类别
+# 2. Language features and test suite categories
 # ============================================================
 
 _LANG_KEYWORDS = {
@@ -100,7 +99,7 @@ _LANG_PATTERNS = {k: re.compile(v) for k, v in _LANG_KEYWORDS.items()}
 
 _DEJAGNU_RE = re.compile(r'//\s*\{|/\*\s*\{|\{\s*dg-|\{\s*scan-|\{\s*run-')
 
-# 测试套件路径 → 类别（从 diff header 提取）
+# Map test paths in diff headers to test suite categories.
 _SUITE_CATEGORIES = [
     ("g++.dg/coroutines", "cpp_coroutines"),
     ("g++.dg/concepts", "cpp_concepts"),
@@ -140,14 +139,14 @@ def extract_language_features(test_code_lines: list[str],
                               test_suite_paths: list[str]) -> list[str]:
     tokens = set()
 
-    # 语言关键字
+    # Language keywords
     code_lines = [l for l in test_code_lines if not _DEJAGNU_RE.search(l)]
     code_text = "\n".join(code_lines)
     for name, pattern in _LANG_PATTERNS.items():
         if pattern.search(code_text):
             tokens.add(f"LANG_{name}")
 
-    # 测试套件类别
+    # Test suite categories
     for path in test_suite_paths:
         for prefix, category in _SUITE_CATEGORIES:
             if prefix in path:
@@ -158,10 +157,10 @@ def extract_language_features(test_code_lines: list[str],
 
 
 # ============================================================
-# 3. 测试指令提取（大幅增强）
+# 3. Test directives
 # ============================================================
 
-# 3a. 基础 dg-do / dg-error / dg-warning 等
+# 3a. Basic directives such as dg-do, dg-error, and dg-warning
 _BASIC_DIRECTIVE_PATTERNS = {
     "do_run": re.compile(r'\{\s*dg-do\s+run\b'),
     "do_compile": re.compile(r'\{\s*dg-do\s+compile\b'),
@@ -194,7 +193,7 @@ _BASIC_DIRECTIVE_PATTERNS = {
     "run_gcov": re.compile(r'\{\s*run-gcov'),
 }
 
-# 3b. Scan dump pass 名称提取
+# 3b. Pass names in dump scans
 _SCAN_PASS_RE = re.compile(
     r'\{\s*scan-(tree|ipa|rtl|lto|offload)-dump'
     r'(?:-(?:times|not))?\s+"[^"]*"\s+"(\w+)"'
@@ -206,7 +205,7 @@ _REQUIRE_TARGET_RE = re.compile(r'dg-require-effective-target\s+([\w+-]+)')
 # 3d. dg-add-options
 _ADD_OPTIONS_RE = re.compile(r'dg-add-options\s+([\w+-]+)')
 
-# 3e. 诊断关键词分类（从 dg-error/warning 的 pattern 中提取）
+# 3e. Diagnostic keywords in dg-error and dg-warning patterns
 _DIAG_KEYWORD_RE = re.compile(r'dg-(?:error|warning)\s+"([^"]{0,80})"')
 _DIAG_CATEGORIES = {
     "diag_overflow": re.compile(r'overflow', re.I),
@@ -235,18 +234,18 @@ def extract_directives(test_code_lines: list[str]) -> list[str]:
     tokens = set()
     text = "\n".join(test_code_lines)
 
-    # 基础指令类型
+    # Basic directive types
     for name, pattern in _BASIC_DIRECTIVE_PATTERNS.items():
         if pattern.search(text):
             tokens.add(f"DIR_{name}")
 
-    # Scan dump pass 名称
+    # Pass names in dump scans
     for m in _SCAN_PASS_RE.finditer(text):
         dump_type = m.group(1)    # tree/ipa/rtl/lto
         pass_name = m.group(2)    # vect/fre1/optimized/...
         tokens.add(f"PASS_{dump_type}_{pass_name}")
 
-    # Effective target 需求
+    # Effective target requirements
     for m in _REQUIRE_TARGET_RE.finditer(text):
         target = m.group(1)
         tokens.add(_normalize_token("TARGET_", target))
@@ -255,7 +254,7 @@ def extract_directives(test_code_lines: list[str]) -> list[str]:
     for m in _ADD_OPTIONS_RE.finditer(text):
         tokens.add(_normalize_token("ADDOPT_", m.group(1)))
 
-    # 诊断关键词分类
+    # Diagnostic keyword categories
     for m in _DIAG_KEYWORD_RE.finditer(text):
         diag_text = m.group(1)
         for cat_name, cat_pattern in _DIAG_CATEGORIES.items():
@@ -266,7 +265,7 @@ def extract_directives(test_code_lines: list[str]) -> list[str]:
 
 
 # ============================================================
-# 统一接口
+# Public interface
 # ============================================================
 
 def extract_structured_features(test_patch: str) -> StructuredFeatures:
@@ -291,7 +290,7 @@ def features_to_text(features: StructuredFeatures) -> str:
 
 
 # ============================================================
-# 辅助：从 test_patch diff 中提取信息
+# Helpers for parsing the test_patch diff
 # ============================================================
 
 _DIFF_HEADER_RE = re.compile(r"^diff --git a/(.+?) b/(.+?)$")
@@ -344,7 +343,7 @@ def _extract_test_suite_paths(patch: str) -> list[str]:
 
 
 # ============================================================
-# 调试 / 统计
+# Debugging and summary statistics
 # ============================================================
 
 if __name__ == "__main__":

@@ -67,3 +67,44 @@ unchanged; that is what allows the same code to score both label sets.
 - Percentages are derived from counts in the outputs; nothing here is typed in
   by hand. A value that appears in the manuscript must be traceable to a field
   in one of these files.
+
+## Dataset-Patch representativeness
+
+Run from the artifact root with Python 3.10 or later. The script uses the
+standard library and the supplied data, RQ1 intervals, and revised channel
+labels. It requires no model downloads or classifier training.
+
+```bash
+python3 analysis/discussion/compare_datasets.py
+```
+
+The [comparison tables](../../results/discussion/representativeness/) cover
+both compilers separately. To inspect every input record and the report
+matches, add `--records --output-dir path/to/output`. This also produces
+`full_reports.jsonl` and `patch_records.jsonl`, with the original shard,
+zero-based array index, report ID, and fix commit.
+
+- **Composition** counts the original records in each layer.
+  The columns `full_n` and `patch_n` give counts in that layer's categories.
+  The corresponding `*_denom` columns give denominators. `delta_pp` is
+  Patch minus Full in percentage points, computed before rounding.
+- **Retention** groups reports by their Full attributes. A report counts
+  once if any Patch record matches its compiler and tracker ID. Only the
+  compiler prefix is removed from the Patch ID. In `retention.csv`,
+  `retention_pct` equals 100 times `retained_n` divided by `full_n`.
+  The file includes overall and group-specific results.
+
+| File | Measurement |
+|---|---|
+| `symptom.csv` | RQ1 single-category classification on each layer's own fields. The denominator includes Uncategorized. Only Full has a `summary` field for title fallback. The optional Patch export also records the associated `full_symptom`. |
+| `component.csv` | Share of all records carrying each GCC component or explicit LLVM component label. LLVM labels may overlap. Records without component labels appear separately. |
+| `component_family.csv` | LLVM label prefixes before the first colon, counted once per family per record. |
+| `channel.csv` | Revised Full fuzzing markers from `results/discussion/fuzzer_user_classification_full.json`, transferred by report ID. Unmarked reports may have unknown origins. |
+| `priority.csv` | GCC P1 through P5 among valid priorities. The P1+P2 row combines two existing groups. Missing priorities have counts only. |
+| `lifecycle.csv` | Valid sample sizes and median days from `results/rq1/time_intervals_full_*.csv`. Each Patch record inherits its report's intervals and resolution source. Differences use unrounded medians. |
+
+T2–T4 uses every valid resolution interval. Both engagement phases use
+the same records with T2 ≤ T3 ≤ T4, as in the RQ1 table. GCC T1–T2 uses
+valid nonnegative reporting delays. LLVM T1 depends on running available
+regression tests on release binaries, so we omit that comparison.
+`NA` marks an undefined or inapplicable value.

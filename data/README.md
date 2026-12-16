@@ -12,9 +12,6 @@ of bug records.
 | `dataset_patch/gcc` | 12,858 | GCC bugs linked to fix and regression-test patches |
 | `dataset_patch/llvm` | 8,420 | LLVM bugs linked to fix and regression-test patches |
 
-LLVM Dataset-Patch has 8,377 unique `instance_id` values. Multiple rows for
-one issue represent distinct linked fix commits and are intentionally retained.
-
 ## Ground truth and model records
 
 | Path | Contents |

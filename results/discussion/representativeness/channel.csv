@@ -1,0 +1,5 @@
+compiler,category,full_n,full_denom,full_pct,patch_n,patch_denom,patch_pct,delta_pp,retained_n,retention_pct
+GCC,Fuzzer-found,1874,23509,7.97,1342,12858,10.44,2.47,1342,71.61
+GCC,Non-fuzzer-marked,21635,23509,92.03,11516,12858,89.56,-2.47,11516,53.23
+LLVM,Fuzzer-found,705,15447,4.56,515,8420,6.12,1.55,514,72.91
+LLVM,Non-fuzzer-marked,14742,15447,95.44,7905,8420,93.88,-1.55,7863,53.34

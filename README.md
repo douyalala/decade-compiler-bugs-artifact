@@ -17,10 +17,6 @@ analysis code, and the generated results.
 | Dataset-Full | 23,509 | 15,447 |
 | Dataset-Patch | 12,858 | 8,420 |
 
-LLVM Dataset-Patch contains 8,420 records and 8,377 unique `instance_id`
-values. Records are retained as distributed because an issue can be linked to
-multiple fix commits.
-
 ## Environment
 
 Python 3.10–3.13 and [uv](https://docs.astral.sh/uv/) are required.

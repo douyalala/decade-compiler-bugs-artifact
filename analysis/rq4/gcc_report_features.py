@@ -1,11 +1,9 @@
-"""
-从 bug report 文本（problem_statement）中提取结构化特征。
+"""Extract structured features from the problem_statement of a GCC bug report.
 
-与 structured_features.py 对应，但适配 report 格式：
-- 编译选项：从 gcc/g++/gfortran 命令行中提取，而非 dg-options
-- 语言特征：从 report 中的代码片段提取语言关键字
-- 指令/诊断信息：从 ICE 栈回溯、错误消息中提取 pass 名称和诊断类型
-- 目标架构：从 report 中提取 target triple 信息
+The extractor reads compiler options from gcc, g++, and gfortran command
+lines and language keywords from code snippets. It extracts pass names and
+diagnostic categories from internal compiler error (ICE) backtraces and
+error messages.
 """
 
 import re
@@ -19,7 +17,7 @@ class ReportFeatures(NamedTuple):
 
 
 # ============================================================
-# 1. 编译选项：从 gcc/g++/gfortran 命令行提取
+# 1. Compiler options from gcc, g++, and gfortran command lines
 # ============================================================
 
 _GCC_CMDLINE_RE = re.compile(
@@ -80,7 +78,7 @@ def extract_options_from_report(text: str) -> list[str]:
 
 
 # ============================================================
-# 2. 语言特征：从 report 中的代码片段提取
+# 2. Language features from code snippets in the report
 # ============================================================
 
 _LANG_KEYWORDS = {
@@ -149,7 +147,7 @@ def extract_lang_from_report(text: str, component: str = "") -> list[str]:
 
 
 # ============================================================
-# 3. 诊断信息：pass 名称、ICE 类型、错误分类
+# 3. Pass names, ICE types, and error categories
 # ============================================================
 
 _ICE_PASS_RE = re.compile(
@@ -259,7 +257,7 @@ def extract_directives_from_report(text: str, keywords: str = "") -> list[str]:
 
 
 # ============================================================
-# 统一接口
+# Public interface
 # ============================================================
 
 def extract_report_features(bug: dict) -> ReportFeatures:
@@ -285,7 +283,7 @@ def report_features_to_text(features: ReportFeatures) -> str:
 
 
 # ============================================================
-# 调试 / 统计
+# Debugging and summary statistics
 # ============================================================
 
 if __name__ == "__main__":

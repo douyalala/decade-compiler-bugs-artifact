@@ -45,6 +45,14 @@ These scripts score the classifier against `data/human-annotations` and write to
 `results/discussion`, leaving the published `results/rq2` numbers untouched. See
 [discussion/README.md](discussion/README.md) for the run order.
 
+### Dataset-Patch representativeness
+
+Run `python3 analysis/discussion/compare_datasets.py` to reproduce the
+[Full/Patch comparisons](../results/discussion/representativeness/) for
+symptoms, components, discovery channel, priority, and lifecycle. The
+[analysis notes](discussion/README.md#dataset-patch-representativeness)
+explain how the percentages are calculated.
+
 ### Section 4.1 trends by symptom and discovery channel
 
 From the artifact root, use the supplied RQ1 intervals and revised discussion
