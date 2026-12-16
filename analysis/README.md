@@ -45,6 +45,31 @@ These scripts score the classifier against `data/human-annotations` and write to
 `results/discussion`, leaving the published `results/rq2` numbers untouched. See
 [discussion/README.md](discussion/README.md) for the run order.
 
+### Section 4.1 trends by symptom and discovery channel
+
+From the artifact root, use the supplied RQ1 intervals and revised discussion
+labels. If rebuilding inputs, first follow the RQ1 and discussion instructions.
+
+```bash
+uv run python analysis/rq2/analyze_symptom_channel_trends.py
+uv run python analysis/rq2/plot_symptom_channel_trends.py
+```
+
+The scripts write to [symptom_channel_trends](../results/rq2/symptom_channel_trends/).
+Both annual and five-year tables group Dataset-Full reports by creation year
+(2016–2025). Five-year estimates pool individual reports. The scripts use
+the RQ1 symptom rules and the revised Full labels in results/discussion,
+joining on compiler and report ID. The interval files supply durations only.
+
+- counts.csv gives the fuzzer-found fraction within each symptom (figure A2)
+  and the corresponding counts (A1).
+- symptom_shares.csv gives each symptom's share within a channel, using all
+  or only classified reports (A3).
+- priority.csv uses GCC P1–P5 reports. The high-priority share combines P1 and P2 (B).
+- lifecycle.csv reports the median and valid count of finite, nonnegative
+  durations for each phase separately (C1 and C2). Blank estimates indicate
+  empty samples. The figures directory contains PDF and PNG versions.
+
 ## RQ3
 
 | Script | Output |
