@@ -105,6 +105,19 @@ uv run python analysis/rq1/analyze_symptoms_full.py
 
 Use `run_all.py` to satisfy cross-analysis dependencies automatically.
 
+### Audit of file names in RQ4 queries
+
+Run `uv run python analysis/rq4/audit_query_clues.py` from the artifact root. The audit reads the main split and saved rankings in `results/rq4/2024/`. It compares each cleaned test query with the eligible files modified by its fix. This comparison takes place after retrieval. Each input row is counted once per method, including rows with repeated report IDs.
+
+The following files are in [results/rq4/query_audit/](../results/rq4/query_audit/).
+
+- `queries.jsonl` lists matched files and the first correct file rank within the top five (`null` for a miss). Group A has a full target path or a directory suffix that identifies the file uniquely among eligible project paths. Group B has a complete target file name but no group A match. Group C has neither match. Matching is case sensitive and recognizes observed GCC `.c` to `.cc` renames. We flag ambiguous names and exclude a match if its directory suffix identifies a different file. Names without an extension require a directory or header notation. Function names and stack traces remain in the query.
+- `summary.csv` reports group sizes, shares and Top-5 hits for Base and Full. The columns `gain` and `loss` count queries hit only by Full and only by Base, respectively. The difference in percentage points is `pp = 100 × (gain − loss) / n`.
+- `cases.jsonl` pairs each cleaned query with its actual fix files and the historical reports that contributed positive votes to those files among the ten highest-ranked Full neighbors. The field `target_filename_present` refers only to the test query. Each voter includes its rank, cleaned text and the files it supported.
+- `full_neighbors.json` stores the ordered, positive-scoring neighbor row indices for each sampled query, keyed by compiler, method and query row. To reconstruct the indices from the vector cache created by `localize.py`, run `uv run python analysis/rq4/audit_query_clues.py --vectors .cache/rq4 --output .cache/query_audit`.
+
+For each compiler and retrieval method, we select two queries where Full hits a fix file in the top five and Base misses. We prioritize the highest-ranked hits, breaking ties by shuffling with seed `20261218` before a stable sort. The first query names a correctly ranked file by path or unambiguous file name. The second belongs to group C. We skip previously selected report IDs within each compiler. Selection proceeds through GCC and LLVM, each in BM25, BGE and Hybrid order.
+
 ## LLVM T1
 
 `data/llvm_t1/` contains qualified bug-by-release outcomes, regression-version fields, and release dates. The lifecycle analysis joins these fields by instance ID. LLVM versions use exact date matching; GCC retains its existing normalization. T1 intervals are computed only when their timestamps are chronologically valid.
