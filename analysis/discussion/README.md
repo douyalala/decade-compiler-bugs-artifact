@@ -108,3 +108,56 @@ the same records with T2 ≤ T3 ≤ T4, as in the RQ1 table. GCC T1–T2 uses
 valid nonnegative reporting delays. LLVM T1 depends on running available
 regression tests on release binaries, so we omit that comparison.
 `NA` marks an undefined or inapplicable value.
+
+## Lifecycle timestamps
+
+From the artifact root, run the following command in the project environment.
+Use --output-dir to write a separate copy of the results. The analysis reads
+the supplied RQ1 interval files, Dataset-Full and the revised Full discovery
+labels. It needs no network access or new change point detection.
+
+```bash
+python3 analysis/discussion/compare_lifecycle.py
+```
+
+### GCC annotation history
+
+The [field histories](../../data/lifecycle/gcc_known_to_fail.jsonl) cover the
+reports with T1 no later than T2 in the snapshot. The analysis reverses
+Bugzilla additions and removals from that snapshot, then replays them in
+order through 2025-12-31. Earlier Bugzilla edits sometimes replace a whole
+space-separated list. When old and new values overlap, both must match
+the complete states on their respective sides. The output identifies
+conflicts with the snapshot, composite snapshot tokens that would require
+retokenizing the original input, and reports with changes only after the
+study window. These reports stay in the original lifecycle results.
+
+The recording lag is the number of UTC calendar days from report creation
+to the first nonempty entry. A zero denotes the same day. Both the first
+entry and the snapshot use the original GCC release mapping. The paired
+comparison requires T1 no later than T2 in both states. For each statistic,
+the reduction is calculated as 100 × (snapshot − first entry) / snapshot
+before rounding. A positive change_days in the report file means the snapshot
+interval is longer.
+
+### T3 comparison groups
+
+A contains reports with a detected T3 and valid T2–T3, T3–T4 and T2–T4
+intervals. B contains reports without a detected T3. C contains the remaining
+reports with a detected T3. The detection comparison uses A plus C versus B.
+The decomposition comparison uses A versus B plus C.
+
+Both comparisons use the Full symptom, component and discovery rules from
+the dataset comparison. Component shares include unlabeled reports in their
+denominators and count a report once per component. P1/P2 uses GCC reports
+with priorities P1 through P5. T2–T4 medians use finite nonnegative durations.
+Differences are left group minus right group before rounding. Share differences
+are in percentage points and median differences are in days.
+
+### Output files
+
+The [lifecycle directory](../../results/discussion/lifecycle/) contains
+history_summary.json (recording lags, coverage and paired changes), paired.csv
+(one row per GCC report in the T1 analysis), t3_membership.csv (group for
+every Full report), t3_profiles.csv (counts, denominators and summaries) and
+t3_comparison.csv (differences between groups).

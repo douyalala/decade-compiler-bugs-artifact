@@ -81,3 +81,13 @@ text marker used by the analyses.
 `data/llvm_t1/` contains qualified bug-by-release outcomes, regression-version fields, and release dates. The lifecycle analysis joins these fields by instance ID. LLVM versions use exact date matching; GCC retains its existing normalization. T1 intervals are computed only when their timestamps are chronologically valid.
 
 For localization subgroup evaluation, `localization_discovery_labels.json` stores the curated discovery classification keyed by compiler and report ID (true for fuzzer-found). It is joined only after retrieval and ranking.
+
+## GCC version history
+
+[lifecycle/gcc_known_to_fail.jsonl](lifecycle/gcc_known_to_fail.jsonl) contains
+one record per GCC report with a valid T1–T2 interval. Each record contains
+the numeric Bugzilla report ID and its cf_known_to_fail changes in timestamp
+order. The changes contain only the UTC timestamp (when) and version strings
+(removed and added). The source is the public [GCC Bugzilla API](https://gcc.gnu.org/bugzilla/),
+queried via Bug.history on 2026-12-18. The analysis uses changes through
+2025-12-31. The file retains later changes so the date restriction can be audited.

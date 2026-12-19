@@ -1,0 +1,41 @@
+{
+  "total": 3417,
+  "status": {
+    "usable": 3401,
+    "history_snapshot_conflict": 7,
+    "composite_snapshot_token": 8,
+    "only_after_window": 1
+  },
+  "reconstructable": 3401,
+  "first_entry": {
+    "same_day": 1950,
+    "later_date": 1451
+  },
+  "same_day_pct": 57.34,
+  "entry_lag_days": {
+    "n": 3401,
+    "mean": 61.48,
+    "median": 0
+  },
+  "paired_n": 3274,
+  "valid_only_after_first_label": 127,
+  "paired_status": {
+    "same": 2991,
+    "earlier": 232,
+    "later": 51,
+    "first_after_report": 121,
+    "unmapped_first": 6
+  },
+  "mean": {
+    "first_days": 514.76,
+    "snapshot_days": 559.05,
+    "difference_days": 44.29,
+    "reduction_pct": 7.92
+  },
+  "median": {
+    "first_days": 257.0,
+    "snapshot_days": 273.0,
+    "difference_days": 16.0,
+    "reduction_pct": 5.86
+  }
+}
