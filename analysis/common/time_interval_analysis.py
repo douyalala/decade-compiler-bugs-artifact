@@ -342,7 +342,7 @@ def classify_by_symptom_category_llvm(labels: List[str]) -> List[str]:
     return matched if matched else ['Uncategorized']
 
 
-"""LLVM release dates for qualified R1-1 results; excluded RC labels omitted."""
+"""LLVM release dates for qualified T1 results; excluded RC labels omitted."""
 from datetime import datetime
 
 LLVM_VERSION_RELEASES = """LLVM 2.6.0	October 23, 2009

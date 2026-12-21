@@ -1,0 +1,19 @@
+{
+  "pairs": [
+    ["tutorial", "gcc", "options", "OPT_std_c__11", "c++"],
+    ["tutorial", "gcc", "lang", "LANG_virtual", "c++"],
+    ["tutorial", "gcc", "oracles", "DIR_expect_bogus", "Diagnostic"],
+    ["profile", "gcc", "options", "OPT_fprofile_generate", "gcov-profile"],
+    ["analyzer", "gcc", "options", "OPT_Wno_analyzer_too_complex", "analyzer"],
+    ["allocatable", "gcc", "lang", "LANG_fortran_allocatable", "fortran"],
+    ["subroutine", "gcc", "lang", "LANG_fortran_subroutine", "fortran"],
+    ["linalg", "llvm", "lang", "DIALECT_linalg", "mlir:linalg"]
+  ],
+  "backends": {
+    "AVR": ["avr"], "SystemZ": ["s390x"], "PowerPC": ["powerpc64", "powerpc64le"],
+    "SPIR-V": ["spirv", "spirv1_6", "spirv32", "spirv64"], "RISC-V": ["riscv32", "riscv64"],
+    "AMDGPU": ["amdgcn"], "DirectX": ["dxil"], "AArch64": ["aarch64", "arm64"], "X86": ["i686", "x86_64"]
+  },
+  "named_passes": ["PASS_tree_evrp", "PASS_instcombine"],
+  "diagnostic_expectations": ["DIR_expect_error", "DIR_expect_warning", "DIR_expect_note", "DIR_expect_message"]
+}

@@ -1,0 +1,13 @@
+compiler,family,distinct_tokens
+GCC,Shared language constructs,35
+LLVM,Normalized @llvm.* names,1145
+LLVM,Attribute keys and key-value pairs,143
+LLVM,IR attributes,70
+LLVM,IR opcodes,53
+LLVM,Shared language constructs,34
+LLVM,Calling conventions,23
+LLVM,MLIR dialects in test text,19
+LLVM,Named metadata,12
+LLVM,IR types,11
+LLVM,Additional language markers in test text,5
+LLVM,File formats from extensions,5

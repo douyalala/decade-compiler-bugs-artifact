@@ -84,6 +84,120 @@ joining on compiler and report ID. The interval files supply durations only.
 |---|---|
 | `rq3/extract_test_features.py` | Structured test fingerprints and coverage |
 | `rq3/compute_lift.py` | Option, language, and oracle lift tables |
+| `rq3/adjust_lift.py` | Exact enrichment tests and Benjamini–Yekutieli adjustment across all eligible pairs |
+| `rq3/audit_vocabulary.py` | Checks on the published features and vocabulary, with language tokens grouped by extraction rule |
+| `rq3/component_inputs.py` | Test-file formats and language vocabularies by tracker component |
+
+### Reproduce the vocabulary and file-type analysis
+
+From the repository root, run the following commands with Python 3.10 or later.
+They read the published features, Dataset-Patch records and lift results. Both
+scripts also run after the lift tests in `run_all.py`.
+
+    python analysis/rq3/audit_vocabulary.py --root . --out results/rq3/token_audit
+    python analysis/rq3/component_inputs.py --root . --out results/rq3/token_audit
+
+**Token sources.** Both compilers use diff headers to identify test files.
+Before computing coverage or lift, `extract_test_features.py` discards
+`SUITE_` markers that encode where developers placed tests. For LLVM, the
+extractor uses the extensions `.ll`, `.mlir`, `.td`, `.s` or `.asm`, and `.bc`
+to identify file formats. A patch containing a `.mlir` file enables dialect
+matching across the added test lines in that patch. For example,
+`DIALECT_linalg` requires a matching expression in the text. The directory
+name alone cannot produce this token.
+
+**Vocabulary.** The GCC extractor maps selected source constructs to fixed
+categories. For example, different `__builtin_*` names share `LANG_builtin`.
+LLVM reuses these rules and also distinguishes IR opcodes, attributes, types,
+calling conventions, metadata, MLIR dialects and normalized `@llvm.*` names.
+The `LANG_llvm_intr_` family includes intrinsics and other reserved symbols
+such as `@llvm.global_ctors`. The extractor retains up to three name segments
+and strips recognized type suffixes. The audit counts each distinct token once.
+Names that can be produced by both a shared rule and an LLVM-specific text
+rule, such as `LANG_openmp`, count in the shared family.
+
+**Test files.** Each Dataset-Patch row counts once per file type if at least
+one matching test file has a nonempty added line. The source group uses
+`.c`, `.cc`, `.cp`, `.cpp`, `.cppm`, `.cxx`, `.c++`, `.f`, `.for`, `.ftn`,
+`.f77`, `.f90`, `.f95`, `.f03`, `.f08` and `.f18`, ignoring case. The LLVM IR
+and MLIR groups use `.ll` and `.mlir`, respectively. Percentages use all
+Dataset-Patch rows for that compiler. Groups can overlap. File-format tokens
+check headers at patch level, so their frequencies can differ from counts
+of files with added lines.
+
+**Components.** As in the lift analysis, we keep the last metadata and feature
+row per report ID and use every explicit component assignment. Within each
+component we take the union of all observed language tokens, including rare
+ones. Different components can share tokens. A separate column excludes
+`LANG_llvm_intr_` names to show their contribution to vocabulary size. This
+comparison leaves the coverage and lift inputs unchanged.
+
+The [audit tables](../results/rq3/token_audit/) contain the following records.
+
+| File | Contents |
+|---|---|
+| `coverage_checks.csv` and `feature_checks.csv` | Coverage and vocabulary checks, plus directory, extension and dialect markers per feature row |
+| `language_families.csv` and `language_tokens.csv` | Distinct names per family and the family and row frequency of each language token |
+| `test_formats.csv` and `input_rows.csv` | File types and suffixes per compiler and per patch, component labels, and the last-row indicator for each report ID |
+| `component_vocabularies.csv` and `component_tokens.csv` | Counts and distinct names per component, with a flag for components meeting the lift target threshold |
+
+### Reproduce the lift tests
+
+From the repository root, run the following commands with Python 3.10 or later.
+The tests use the standard library. The analysis reads the existing test features
+and Dataset-Patch shards. It also runs after `compute_lift.py` in `run_all.py`.
+
+    python analysis/rq3/test_lift_exact.py
+    python analysis/rq3/adjust_lift.py
+
+The [results](../results/rq3/lift_significance/) cover compiler options and
+language features paired with components, and test oracles paired with symptoms.
+As in the original lift analysis, we retain the last record and feature row for
+each `instance_id` in shard and input order. A component observation is a
+report–component assignment. Reports without component labels contribute no
+component observations. Each report contributes one symptom observation,
+including `Uncategorized`. Reports with no tokens in the dimension still
+contribute to its denominator.
+
+For each pair, `N` counts observations, `X` counts observations with the token,
+`Y` counts observations with the target, and `C` counts co-occurrences.
+Lift is `C * N / (X * Y)`. For the one-sided enrichment test, each element
+of `strata` gives `[k, n, x, y, c]`. Within the stratum of reports with `k`
+components, `n` counts reports, `x` and `y` count reports with the token and
+the target respectively, and `c` counts reports with both. The component
+analysis counts a report with `k` labels in `k` assignments but at most once
+for any specific target. Symptom tests use a single stratum with `k = 1`.
+
+We use Fisher's exact test for GCC components and for symptoms in both
+compilers. For LLVM components we stratify by the number of distinct component
+labels on each report before filtering targets. Under the null, token sets are
+exchangeable among reports within each stratum. We keep each report's entire
+label set intact and convolve the stratum-specific hypergeometric distributions
+to obtain the probability of at least the observed total overlap.
+
+All pairs with `X >= 20` and `Y >= 20` form one family across both compilers
+and all three dimensions. We apply the Benjamini–Yekutieli (BY) procedure to
+this family, including pairs with zero overlap. The ranking threshold
+`C >= 5` is applied only for presentation. The test uses integer counts and
+60-digit decimal arithmetic for the final probabilities and adjustment.
+
+| File | Contents |
+|---|---|
+| [lift_pairs.csv](../results/rq3/lift_significance/lift_pairs.csv) | Every eligible pair, counts, strata, lift, raw one-sided `p`, adjusted `p_by`, and indicators for `display` (C ≥ 5), `positive` (lift > 1) and `pass_by` (p_by ≤ 0.05). |
+| [lift_maxima.csv](../results/rq3/lift_significance/lift_maxima.csv) | The maximum lift among pairs meeting the ranking threshold in each compiler and dimension. `paper_max` derives directly from the integer counts and `paper_p_by` gives the adjusted value to three significant digits. |
+| [lift_summary.csv](../results/rq3/lift_significance/lift_summary.csv) | Per-group counts of tests, displayed pairs, displayed positive pairs and their BY rejections. `all_pass` includes rejections below the ranking threshold. All decisions use the same global adjustment. |
+| [lift_examples.csv](../results/rq3/lift_significance/lift_examples.csv) | Pairs for the worked example, the reported associations and additional pass checks, matched by name using [lift_examples.json](rq3/lift_examples.json). |
+
+All six maximum-lift pairs and all pairs used as association examples in
+Section 5.2 (`role=association`) pass the BY adjustment at a false discovery
+rate of 0.05. The worked example in Section 5.1 (`role=illustration`) shows
+how to form pairs. The file also includes the other named-pass checks
+(`role=other_pass`), including those that did not pass the adjustment.
+
+The original lift CSV files retain their three-decimal values. Computing the
+two-decimal display directly from counts avoids double rounding. For example,
+the GCC language maximum for `LANG_atomic` and `c` is
+`17 * 12858 / (30 * 562)`, which rounds to 12.96.
 
 ## RQ4
 

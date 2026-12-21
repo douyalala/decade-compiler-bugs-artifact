@@ -49,6 +49,9 @@ def main() -> None:
 
     run("rq3/extract_test_features.py")
     run("rq3/compute_lift.py")
+    run("rq3/adjust_lift.py")
+    for script in ("audit_vocabulary", "component_inputs"):
+        run(f"rq3/{script}.py", "--root", ".", "--out", "results/rq3/token_audit")
 
     if not args.skip_rq4:
         run("rq4/localize.py", "--workers", str(min(args.threads, 4)))

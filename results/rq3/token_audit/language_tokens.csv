@@ -1,0 +1,1556 @@
+compiler,family,token,feature_rows
+GCC,Shared language constructs,LANG_alignas,48
+GCC,Shared language constructs,LANG_atomic,30
+GCC,Shared language constructs,LANG_attribute,2128
+GCC,Shared language constructs,LANG_auto,928
+GCC,Shared language constructs,LANG_builtin,2230
+GCC,Shared language constructs,LANG_concept,125
+GCC,Shared language constructs,LANG_consteval,36
+GCC,Shared language constructs,LANG_constexpr,835
+GCC,Shared language constructs,LANG_constinit,11
+GCC,Shared language constructs,LANG_coroutine,83
+GCC,Shared language constructs,LANG_cpp_module,649
+GCC,Shared language constructs,LANG_decltype,361
+GCC,Shared language constructs,LANG_fold_expr,638
+GCC,Shared language constructs,LANG_fortran_allocatable,503
+GCC,Shared language constructs,LANG_fortran_character,492
+GCC,Shared language constructs,LANG_fortran_subroutine,809
+GCC,Shared language constructs,LANG_fortran_use,1
+GCC,Shared language constructs,LANG_generic,13
+GCC,Shared language constructs,LANG_goto,317
+GCC,Shared language constructs,LANG_inline_asm,277
+GCC,Shared language constructs,LANG_lambda,339
+GCC,Shared language constructs,LANG_namespace,453
+GCC,Shared language constructs,LANG_openacc,43
+GCC,Shared language constructs,LANG_openmp,225
+GCC,Shared language constructs,LANG_override,36
+GCC,Shared language constructs,LANG_requires,202
+GCC,Shared language constructs,LANG_restrict,86
+GCC,Shared language constructs,LANG_setjmp,38
+GCC,Shared language constructs,LANG_static_assert,533
+GCC,Shared language constructs,LANG_structured_binding,34
+GCC,Shared language constructs,LANG_template,2191
+GCC,Shared language constructs,LANG_typedef,1682
+GCC,Shared language constructs,LANG_vector_type,318
+GCC,Shared language constructs,LANG_virtual,299
+GCC,Shared language constructs,LANG_volatile,539
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_flat_work_group_size,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_flat_work_group_size_1024_1024,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_num_vgpr,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_num_vgpr_11,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_num_vgpr_6,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_num_vgpr_9,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_sched_strategy,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_sched_strategy_max_memory_clause,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_waves_per_eu,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_waves_per_eu_4_10,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_waves_per_eu_6_6,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_waves_per_eu_9,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_approx_func_fp_math,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_approx_func_fp_math_false,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_approx_func_fp_math_true,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_correctly_rounded_divide_sqrt_fp_math,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_correctly_rounded_divide_sqrt_fp_math_false,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_denormal_fp_math,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_denormal_fp_math_f32,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_denormal_fp_math_f32_ieee_ieee,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_denormal_fp_math_ieee_dynamic,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_denormal_fp_math_ieee_ieee,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_denormal_fp_math_preserve_sign,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_disable_tail_calls,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_disable_tail_calls_false,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_exp_shader,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_exp_shader_cs,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_fp32_denorm_mode,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_fp32_denorm_mode_any,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_fp32_denorm_mode_ftz,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_frame_pointer,43
+LLVM,Attribute keys and key-value pairs,ATTRKV_frame_pointer_all,22
+LLVM,Attribute keys and key-value pairs,ATTRKV_frame_pointer_non_leaf,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_frame_pointer_none,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_frame_pointer_reserved,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_numthreads,25
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_numthreads_1_1_1,21
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_numthreads_1_2_1,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_numthreads_4_8_16,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_numthreads_8_1_1,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_shader,27
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_shader_compute,25
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_shader_pixel,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_shader_vertex,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_instrument_function_entry_inlined,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_instrument_function_entry_inlined_mcount,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_less_precise_fpmad,15
+LLVM,Attribute keys and key-value pairs,ATTRKV_less_precise_fpmad_false,15
+LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width,30
+LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_0,29
+LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_128,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_512,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_64,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim_false,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim_true,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math,18
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math_false,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math_true,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_jump_tables,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_jump_tables_false,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math,19
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math_false,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math_true,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_signed_zeros_fp_math,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_signed_zeros_fp_math_false,16
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_signed_zeros_fp_math_true,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_trapping_math,46
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_trapping_math_false,12
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_trapping_math_true,36
+LLVM,Attribute keys and key-value pairs,ATTRKV_probe_stack,5
+LLVM,Attribute keys and key-value pairs,ATTRKV_probe_stack___rust_probestack,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_probe_stack_inline_asm,4
+LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size,48
+LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size_5,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size_8,47
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu,47
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_apple_m1,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_arm7tdmi,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_core_avx2,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_cortex_a9,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_cortex_m7,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_generic,5
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_generic_rv64,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_gfx908,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_grace,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_hexagonv62,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_mips32r5,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_mips32r6,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_neoverse_512tvb,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_neoverse_v1,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_penryn,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_sifive_p670,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_skx,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_skylake,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_skylake_avx512,4
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_tigerlake,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_v4,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_x86_64,16
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_znver2,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_znver3,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features,71
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__64bit__v,4
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__64bit__v__zvl128b__zvl256b,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__64bit__v__zvl256b,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__avx512f,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__cx16__sse3__sahf,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__cx8__mmx__sse__sse2__x87,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__d32__vfp2__vfp3,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__f16c,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__fxsr__mmx__sse__sse2__x87,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__hard_quad_float,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__hvx__hvx_length128b,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__hvx_length128b,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__neon,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__outline_atomics,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__packets,2
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__reserved_r19__v60__long_calls,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__sme,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__soft_float,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__sve,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__sve__sme,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__sve__sme2,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__v,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__v68__long_calls,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__v8_2a__neon__sve,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_target_features__vfp2d16sp,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_trap_func_name,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_trap_func_name_trap_func,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_tune_cpu,10
+LLVM,Attribute keys and key-value pairs,ATTRKV_tune_cpu_cortex_a53,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_tune_cpu_generic,9
+LLVM,Attribute keys and key-value pairs,ATTRKV_uniform_work_group_size,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_uniform_work_group_size_false,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_unsafe_fp_math,15
+LLVM,Attribute keys and key-value pairs,ATTRKV_unsafe_fp_math_false,15
+LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float,20
+LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float_false,18
+LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float_true,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_vector_function_abi_variant,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_vector_function_abi_variant__ZGV_LLVM_M4v_foo_vector_foo_,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_zero_call_used_regs,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_zero_call_used_regs_used,1
+LLVM,IR attributes,ATTR_allockind,3
+LLVM,IR attributes,ATTR_allocptr,1
+LLVM,IR attributes,ATTR_allocsize,6
+LLVM,IR attributes,ATTR_alwaysinline,20
+LLVM,IR attributes,ATTR_argmem,4
+LLVM,IR attributes,ATTR_argmemonly,35
+LLVM,IR attributes,ATTR_builtin,3
+LLVM,IR attributes,ATTR_byval,53
+LLVM,IR attributes,ATTR_cold,13
+LLVM,IR attributes,ATTR_convergent,37
+LLVM,IR attributes,ATTR_dereferenceable,136
+LLVM,IR attributes,ATTR_elementtype,15
+LLVM,IR attributes,ATTR_hot,4
+LLVM,IR attributes,ATTR_immarg,87
+LLVM,IR attributes,ATTR_inaccessiblemem,4
+LLVM,IR attributes,ATTR_inaccessiblemem_or_argmemonly,1
+LLVM,IR attributes,ATTR_inaccessiblememonly,10
+LLVM,IR attributes,ATTR_inlinehint,2
+LLVM,IR attributes,ATTR_inreg,30
+LLVM,IR attributes,ATTR_memory,40
+LLVM,IR attributes,ATTR_memtag,3
+LLVM,IR attributes,ATTR_minsize,2
+LLVM,IR attributes,ATTR_mustprogress,17
+LLVM,IR attributes,ATTR_naked,1
+LLVM,IR attributes,ATTR_nest,19
+LLVM,IR attributes,ATTR_noalias,239
+LLVM,IR attributes,ATTR_nobuiltin,5
+LLVM,IR attributes,ATTR_nocallback,36
+LLVM,IR attributes,ATTR_noduplicate,1
+LLVM,IR attributes,ATTR_nofree,126
+LLVM,IR attributes,ATTR_noinline,107
+LLVM,IR attributes,ATTR_nomerge,4
+LLVM,IR attributes,ATTR_none,5
+LLVM,IR attributes,ATTR_nonlazybind,1
+LLVM,IR attributes,ATTR_nonnull,192
+LLVM,IR attributes,ATTR_norecurse,83
+LLVM,IR attributes,ATTR_noreturn,40
+LLVM,IR attributes,ATTR_nosanitize_coverage,1
+LLVM,IR attributes,ATTR_nosync,106
+LLVM,IR attributes,ATTR_noundef,418
+LLVM,IR attributes,ATTR_nounwind,447
+LLVM,IR attributes,ATTR_null_pointer_is_valid,1
+LLVM,IR attributes,ATTR_optnone,66
+LLVM,IR attributes,ATTR_optsize,22
+LLVM,IR attributes,ATTR_preallocated,1
+LLVM,IR attributes,ATTR_presplitcoroutine,3
+LLVM,IR attributes,ATTR_read,4
+LLVM,IR attributes,ATTR_readnone,118
+LLVM,IR attributes,ATTR_readonly,129
+LLVM,IR attributes,ATTR_readwrite,7
+LLVM,IR attributes,ATTR_returns_twice,2
+LLVM,IR attributes,ATTR_sanitize_address,5
+LLVM,IR attributes,ATTR_sanitize_hwaddress,2
+LLVM,IR attributes,ATTR_sanitize_memory,3
+LLVM,IR attributes,ATTR_sanitize_thread,3
+LLVM,IR attributes,ATTR_signext,72
+LLVM,IR attributes,ATTR_speculatable,80
+LLVM,IR attributes,ATTR_sret,52
+LLVM,IR attributes,ATTR_ssp,6
+LLVM,IR attributes,ATTR_sspreq,1
+LLVM,IR attributes,ATTR_sspstrong,6
+LLVM,IR attributes,ATTR_strictfp,2
+LLVM,IR attributes,ATTR_swifterror,4
+LLVM,IR attributes,ATTR_swiftself,2
+LLVM,IR attributes,ATTR_uwtable,28
+LLVM,IR attributes,ATTR_vscale_range,12
+LLVM,IR attributes,ATTR_willreturn,146
+LLVM,IR attributes,ATTR_write,9
+LLVM,IR attributes,ATTR_writeonly,76
+LLVM,IR attributes,ATTR_zeroext,52
+LLVM,Calling conventions,CCONV_aarch64_sve_vector_pcs,1
+LLVM,Calling conventions,CCONV_amdgpu_cs,6
+LLVM,Calling conventions,CCONV_amdgpu_gs,2
+LLVM,Calling conventions,CCONV_amdgpu_kernel,39
+LLVM,Calling conventions,CCONV_amdgpu_ps,6
+LLVM,Calling conventions,CCONV_amdgpu_vs,1
+LLVM,Calling conventions,CCONV_arm_aapcs_vfpcc,8
+LLVM,Calling conventions,CCONV_arm_aapcscc,5
+LLVM,Calling conventions,CCONV_coldcc,1
+LLVM,Calling conventions,CCONV_cxx_fast_tlscc,1
+LLVM,Calling conventions,CCONV_fastcc,44
+LLVM,Calling conventions,CCONV_ghccc,2
+LLVM,Calling conventions,CCONV_preserve_allcc,1
+LLVM,Calling conventions,CCONV_preserve_mostcc,4
+LLVM,Calling conventions,CCONV_spir_func,47
+LLVM,Calling conventions,CCONV_spir_kernel,6
+LLVM,Calling conventions,CCONV_swiftcc,3
+LLVM,Calling conventions,CCONV_swifttailcc,2
+LLVM,Calling conventions,CCONV_x86_fastcallcc,2
+LLVM,Calling conventions,CCONV_x86_intrcc,3
+LLVM,Calling conventions,CCONV_x86_regcallcc,3
+LLVM,Calling conventions,CCONV_x86_stdcallcc,1
+LLVM,Calling conventions,CCONV_x86_thiscallcc,16
+LLVM,MLIR dialects in test text,DIALECT_affine,6
+LLVM,MLIR dialects in test text,DIALECT_arith,2
+LLVM,MLIR dialects in test text,DIALECT_bufferization,8
+LLVM,MLIR dialects in test text,DIALECT_emitc,1
+LLVM,MLIR dialects in test text,DIALECT_func,16
+LLVM,MLIR dialects in test text,DIALECT_gpu,1
+LLVM,MLIR dialects in test text,DIALECT_linalg,25
+LLVM,MLIR dialects in test text,DIALECT_llvm,49
+LLVM,MLIR dialects in test text,DIALECT_math,1
+LLVM,MLIR dialects in test text,DIALECT_memref,60
+LLVM,MLIR dialects in test text,DIALECT_omp,22
+LLVM,MLIR dialects in test text,DIALECT_pdl,2
+LLVM,MLIR dialects in test text,DIALECT_scf,14
+LLVM,MLIR dialects in test text,DIALECT_shape,2
+LLVM,MLIR dialects in test text,DIALECT_spirv,5
+LLVM,MLIR dialects in test text,DIALECT_tensor,20
+LLVM,MLIR dialects in test text,DIALECT_tosa,3
+LLVM,MLIR dialects in test text,DIALECT_transform,13
+LLVM,MLIR dialects in test text,DIALECT_vector,6
+LLVM,Shared language constructs,LANG_alignas,25
+LLVM,File formats from extensions,LANG_asm_test,402
+LLVM,Shared language constructs,LANG_atomic,20
+LLVM,Shared language constructs,LANG_attribute,248
+LLVM,Shared language constructs,LANG_auto,549
+LLVM,Shared language constructs,LANG_builtin,198
+LLVM,Shared language constructs,LANG_concept,130
+LLVM,Shared language constructs,LANG_consteval,83
+LLVM,Shared language constructs,LANG_constexpr,536
+LLVM,Shared language constructs,LANG_constinit,12
+LLVM,Shared language constructs,LANG_coroutine,40
+LLVM,Shared language constructs,LANG_cpp_module,546
+LLVM,Additional language markers in test text,LANG_cuda,183
+LLVM,Shared language constructs,LANG_decltype,237
+LLVM,Additional language markers in test text,LANG_flang,134
+LLVM,Shared language constructs,LANG_fold_expr,363
+LLVM,Shared language constructs,LANG_fortran_allocatable,42
+LLVM,Shared language constructs,LANG_fortran_character,65
+LLVM,Shared language constructs,LANG_fortran_subroutine,162
+LLVM,Shared language constructs,LANG_generic,14
+LLVM,Shared language constructs,LANG_goto,20
+LLVM,Additional language markers in test text,LANG_hlsl,308
+LLVM,Shared language constructs,LANG_inline_asm,24
+LLVM,Shared language constructs,LANG_lambda,189
+LLVM,File formats from extensions,LANG_llvm_bc,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_ldaxr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_ldxr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_fcvtzs,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_fmulx,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld1x2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld1x3,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld1x4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld2,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld2lane,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld2r,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld3,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld3lane,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld3r,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld4,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld4lane,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_ld4r,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_sabd,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_saddlp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_shadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_sqadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_sqdmull,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_sqrdmlah,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_sqrdmlsh,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_sqsub,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_srhadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_st2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_st2lane,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_st4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_tbl2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_uabd,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_uhadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_umax,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_umaxv,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_urhadd,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_vcmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_vcvtfxs2fp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_vcvtfxu2fp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_vsli,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_neon_vsri,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_settag,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sme_mopa,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sme_read,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sme_zero,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_space,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_stlxr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_stxr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_abs,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_adclb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_adclt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_add,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_addhnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_addhnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_addp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_adrb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_adrd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_adrh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_adrw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_aesd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_aese,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_aesimc,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_aesmc,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_and,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_andv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_asr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_asrd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bcax,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bdep,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bext,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bfdot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bfmlalb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bfmlalt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bfmmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bgrp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bic,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_brka,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_brkb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_brkn,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_brkpa,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_brkpb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bsl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bsl1n,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_bsl2n,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cdot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_clasta,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_clastb,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cls,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_clz,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmpeq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmpge,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmpgt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmphi,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmphs,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmple,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmplo,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmpls,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmplt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cmpne,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cnot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cntb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cntd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cnth,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cntp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_cntw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_compact,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_convert,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_dup,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_dupq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_eor,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_eor3,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_eorbt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_eortb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_eorv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ext,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fabd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fabs,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_facge,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_facgt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fadda,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_faddp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_faddv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcmpeq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcmpge,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcmpgt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcmpne,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcmpuo,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcvt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcvtlt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcvtnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcvtx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcvtxnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcvtzs,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fcvtzu,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fdiv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fdivr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fexpa,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_flogb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmad,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmax,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmaxnm,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmaxnmp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmaxnmv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmaxp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmaxv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmin,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fminnm,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fminnmp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fminnmv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fminp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fminv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmlalb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmlalt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmls,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmlslb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmlslt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmsb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmul,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fmulx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fneg,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fnmad,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fnmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fnmls,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fnmsb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frecpe,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frecps,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frecpx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frinta,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frinti,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frintm,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frintn,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frintp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frintx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frintz,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frsqrte,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_frsqrts,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fscale,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fsqrt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fsub,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_fsubr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ftmad,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ftsmul,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ftssel,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_histcnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_histseg,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_index,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_insr,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_lasta,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_lastb,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ld1,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ld1ro,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ld1rq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ld2,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ld3,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ld4,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ldff1,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ldnf1,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ldnt1,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_lsl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_lsr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_mad,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_match,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_mla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_mls,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_msb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_mul,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_nand,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_nbsl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_neg,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_nmatch,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_nor,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_not,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_orn,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_orr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_orv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_pext,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_pfirst,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_pmul,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_pmullb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_pmullt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_pnext,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_prf,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_prfb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_prfd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_prfh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_prfw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ptest,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ptrue,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_punpkhi,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_punpklo,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_raddhnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_raddhnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rax1,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rbit,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rdffr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rev,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_revb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_revh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_revw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rshrnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rshrnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rsubhnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_rsubhnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_saba,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sabalb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sabalt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sabd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sabdlb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sabdlt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sadalp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_saddlb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_saddlbt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_saddlt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_saddv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_saddwb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_saddwt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sbclb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sbclt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_scvtf,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sdiv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sdivr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sdot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_setffr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_shadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_shrnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_shrnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_shsub,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_shsubr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sli,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sm4e,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sm4ekey,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smax,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smaxp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smaxv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smin,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sminp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sminv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smlalb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smlalt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smlslb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smlslt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smulh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smullb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_smullt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_splice,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqabs,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqcadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdecb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdecd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdech,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdecp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdecw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmlalb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmlalbt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmlalt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmlslb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmlslbt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmlslt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmulh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmullb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqdmullt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqincb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqincd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqinch,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqincp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqincw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqneg,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrdcmlah,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrdmlah,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrdmlsh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrdmulh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrshl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrshrnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrshrnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrshrunb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqrshrunt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqshl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqshlu,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqshrnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqshrnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqshrunb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqshrunt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqsub,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqsubr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqxtnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqxtnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqxtunb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sqxtunt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_srhadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sri,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_srshl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_srshr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_srsra,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sshllb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sshllt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ssra,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ssublb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ssublbt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ssublt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ssubltb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ssubwb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ssubwt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_st1,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_st2,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_st3,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_st4,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_stnt1,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sub,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_subhnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_subhnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_subr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sudot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sunpkhi,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sunpklo,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_suqadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sxtb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sxth,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_sxtw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_tbl,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_tbl2,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_tbx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_trn1,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_trn1q,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_trn2,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_trn2q,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_tuple,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uaba,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uabalb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uabalt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uabd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uabdlb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uabdlt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uadalp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uaddlb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uaddlt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uaddv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uaddwb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uaddwt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ucvtf,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_udiv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_udivr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_udot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uhadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uhsub,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uhsubr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umax,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umaxp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umaxv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umin,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uminp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uminv,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umlalb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umlalt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umlslb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umlslt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ummla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umulh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umullb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_umullt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqdecb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqdecd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqdech,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqdecp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqdecw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqincb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqincd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqinch,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqincp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqincw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqrshl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqrshrnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqrshrnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqshl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqshrnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqshrnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqsub,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqsubr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqxtnb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uqxtnt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_urecpe,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_urhadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_urshl,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_urshr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ursqrte,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ursra,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usdot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ushllb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_ushllt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usmmla,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usqadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usra,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usublb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usublt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usubwb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_usubwt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uunpkhi,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uunpklo,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uxtb,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uxth,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uxtw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uzp1,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uzp1q,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uzp2,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_uzp2q,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilege,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilegt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilehi,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilehs,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilele,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilelo,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilels,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilelt,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilerw,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_whilewr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_wrffr,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_xar,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_zip1,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_zip1q,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_zip2,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_sve_zip2q,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_abs,22
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_acos,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_adjust_trampoline,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_addrspacecast_nonnull,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_ballot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_cvt_pkrtz,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_dispatch_ptr,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_exp,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_exp_compr,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_fcmp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_fdot2_bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_global_atomic,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_icmp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_image_sample,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_image_store,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_implicitarg_ptr,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_interp_inreg,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_interp_mov,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_is_private,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_is_shared,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_kernel_kernel_lds_recursion,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_kill,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_lds_param,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_log,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_make_buffer,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_mbcnt_hi,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_mbcnt_lo,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_module_lds,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_mul_u24,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_permlane16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_permlane64,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_permlane64_bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_permlanex16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_ps_live,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_queue_ptr,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_raw_ptr,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_readfirstlane,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_readlane,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_rsq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_s_barrier,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_s_buffer,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_s_getpc,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_s_memtime,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_s_sendmsg,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_s_sendmsghalt,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_set_inactive,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_struct_buffer,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_update_dpp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_workgroup_id,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_workitem_id,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_amdgcn_writelane,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arithmetic_fence,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arithmetic_fence_int,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_ldaex,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_ldrex,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_mve_vctp32,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_mve_vst2q,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_mve_vst4q,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vld1x2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vld1x3,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vld1x4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vqrdmlah,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vqrdmlsh,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vst1x2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vst1x3,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_neon_vst1x4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_smlad,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_stlex,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_arm_strex,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_asin,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_assume,62
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_atan,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_atan2,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_bitreverse,9
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_bpf_passthrough,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_bpf_preserve_enum,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_bpf_preserve_type,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_bswap,13
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_call_preallocated_setup,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_canonicalize,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ceil,14
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ceil_bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_clear_cache,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_compiler_used,10
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_convert_from_fp16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_convert_to_fp16,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_copysign,18
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_align,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_alloc,10
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_alloca_alloc,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_alloca_free,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_alloca_get,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_await_suspend,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_begin,16
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_destroy,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_end,16
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_frame,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_free,13
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_id,18
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_id_retcon,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_opt_blocker,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_prepare_retcon,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_promise,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_resume,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_save,13
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_size,15
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_subfn_addr,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_suspend,17
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_suspend_retcon,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_cos,15
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_cos_fp128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_cosh,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ctlz,18
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ctpop,28
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_cttz,29
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dbg,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dbg_addr,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dbg_assign,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dbg_declare,29
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dbg_label,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dbg_value,65
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_debugtrap,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_donothing,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_any,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_asdouble,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_bufferUpdateCounter_tdx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_clamp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_degrees,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_discard,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_dot,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_dot2,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_dot2add,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_dot3,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_dot4,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_dot4add,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_dot4add_u8packed,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_fdot,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_firstbitlow,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_firstbitshigh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_firstbituhigh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_flattened_thread,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_frac,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_frac_v2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_frac_v3,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_frac_v4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_group_id,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_group_memory,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_handle_fromBinding,13
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_imad,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_isinf,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_length,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_lerp,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_nclamp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_normalize,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_radians,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_resource_getpointer,9
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_resource_handlefrombinding,30
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_resource_handlefromimplicitbinding,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_resource_load,12
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_resource_store,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_resource_updatecounter,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_rsqrt,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_saturate,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_sclamp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_sdot,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_splitdouble,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_thread_id,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_typedBufferLoad,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_typedBufferLoad_checkbit,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_typedBufferStore,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_typedBufferStore_tdx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_uclamp,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_udot,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_umad,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_updateCounter,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_wave_active,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_wave_all,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_wave_any,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_wave_getlaneindex,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_wave_is,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_wave_readlane,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_dx_wave_reduce,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_eh_exceptioncode,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_eh_sjlj_longjmp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_eh_typeid_for,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_eh_unwind_init,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_embedded_object,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_exp,13
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_exp10,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_exp2,12
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_expect,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_expect_with_probability,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experiment_stackmap,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_acos,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_asin,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_atan,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_atan2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_ceil,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_cos,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_cosh,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_exp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_exp2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fadd,10
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fcmp,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fcmps,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fdiv,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_floor,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fma,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fmul,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fmuladd,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fpext,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fptosi,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fptoui,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fptrunc,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_frem,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_fsub,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_llrint,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_llround,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_log,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_log10,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_log2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_lrint,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_lround,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_maximum,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_maxnum,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_minimum,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_minnum,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_nearbyint,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_pow,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_powi,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_rint,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_round,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_roundeven,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_sin,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_sinh,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_sitofp,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_sqrt,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_tan,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_tanh,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_trunc,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_constrained_uitofp,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_convergence_anchor,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_convergence_entry,11
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_convergence_loop,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_cttz_elts,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_deoptimize,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_deoptimize_isVoid,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_gc_relocate,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_gc_result,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_gc_statepoint,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_get_vector,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_guard,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_noalias_scope,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_stackmap,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_stepvector,14
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_compress,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_deinterleave2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_extract,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_insert,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_interleave2,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_partial,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_reduce,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_reverse,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vector_splice,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vp_reverse,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vp_splice,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_vp_strided,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_experimental_widenable_condition,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fabs,40
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fabs_bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fabs_v2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fabs_v3,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fabs_v4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fake_use,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_flog,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_flog10,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_flog2,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_floor,15
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_floor_bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fma,17
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fmuladd,23
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fnearbyint,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fpround,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fptosi_sat,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fptoui_sat,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_frameaddress,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_frexp,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fshl,20
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_fshr,11
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_gcread,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_gcroot,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_gcwrite,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_get_active_lane,12
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_get_dynamic_area,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_get_fpenv_iXLen,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_global_annotations,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_global_ctors,23
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_global_dtors,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_hexagon_V6_valignb,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_icall_branch_funnel,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_init_trampoline,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_instrprof_increment,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_instrprof_timestamp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_invariant_end,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_invariant_start,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_is_constant,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_is_fpclass,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_is_fpclass_ppcf128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_launder_invariant_group,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ldexp,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_lifetime,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_lifetime_end,55
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_lifetime_start,56
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_llrint,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_llround,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_load_relative,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_localaddress,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_localescape,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_localrecover,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_log,11
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_log10,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_log2,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_csrrd_w,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_csrwr_w,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_csrxchg_w,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrrd_b,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrrd_d,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrrd_h,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrrd_w,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrwr_b,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrwr_d,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrwr_h,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_loongarch_iocsrwr_w,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_lrint,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_lround,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_masked_expandload,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_masked_gather,33
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_masked_load,19
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_masked_scatter,32
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_masked_store,24
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_matrix_column_major,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_matrix_multiply,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_matrix_transpose,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_maximum,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_maximumnum,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_maxnum,22
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_memcpy,101
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_memcpy_inline,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_memmove,11
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_memset,59
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_memset_inline,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_minimum,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_minimumnum,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_minnum,18
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_modf,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_nearbyint,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_nvvm_bar_sync,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_nvvm_barrier0,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_nvvm_read_ptx,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_nvvm_suld_2d,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_nvvm_tex_unified,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_arc_annotation,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_autorelease,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_autoreleasePoolPop,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_autoreleasePoolPush,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_autoreleaseReturnValue,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_clang_arc,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_copyWeak,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_destroyWeak,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_initWeak,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_loadWeak,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_loadWeakRetained,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_moveWeak,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_release,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_retain,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_retainAutorelease,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_retainAutoreleaseReturnValue,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_retainAutoreleasedReturnValue,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_retainBlock,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_retainedObject,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_storeStrong,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_storeWeak,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_unretainedObject,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_unretainedPointer,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objc_unsafeClaimAutoreleasedReturnValue,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_objectsize,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_pow,10
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_powi,14
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_powi_half,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_crypto,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vbpermd,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vcmpeqfp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vcmpequb,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vcmpequh,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vcmpequw,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vperm,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vrldmi,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vrldnm,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vrlwmi,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_altivec_vrlwnm,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_cfence,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_mffsl,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_mma_disassemble,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_mma_pmxvf64gernn,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_mma_xvf32ger,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_mma_xvf64gernp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_mtfsf,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_readflm,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_setflm,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_setrnd,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_vsx_assemble,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_vsx_disassemble,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_vsx_lxvp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_vsx_stxvp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ppc_vsx_xvcvsphp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_prefetch,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_preserve_array_access,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_preserve_struct_access,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_pseudoprobe,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ptr_annotation,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ptrauth_blend,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ptrauth_sign,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ptrmask,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_public_type_test,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_read_register,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_readcyclecounter,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_rem,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_reset_fpenv,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_returnaddress,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_rint,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_masked_strided,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_pause,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_sf_vc,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vadd,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vfadd,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vfslide1down,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vle_mask,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vleff,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vmerge,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vmsge,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vmsge_mask,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vmsgeu,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vmsgeu_mask,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vse,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vsetvli_iXLen,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_riscv_vsetvlimax_iXLen,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_round,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_round_bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_roundeven,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_tdc,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vacccq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vaccq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vacq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vbperm,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vgfmag,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vgfmg,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vmslg,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vperm,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vsbcbiq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vsbiq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vscbiq,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vsumqf,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_s390_vsumqg,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sadd_sat,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sadd_with_overflow,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_scmp,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sdiv_fix,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_seh_scope_begin,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_seh_scope_end,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_seh_try_begin,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_seh_try_end,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_set_fpenv,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_set_fpenv_iXLen,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sideeffect,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sin,16
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sincos,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sinh,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_smax,58
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_smin,36
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_smul_fix,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_smul_fix_sat,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_smul_with_overflow,9
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_any,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_degrees,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_discard,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_distance,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_dot4add,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_dot4add_u8packed,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_faceforward,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_fdot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_firstbitlow,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_firstbitshigh,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_firstbituhigh,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_frac,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_group_id,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_handle_fromBinding,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_length,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_lerp,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_nclamp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_radians,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_reflect,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_refract,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_resource_getpointer,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_resource_handlefrombinding,9
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_rsqrt,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_sclamp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_sdot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_selection_merge,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_smoothstep,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_thread_id,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_uclamp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_udot,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_wave_active,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_wave_any,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_wave_readlane,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_spv_wave_reduce,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sqrt,21
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ssa_copy,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_sshl_sat,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ssub_sat,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ssub_with_overflow,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_stackprotector,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_stackprotectorcheck,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_stackrestore,10
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_stacksave,9
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_stepvector,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_strip_invariant_group,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_swift_async_context,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_tan,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_tan_fp128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_tanh,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_thread_pointer,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_threadlocal_address,7
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_trap,12
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_trunc,11
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_trunc_bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_trunc_ppcf128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_type_checked_load,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_type_test,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_uadd_sat,11
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_uadd_with_overflow,16
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ubsantrap,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ucmp,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_umax,38
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_umin,38
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_umul_fix,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_umul_fix_sat,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_umul_with_overflow,14
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_used,13
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_usub_sat,9
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_usub_with_overflow,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_va_copy,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_va_end,6
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_va_start,16
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_var_annotation,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_deinterleave2,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_deinterleave3,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_deinterleave4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_extract,10
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_extract_v,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_insert,42
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_interleave2,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_interleave4,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_add,50
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_and,24
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_fadd,16
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_fmax,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_fmaximum,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_fmin,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_fminimum,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_fmul,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_mul,17
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_or,44
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_smax,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_smin,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_umax,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_umin,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vector_reduce_xor,11
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_add,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fabs,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fadd,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fdiv,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fma,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fmuladd,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fpext,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fptosi,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fptoui,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fptrunc,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_fsub,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_gather,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_load,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_merge,3
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_scatter,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_sext,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_sitofp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_sqrt,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_store,8
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_trunc,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_uitofp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vp_zext,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_vscale,30
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_wasm_catch,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_wasm_get_ehselector,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_wasm_get_exception,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_wasm_memory_size,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_wasm_relaxed_laneselect,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_wasm_rethrow,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_wasm_throw,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_write_register,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx2_permd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx2_permps,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx2_phadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx2_phsub,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx2_pshuf,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_mask,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_min,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_permvar,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_pshuf,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_psll,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_vcvtss2usi32,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_vpdpwssd,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512_vpermi2var,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512bf16_cvtne2ps2bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512bf16_cvtneps2bf16,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512bf16_dpbf16ps,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx512bf16_mask,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx_blendv,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx_hadd,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx_maskstore,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx_vtestc,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_avx_vtestz,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_bmi_pdep,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_bmi_pext,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_cast_tile,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_cast_vector,2
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_mmx_psrai,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_mwaitx,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_pclmulqdq,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_pclmulqdq_256,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_pclmulqdq_512,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse2_cmp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse2_mfence,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse2_packuswb,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse2_psad,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse2_psll,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse3_addsub,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse41_packusdw,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse41_ptestc,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse_cvttss2si,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse_pshuf,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_sse_rcp,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_ssse3_phadd,5
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_ssse3_phsub,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_ssse3_pshuf,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tdpbf16ps_internal,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tdpbf8ps_internal,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tdpbhf8ps_internal,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tdpfp16ps,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tdphbf8ps_internal,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tdphf8ps_internal,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tilestored64_internal,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_tilezero_internal,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vcvtph2ps_128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vcvtph2ps_256,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vcvtps2ph_128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8affineinvqb_128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8affineinvqb_256,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8affineinvqb_512,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8affineqb_128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8affineqb_256,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8affineqb_512,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8mulb_128,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8mulb_256,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8mulb_512,1
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_xbegin,1
+LLVM,File formats from extensions,LANG_llvm_ir,3618
+LLVM,File formats from extensions,LANG_mlir,420
+LLVM,Shared language constructs,LANG_namespace,924
+LLVM,Shared language constructs,LANG_openacc,5
+LLVM,Additional language markers in test text,LANG_opencl,39
+LLVM,Shared language constructs,LANG_openmp,233
+LLVM,Shared language constructs,LANG_override,42
+LLVM,Additional language markers in test text,LANG_polly,19
+LLVM,Shared language constructs,LANG_requires,311
+LLVM,Shared language constructs,LANG_restrict,9
+LLVM,Shared language constructs,LANG_setjmp,5
+LLVM,Shared language constructs,LANG_static_assert,390
+LLVM,Shared language constructs,LANG_structured_binding,45
+LLVM,File formats from extensions,LANG_tblgen,42
+LLVM,Shared language constructs,LANG_template,1006
+LLVM,Shared language constructs,LANG_typedef,261
+LLVM,Shared language constructs,LANG_vector_type,184
+LLVM,Shared language constructs,LANG_virtual,132
+LLVM,Shared language constructs,LANG_volatile,165
+LLVM,Named metadata,MD_absolute_symbol,1
+LLVM,Named metadata,MD_alias_scope,41
+LLVM,Named metadata,MD_associated,8
+LLVM,Named metadata,MD_callees,1
+LLVM,Named metadata,MD_dbg,174
+LLVM,Named metadata,MD_kcfi_type,1
+LLVM,Named metadata,MD_noalias,50
+LLVM,Named metadata,MD_nosanitize,7
+LLVM,Named metadata,MD_prof,34
+LLVM,Named metadata,MD_range,24
+LLVM,Named metadata,MD_section_prefix,1
+LLVM,Named metadata,MD_tbaa,78
+LLVM,IR opcodes,OP_addrspacecast,67
+LLVM,IR opcodes,OP_alloca,485
+LLVM,IR opcodes,OP_ashr,89
+LLVM,IR opcodes,OP_atomicrmw,24
+LLVM,IR opcodes,OP_bitcast,360
+LLVM,IR opcodes,OP_br,1149
+LLVM,IR opcodes,OP_call,2260
+LLVM,IR opcodes,OP_callbr,19
+LLVM,IR opcodes,OP_catchpad,20
+LLVM,IR opcodes,OP_catchswitch,19
+LLVM,IR opcodes,OP_cleanuppad,16
+LLVM,IR opcodes,OP_cmpxchg,16
+LLVM,IR opcodes,OP_extractelement,293
+LLVM,IR opcodes,OP_extractvalue,110
+LLVM,IR opcodes,OP_fadd,162
+LLVM,IR opcodes,OP_fcmp,118
+LLVM,IR opcodes,OP_fdiv,47
+LLVM,IR opcodes,OP_fence,3
+LLVM,IR opcodes,OP_fmul,137
+LLVM,IR opcodes,OP_fneg,44
+LLVM,IR opcodes,OP_fptosi,44
+LLVM,IR opcodes,OP_fptoui,22
+LLVM,IR opcodes,OP_freeze,76
+LLVM,IR opcodes,OP_fsub,70
+LLVM,IR opcodes,OP_getelementptr,821
+LLVM,IR opcodes,OP_icmp,1120
+LLVM,IR opcodes,OP_indirectbr,10
+LLVM,IR opcodes,OP_insertelement,388
+LLVM,IR opcodes,OP_insertvalue,32
+LLVM,IR opcodes,OP_invoke,78
+LLVM,IR opcodes,OP_landingpad,37
+LLVM,IR opcodes,OP_load,1220
+LLVM,IR opcodes,OP_lshr,157
+LLVM,IR opcodes,OP_phi,813
+LLVM,IR opcodes,OP_resume,25
+LLVM,IR opcodes,OP_ret,2829
+LLVM,IR opcodes,OP_sdiv,86
+LLVM,IR opcodes,OP_select,492
+LLVM,IR opcodes,OP_sext,262
+LLVM,IR opcodes,OP_shl,247
+LLVM,IR opcodes,OP_shufflevector,425
+LLVM,IR opcodes,OP_sitofp,67
+LLVM,IR opcodes,OP_srem,48
+LLVM,IR opcodes,OP_store,1239
+LLVM,IR opcodes,OP_switch,144
+LLVM,IR opcodes,OP_trunc,350
+LLVM,IR opcodes,OP_udiv,66
+LLVM,IR opcodes,OP_uitofp,45
+LLVM,IR opcodes,OP_unreachable,171
+LLVM,IR opcodes,OP_urem,104
+LLVM,IR opcodes,OP_va_arg,9
+LLVM,IR opcodes,OP_xor,284
+LLVM,IR opcodes,OP_zext,442
+LLVM,IR types,TYPE_addrspace,163
+LLVM,IR types,TYPE_fixed_vec,1274
+LLVM,IR types,TYPE_scalable_vec,151
+LLVM,IR types,TYPE_target_aarch64_svcount,2
+LLVM,IR types,TYPE_target_avx,1
+LLVM,IR types,TYPE_target_avx512f,3
+LLVM,IR types,TYPE_target_default,3
+LLVM,IR types,TYPE_target_sometarget_sometype,1
+LLVM,IR types,TYPE_target_spirv_Queue,1
+LLVM,IR types,TYPE_target_spirv_Sampler,1
+LLVM,IR types,TYPE_target_sse4_2,1

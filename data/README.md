@@ -17,7 +17,7 @@ of bug records.
 | Path | Contents |
 |---|---|
 | `human-annotations/gcc.jsonl`, `human-annotations/llvm.jsonl` | Author labels for the 240-report validation sample: `id`, `channel` (four-way), `symptom` (six-way). Nothing else is recorded; the review protocol is documented in the manuscript. |
-| `models/bge-large-en.json` | Encoder identity and configuration (max positions, hidden size, layers) used by the RQ2 classifier and the R2-6 retrieval. |
+| `models/bge-large-en.json` | Encoder identity and configuration (max positions, hidden size, layers) used by the RQ2 classifier and RQ4 file localization. |
 
 ## Common fields
 
@@ -65,7 +65,7 @@ test.
 | `buggy_commit` | Bug-inducing or pre-fix commit metadata |
 | `fix_at`, `last_fix_at` | Fix timestamps used by lifecycle analyses |
 | `regression` | Regression-version metadata |
-| `fail2pass` | Paths of committed regression-test files |
+| `fail2pass` | Paths of committed regression-test files. This list records file names only and contains no pre-fix or post-fix execution outcomes. |
 
 For LLVM, `problem_statement` is the issue title followed by the initial issue
 body, and `problem_statement_source` is
