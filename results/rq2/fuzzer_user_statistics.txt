@@ -2,15 +2,15 @@ Fuzzing-marker statistical tests
 ======================================================================
 
 GCC symptom (2x6)
-  fuzzer_n = 1790, user_n = 21719
-  chi2 = 1845.39, dof = 5, p = 0.0000e+00, Cramer V = 0.280
+  fuzzer_n = 1662, user_n = 18512
+  chi2 = 1567.45, dof = 5, p = 0.0000e+00, Cramer V = 0.279
 
 LLVM symptom (2x6)
-  fuzzer_n = 571, user_n = 14876
-  chi2 = 1107.69, dof = 5, p = 2.8919e-237, Cramer V = 0.268
+  fuzzer_n = 681, user_n = 13762
+  chi2 = 1036.41, dof = 5, p = 7.8855e-222, Cramer V = 0.268
 
 GCC priority (P1..P5 as ordinal 1..5)
-  fuzzer_n = 1790, user_n = 21719
-  Mann-Whitney U = 15377057.5, p = 1.6471e-74
-  mean priority score: fuzzer = 2.41, user = 2.75
-  chi2 (2x5) = 364.27, dof = 4, p = 1.4571e-77, Cramer V = 0.124
+  fuzzer_n = 1662, user_n = 18512
+  Mann-Whitney U = 11999650.5, p = 5.1897e-74
+  mean priority score: fuzzer = 2.38, user = 2.73
+  chi2 (2x5) = 346.46, dof = 4, p = 1.0210e-73, Cramer V = 0.131

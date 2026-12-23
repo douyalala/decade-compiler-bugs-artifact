@@ -1,39 +1,39 @@
 compiler,family,token,feature_rows
-GCC,Shared language constructs,LANG_alignas,48
-GCC,Shared language constructs,LANG_atomic,30
-GCC,Shared language constructs,LANG_attribute,2128
-GCC,Shared language constructs,LANG_auto,928
-GCC,Shared language constructs,LANG_builtin,2230
-GCC,Shared language constructs,LANG_concept,125
-GCC,Shared language constructs,LANG_consteval,36
-GCC,Shared language constructs,LANG_constexpr,835
-GCC,Shared language constructs,LANG_constinit,11
+GCC,Shared language constructs,LANG_alignas,39
+GCC,Shared language constructs,LANG_atomic,21
+GCC,Shared language constructs,LANG_attribute,1923
+GCC,Shared language constructs,LANG_auto,860
+GCC,Shared language constructs,LANG_builtin,2061
+GCC,Shared language constructs,LANG_concept,119
+GCC,Shared language constructs,LANG_consteval,35
+GCC,Shared language constructs,LANG_constexpr,774
+GCC,Shared language constructs,LANG_constinit,10
 GCC,Shared language constructs,LANG_coroutine,83
-GCC,Shared language constructs,LANG_cpp_module,649
-GCC,Shared language constructs,LANG_decltype,361
-GCC,Shared language constructs,LANG_fold_expr,638
-GCC,Shared language constructs,LANG_fortran_allocatable,503
-GCC,Shared language constructs,LANG_fortran_character,492
-GCC,Shared language constructs,LANG_fortran_subroutine,809
+GCC,Shared language constructs,LANG_cpp_module,557
+GCC,Shared language constructs,LANG_decltype,327
+GCC,Shared language constructs,LANG_fold_expr,566
+GCC,Shared language constructs,LANG_fortran_allocatable,395
+GCC,Shared language constructs,LANG_fortran_character,406
+GCC,Shared language constructs,LANG_fortran_subroutine,663
 GCC,Shared language constructs,LANG_fortran_use,1
-GCC,Shared language constructs,LANG_generic,13
-GCC,Shared language constructs,LANG_goto,317
-GCC,Shared language constructs,LANG_inline_asm,277
-GCC,Shared language constructs,LANG_lambda,339
-GCC,Shared language constructs,LANG_namespace,453
-GCC,Shared language constructs,LANG_openacc,43
-GCC,Shared language constructs,LANG_openmp,225
-GCC,Shared language constructs,LANG_override,36
-GCC,Shared language constructs,LANG_requires,202
-GCC,Shared language constructs,LANG_restrict,86
-GCC,Shared language constructs,LANG_setjmp,38
-GCC,Shared language constructs,LANG_static_assert,533
+GCC,Shared language constructs,LANG_generic,12
+GCC,Shared language constructs,LANG_goto,283
+GCC,Shared language constructs,LANG_inline_asm,234
+GCC,Shared language constructs,LANG_lambda,302
+GCC,Shared language constructs,LANG_namespace,399
+GCC,Shared language constructs,LANG_openacc,40
+GCC,Shared language constructs,LANG_openmp,204
+GCC,Shared language constructs,LANG_override,31
+GCC,Shared language constructs,LANG_requires,191
+GCC,Shared language constructs,LANG_restrict,77
+GCC,Shared language constructs,LANG_setjmp,33
+GCC,Shared language constructs,LANG_static_assert,488
 GCC,Shared language constructs,LANG_structured_binding,34
-GCC,Shared language constructs,LANG_template,2191
-GCC,Shared language constructs,LANG_typedef,1682
-GCC,Shared language constructs,LANG_vector_type,318
-GCC,Shared language constructs,LANG_virtual,299
-GCC,Shared language constructs,LANG_volatile,539
+GCC,Shared language constructs,LANG_template,1949
+GCC,Shared language constructs,LANG_typedef,1517
+GCC,Shared language constructs,LANG_vector_type,298
+GCC,Shared language constructs,LANG_virtual,248
+GCC,Shared language constructs,LANG_volatile,461
 LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_flat_work_group_size,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_flat_work_group_size_1024_1024,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_amdgpu_num_vgpr,2
@@ -80,23 +80,23 @@ LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_shader_pixel,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_hlsl_shader_vertex,2
 LLVM,Attribute keys and key-value pairs,ATTRKV_instrument_function_entry_inlined,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_instrument_function_entry_inlined_mcount,1
-LLVM,Attribute keys and key-value pairs,ATTRKV_less_precise_fpmad,15
-LLVM,Attribute keys and key-value pairs,ATTRKV_less_precise_fpmad_false,15
+LLVM,Attribute keys and key-value pairs,ATTRKV_less_precise_fpmad,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_less_precise_fpmad_false,14
 LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width,30
 LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_0,29
 LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_128,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_512,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_min_legal_vector_width_64,1
-LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim,3
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim,2
 LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim_false,2
-LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim_true,2
-LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math,18
-LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math_false,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_frame_pointer_elim_true,1
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math_false,16
 LLVM,Attribute keys and key-value pairs,ATTRKV_no_infs_fp_math_true,2
 LLVM,Attribute keys and key-value pairs,ATTRKV_no_jump_tables,14
 LLVM,Attribute keys and key-value pairs,ATTRKV_no_jump_tables_false,14
-LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math,19
-LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math_false,17
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math,18
+LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math_false,16
 LLVM,Attribute keys and key-value pairs,ATTRKV_no_nans_fp_math_true,3
 LLVM,Attribute keys and key-value pairs,ATTRKV_no_signed_zeros_fp_math,17
 LLVM,Attribute keys and key-value pairs,ATTRKV_no_signed_zeros_fp_math_false,16
@@ -107,9 +107,9 @@ LLVM,Attribute keys and key-value pairs,ATTRKV_no_trapping_math_true,36
 LLVM,Attribute keys and key-value pairs,ATTRKV_probe_stack,5
 LLVM,Attribute keys and key-value pairs,ATTRKV_probe_stack___rust_probestack,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_probe_stack_inline_asm,4
-LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size,48
+LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size,47
 LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size_5,1
-LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size_8,47
+LLVM,Attribute keys and key-value pairs,ATTRKV_stack_protector_buffer_size_8,46
 LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu,47
 LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_apple_m1,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_target_cpu_arm7tdmi,1
@@ -168,10 +168,10 @@ LLVM,Attribute keys and key-value pairs,ATTRKV_tune_cpu_cortex_a53,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_tune_cpu_generic,9
 LLVM,Attribute keys and key-value pairs,ATTRKV_uniform_work_group_size,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_uniform_work_group_size_false,1
-LLVM,Attribute keys and key-value pairs,ATTRKV_unsafe_fp_math,15
-LLVM,Attribute keys and key-value pairs,ATTRKV_unsafe_fp_math_false,15
-LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float,20
-LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float_false,18
+LLVM,Attribute keys and key-value pairs,ATTRKV_unsafe_fp_math,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_unsafe_fp_math_false,14
+LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float,19
+LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float_false,17
 LLVM,Attribute keys and key-value pairs,ATTRKV_use_soft_float_true,3
 LLVM,Attribute keys and key-value pairs,ATTRKV_vector_function_abi_variant,1
 LLVM,Attribute keys and key-value pairs,ATTRKV_vector_function_abi_variant__ZGV_LLVM_M4v_foo_vector_foo_,1
@@ -180,21 +180,21 @@ LLVM,Attribute keys and key-value pairs,ATTRKV_zero_call_used_regs_used,1
 LLVM,IR attributes,ATTR_allockind,3
 LLVM,IR attributes,ATTR_allocptr,1
 LLVM,IR attributes,ATTR_allocsize,6
-LLVM,IR attributes,ATTR_alwaysinline,20
+LLVM,IR attributes,ATTR_alwaysinline,19
 LLVM,IR attributes,ATTR_argmem,4
 LLVM,IR attributes,ATTR_argmemonly,35
 LLVM,IR attributes,ATTR_builtin,3
 LLVM,IR attributes,ATTR_byval,53
 LLVM,IR attributes,ATTR_cold,13
 LLVM,IR attributes,ATTR_convergent,37
-LLVM,IR attributes,ATTR_dereferenceable,136
+LLVM,IR attributes,ATTR_dereferenceable,133
 LLVM,IR attributes,ATTR_elementtype,15
 LLVM,IR attributes,ATTR_hot,4
 LLVM,IR attributes,ATTR_immarg,87
 LLVM,IR attributes,ATTR_inaccessiblemem,4
 LLVM,IR attributes,ATTR_inaccessiblemem_or_argmemonly,1
 LLVM,IR attributes,ATTR_inaccessiblememonly,10
-LLVM,IR attributes,ATTR_inlinehint,2
+LLVM,IR attributes,ATTR_inlinehint,1
 LLVM,IR attributes,ATTR_inreg,30
 LLVM,IR attributes,ATTR_memory,40
 LLVM,IR attributes,ATTR_memtag,3
@@ -202,7 +202,7 @@ LLVM,IR attributes,ATTR_minsize,2
 LLVM,IR attributes,ATTR_mustprogress,17
 LLVM,IR attributes,ATTR_naked,1
 LLVM,IR attributes,ATTR_nest,19
-LLVM,IR attributes,ATTR_noalias,239
+LLVM,IR attributes,ATTR_noalias,238
 LLVM,IR attributes,ATTR_nobuiltin,5
 LLVM,IR attributes,ATTR_nocallback,36
 LLVM,IR attributes,ATTR_noduplicate,1
@@ -211,21 +211,21 @@ LLVM,IR attributes,ATTR_noinline,107
 LLVM,IR attributes,ATTR_nomerge,4
 LLVM,IR attributes,ATTR_none,5
 LLVM,IR attributes,ATTR_nonlazybind,1
-LLVM,IR attributes,ATTR_nonnull,192
+LLVM,IR attributes,ATTR_nonnull,189
 LLVM,IR attributes,ATTR_norecurse,83
-LLVM,IR attributes,ATTR_noreturn,40
+LLVM,IR attributes,ATTR_noreturn,39
 LLVM,IR attributes,ATTR_nosanitize_coverage,1
 LLVM,IR attributes,ATTR_nosync,106
-LLVM,IR attributes,ATTR_noundef,418
-LLVM,IR attributes,ATTR_nounwind,447
+LLVM,IR attributes,ATTR_noundef,416
+LLVM,IR attributes,ATTR_nounwind,445
 LLVM,IR attributes,ATTR_null_pointer_is_valid,1
-LLVM,IR attributes,ATTR_optnone,66
+LLVM,IR attributes,ATTR_optnone,64
 LLVM,IR attributes,ATTR_optsize,22
 LLVM,IR attributes,ATTR_preallocated,1
 LLVM,IR attributes,ATTR_presplitcoroutine,3
 LLVM,IR attributes,ATTR_read,4
 LLVM,IR attributes,ATTR_readnone,118
-LLVM,IR attributes,ATTR_readonly,129
+LLVM,IR attributes,ATTR_readonly,128
 LLVM,IR attributes,ATTR_readwrite,7
 LLVM,IR attributes,ATTR_returns_twice,2
 LLVM,IR attributes,ATTR_sanitize_address,5
@@ -241,12 +241,12 @@ LLVM,IR attributes,ATTR_sspstrong,6
 LLVM,IR attributes,ATTR_strictfp,2
 LLVM,IR attributes,ATTR_swifterror,4
 LLVM,IR attributes,ATTR_swiftself,2
-LLVM,IR attributes,ATTR_uwtable,28
+LLVM,IR attributes,ATTR_uwtable,27
 LLVM,IR attributes,ATTR_vscale_range,12
 LLVM,IR attributes,ATTR_willreturn,146
 LLVM,IR attributes,ATTR_write,9
 LLVM,IR attributes,ATTR_writeonly,76
-LLVM,IR attributes,ATTR_zeroext,52
+LLVM,IR attributes,ATTR_zeroext,51
 LLVM,Calling conventions,CCONV_aarch64_sve_vector_pcs,1
 LLVM,Calling conventions,CCONV_amdgpu_cs,6
 LLVM,Calling conventions,CCONV_amdgpu_gs,2
@@ -258,7 +258,7 @@ LLVM,Calling conventions,CCONV_arm_aapcscc,5
 LLVM,Calling conventions,CCONV_coldcc,1
 LLVM,Calling conventions,CCONV_cxx_fast_tlscc,1
 LLVM,Calling conventions,CCONV_fastcc,44
-LLVM,Calling conventions,CCONV_ghccc,2
+LLVM,Calling conventions,CCONV_ghccc,1
 LLVM,Calling conventions,CCONV_preserve_allcc,1
 LLVM,Calling conventions,CCONV_preserve_mostcc,4
 LLVM,Calling conventions,CCONV_spir_func,47
@@ -269,7 +269,7 @@ LLVM,Calling conventions,CCONV_x86_fastcallcc,2
 LLVM,Calling conventions,CCONV_x86_intrcc,3
 LLVM,Calling conventions,CCONV_x86_regcallcc,3
 LLVM,Calling conventions,CCONV_x86_stdcallcc,1
-LLVM,Calling conventions,CCONV_x86_thiscallcc,16
+LLVM,Calling conventions,CCONV_x86_thiscallcc,15
 LLVM,MLIR dialects in test text,DIALECT_affine,6
 LLVM,MLIR dialects in test text,DIALECT_arith,2
 LLVM,MLIR dialects in test text,DIALECT_bufferization,8
@@ -290,29 +290,29 @@ LLVM,MLIR dialects in test text,DIALECT_tosa,3
 LLVM,MLIR dialects in test text,DIALECT_transform,13
 LLVM,MLIR dialects in test text,DIALECT_vector,6
 LLVM,Shared language constructs,LANG_alignas,25
-LLVM,File formats from extensions,LANG_asm_test,402
-LLVM,Shared language constructs,LANG_atomic,20
-LLVM,Shared language constructs,LANG_attribute,248
-LLVM,Shared language constructs,LANG_auto,549
-LLVM,Shared language constructs,LANG_builtin,198
-LLVM,Shared language constructs,LANG_concept,130
-LLVM,Shared language constructs,LANG_consteval,83
-LLVM,Shared language constructs,LANG_constexpr,536
-LLVM,Shared language constructs,LANG_constinit,12
-LLVM,Shared language constructs,LANG_coroutine,40
-LLVM,Shared language constructs,LANG_cpp_module,546
-LLVM,Additional language markers in test text,LANG_cuda,183
-LLVM,Shared language constructs,LANG_decltype,237
+LLVM,File formats from extensions,LANG_asm_test,400
+LLVM,Shared language constructs,LANG_atomic,19
+LLVM,Shared language constructs,LANG_attribute,240
+LLVM,Shared language constructs,LANG_auto,540
+LLVM,Shared language constructs,LANG_builtin,197
+LLVM,Shared language constructs,LANG_concept,129
+LLVM,Shared language constructs,LANG_consteval,82
+LLVM,Shared language constructs,LANG_constexpr,527
+LLVM,Shared language constructs,LANG_constinit,11
+LLVM,Shared language constructs,LANG_coroutine,38
+LLVM,Shared language constructs,LANG_cpp_module,542
+LLVM,Additional language markers in test text,LANG_cuda,181
+LLVM,Shared language constructs,LANG_decltype,230
 LLVM,Additional language markers in test text,LANG_flang,134
-LLVM,Shared language constructs,LANG_fold_expr,363
+LLVM,Shared language constructs,LANG_fold_expr,358
 LLVM,Shared language constructs,LANG_fortran_allocatable,42
 LLVM,Shared language constructs,LANG_fortran_character,65
 LLVM,Shared language constructs,LANG_fortran_subroutine,162
-LLVM,Shared language constructs,LANG_generic,14
-LLVM,Shared language constructs,LANG_goto,20
+LLVM,Shared language constructs,LANG_generic,13
+LLVM,Shared language constructs,LANG_goto,19
 LLVM,Additional language markers in test text,LANG_hlsl,308
 LLVM,Shared language constructs,LANG_inline_asm,24
-LLVM,Shared language constructs,LANG_lambda,189
+LLVM,Shared language constructs,LANG_lambda,184
 LLVM,File formats from extensions,LANG_llvm_bc,7
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_ldaxr,2
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_aarch64_ldxr,2
@@ -895,7 +895,7 @@ LLVM,Normalized @llvm.* names,LANG_llvm_intr_coro_suspend_retcon,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_cos,15
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_cos_fp128,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_cosh,6
-LLVM,Normalized @llvm.* names,LANG_llvm_intr_ctlz,18
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_ctlz,17
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_ctpop,28
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_cttz,29
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_dbg,1
@@ -1084,7 +1084,7 @@ LLVM,Normalized @llvm.* names,LANG_llvm_intr_global_dtors,4
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_hexagon_V6_valignb,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_icall_branch_funnel,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_init_trampoline,1
-LLVM,Normalized @llvm.* names,LANG_llvm_intr_instrprof_increment,4
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_instrprof_increment,3
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_instrprof_timestamp,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_invariant_end,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_invariant_start,3
@@ -1307,7 +1307,7 @@ LLVM,Normalized @llvm.* names,LANG_llvm_intr_ssub_sat,4
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_ssub_with_overflow,5
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_stackprotector,5
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_stackprotectorcheck,1
-LLVM,Normalized @llvm.* names,LANG_llvm_intr_stackrestore,10
+LLVM,Normalized @llvm.* names,LANG_llvm_intr_stackrestore,9
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_stacksave,9
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_stepvector,8
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_strip_invariant_group,3
@@ -1459,30 +1459,30 @@ LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8mulb_128,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8mulb_256,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_vgf2p8mulb_512,1
 LLVM,Normalized @llvm.* names,LANG_llvm_intr_x86_xbegin,1
-LLVM,File formats from extensions,LANG_llvm_ir,3618
+LLVM,File formats from extensions,LANG_llvm_ir,3602
 LLVM,File formats from extensions,LANG_mlir,420
-LLVM,Shared language constructs,LANG_namespace,924
+LLVM,Shared language constructs,LANG_namespace,905
 LLVM,Shared language constructs,LANG_openacc,5
-LLVM,Additional language markers in test text,LANG_opencl,39
-LLVM,Shared language constructs,LANG_openmp,233
-LLVM,Shared language constructs,LANG_override,42
+LLVM,Additional language markers in test text,LANG_opencl,37
+LLVM,Shared language constructs,LANG_openmp,231
+LLVM,Shared language constructs,LANG_override,39
 LLVM,Additional language markers in test text,LANG_polly,19
-LLVM,Shared language constructs,LANG_requires,311
+LLVM,Shared language constructs,LANG_requires,306
 LLVM,Shared language constructs,LANG_restrict,9
 LLVM,Shared language constructs,LANG_setjmp,5
-LLVM,Shared language constructs,LANG_static_assert,390
-LLVM,Shared language constructs,LANG_structured_binding,45
+LLVM,Shared language constructs,LANG_static_assert,384
+LLVM,Shared language constructs,LANG_structured_binding,43
 LLVM,File formats from extensions,LANG_tblgen,42
-LLVM,Shared language constructs,LANG_template,1006
-LLVM,Shared language constructs,LANG_typedef,261
-LLVM,Shared language constructs,LANG_vector_type,184
-LLVM,Shared language constructs,LANG_virtual,132
-LLVM,Shared language constructs,LANG_volatile,165
+LLVM,Shared language constructs,LANG_template,989
+LLVM,Shared language constructs,LANG_typedef,252
+LLVM,Shared language constructs,LANG_vector_type,183
+LLVM,Shared language constructs,LANG_virtual,126
+LLVM,Shared language constructs,LANG_volatile,161
 LLVM,Named metadata,MD_absolute_symbol,1
 LLVM,Named metadata,MD_alias_scope,41
 LLVM,Named metadata,MD_associated,8
 LLVM,Named metadata,MD_callees,1
-LLVM,Named metadata,MD_dbg,174
+LLVM,Named metadata,MD_dbg,171
 LLVM,Named metadata,MD_kcfi_type,1
 LLVM,Named metadata,MD_noalias,50
 LLVM,Named metadata,MD_nosanitize,7
@@ -1491,12 +1491,12 @@ LLVM,Named metadata,MD_range,24
 LLVM,Named metadata,MD_section_prefix,1
 LLVM,Named metadata,MD_tbaa,78
 LLVM,IR opcodes,OP_addrspacecast,67
-LLVM,IR opcodes,OP_alloca,485
+LLVM,IR opcodes,OP_alloca,481
 LLVM,IR opcodes,OP_ashr,89
 LLVM,IR opcodes,OP_atomicrmw,24
 LLVM,IR opcodes,OP_bitcast,360
-LLVM,IR opcodes,OP_br,1149
-LLVM,IR opcodes,OP_call,2260
+LLVM,IR opcodes,OP_br,1142
+LLVM,IR opcodes,OP_call,2245
 LLVM,IR opcodes,OP_callbr,19
 LLVM,IR opcodes,OP_catchpad,20
 LLVM,IR opcodes,OP_catchswitch,19
@@ -1514,37 +1514,37 @@ LLVM,IR opcodes,OP_fptosi,44
 LLVM,IR opcodes,OP_fptoui,22
 LLVM,IR opcodes,OP_freeze,76
 LLVM,IR opcodes,OP_fsub,70
-LLVM,IR opcodes,OP_getelementptr,821
-LLVM,IR opcodes,OP_icmp,1120
+LLVM,IR opcodes,OP_getelementptr,816
+LLVM,IR opcodes,OP_icmp,1114
 LLVM,IR opcodes,OP_indirectbr,10
 LLVM,IR opcodes,OP_insertelement,388
 LLVM,IR opcodes,OP_insertvalue,32
 LLVM,IR opcodes,OP_invoke,78
 LLVM,IR opcodes,OP_landingpad,37
-LLVM,IR opcodes,OP_load,1220
-LLVM,IR opcodes,OP_lshr,157
-LLVM,IR opcodes,OP_phi,813
+LLVM,IR opcodes,OP_load,1215
+LLVM,IR opcodes,OP_lshr,156
+LLVM,IR opcodes,OP_phi,809
 LLVM,IR opcodes,OP_resume,25
-LLVM,IR opcodes,OP_ret,2829
+LLVM,IR opcodes,OP_ret,2819
 LLVM,IR opcodes,OP_sdiv,86
-LLVM,IR opcodes,OP_select,492
+LLVM,IR opcodes,OP_select,491
 LLVM,IR opcodes,OP_sext,262
 LLVM,IR opcodes,OP_shl,247
 LLVM,IR opcodes,OP_shufflevector,425
 LLVM,IR opcodes,OP_sitofp,67
 LLVM,IR opcodes,OP_srem,48
-LLVM,IR opcodes,OP_store,1239
-LLVM,IR opcodes,OP_switch,144
-LLVM,IR opcodes,OP_trunc,350
+LLVM,IR opcodes,OP_store,1236
+LLVM,IR opcodes,OP_switch,143
+LLVM,IR opcodes,OP_trunc,349
 LLVM,IR opcodes,OP_udiv,66
 LLVM,IR opcodes,OP_uitofp,45
-LLVM,IR opcodes,OP_unreachable,171
+LLVM,IR opcodes,OP_unreachable,169
 LLVM,IR opcodes,OP_urem,104
 LLVM,IR opcodes,OP_va_arg,9
-LLVM,IR opcodes,OP_xor,284
-LLVM,IR opcodes,OP_zext,442
+LLVM,IR opcodes,OP_xor,283
+LLVM,IR opcodes,OP_zext,440
 LLVM,IR types,TYPE_addrspace,163
-LLVM,IR types,TYPE_fixed_vec,1274
+LLVM,IR types,TYPE_fixed_vec,1273
 LLVM,IR types,TYPE_scalable_vec,151
 LLVM,IR types,TYPE_target_aarch64_svcount,2
 LLVM,IR types,TYPE_target_avx,1

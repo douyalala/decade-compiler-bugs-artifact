@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Record how much of Dataset-Full carries a component label or a symptom.
 
-The manuscript quotes the LLVM shares (73.9% component-labelled, 38.0%
+The manuscript quotes the LLVM shares (76.3% component-labelled, 38.7%
 symptom-classified) when it warns that the two compilers have different
 coverage. Recompute them here rather than quoting a table.
 
@@ -26,7 +26,7 @@ def instances(compiler):
 
 
 def labelled(instance):
-    labels = instance.get("label") or []
+    labels = instance.get("component" if compiler == "gcc" else "label") or []
     if isinstance(labels, str):
         labels = [labels]
     check = is_llvm_component if compiler == "llvm" else bool

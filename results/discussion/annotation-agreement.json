@@ -1,0 +1,12 @@
+{
+  "authors": 2,
+  "reports": 200,
+  "symptom": {
+    "matches": 200,
+    "percent": 100.0
+  },
+  "channel": {
+    "matches": 187,
+    "percent": 93.5
+  }
+}

@@ -1,52 +1,51 @@
 {
   "confirmed": {
     "with_reporter": {
-      "n": 177,
-      "tp": 48,
-      "fp": 28,
-      "tn": 101,
+      "n": 147,
+      "tp": 43,
+      "fp": 21,
+      "tn": 83,
       "fn": 0,
-      "accuracy": 0.8418079096045198,
-      "precision": 0.631578947368421,
+      "accuracy": 0.8571428571428571,
+      "precision": 0.671875,
       "recall": 1.0
     },
     "without_reporter": {
-      "n": 177,
-      "tp": 44,
-      "fp": 18,
-      "tn": 111,
+      "n": 147,
+      "tp": 39,
+      "fp": 15,
+      "tn": 89,
       "fn": 4,
-      "accuracy": 0.8757062146892656,
-      "precision": 0.7096774193548387,
-      "recall": 0.9166666666666666
+      "accuracy": 0.8707482993197279,
+      "precision": 0.7222222222222222,
+      "recall": 0.9069767441860465
     }
   },
   "including_likely": {
     "with_reporter": {
-      "n": 226,
-      "tp": 91,
-      "fp": 28,
-      "tn": 101,
+      "n": 189,
+      "tp": 79,
+      "fp": 21,
+      "tn": 83,
       "fn": 6,
-      "accuracy": 0.8495575221238938,
-      "precision": 0.7647058823529411,
-      "recall": 0.9381443298969072
+      "accuracy": 0.8571428571428571,
+      "precision": 0.79,
+      "recall": 0.9294117647058824
     },
     "without_reporter": {
-      "n": 226,
-      "tp": 50,
-      "fp": 18,
-      "tn": 111,
-      "fn": 47,
-      "accuracy": 0.7123893805309734,
-      "precision": 0.7352941176470589,
-      "recall": 0.5154639175257731
+      "n": 189,
+      "tp": 45,
+      "fp": 15,
+      "tn": 89,
+      "fn": 40,
+      "accuracy": 0.708994708994709,
+      "precision": 0.75,
+      "recall": 0.5294117647058824
     }
   },
   "changed_by_author_label": {
-    "likely-fuzzer": 37,
-    "non-fuzzer": 10,
-    "unknown": 1,
+    "likely-fuzzer": 30,
+    "non-fuzzer": 6,
     "fuzzer": 4
   }
 }

@@ -1,128 +1,124 @@
 {
   "GCC": {
-    "total_bugs": 12858,
-    "opt_coverage_bugs": 6873,
-    "lang_coverage_bugs": 8607,
-    "oracle_coverage_bugs": 11247,
-    "any_coverage_bugs": 12321,
-    "opt_pct": 53.45,
-    "lang_pct": 66.94,
-    "oracle_pct": 87.47,
-    "any_pct": 95.82,
-    "opt_vocab": 1597,
+    "total_bugs": 11381,
+    "opt_coverage_bugs": 6128,
+    "lang_coverage_bugs": 7684,
+    "oracle_coverage_bugs": 9983,
+    "any_coverage_bugs": 10932,
+    "opt_pct": 53.84,
+    "lang_pct": 67.52,
+    "oracle_pct": 87.72,
+    "any_pct": 96.05,
+    "opt_vocab": 1474,
     "lang_vocab": 35,
-    "oracle_vocab": 397,
-    "avg_opt_per_bug_when_present": 2.36,
+    "oracle_vocab": 376,
+    "avg_opt_per_bug_when_present": 2.37,
     "avg_lang_per_bug_when_present": 2.04,
-    "avg_oracle_per_bug_when_present": 1.92,
+    "avg_oracle_per_bug_when_present": 1.9,
     "top_opt": [
       [
         "OPT_O2",
-        2655
+        2400
       ],
       [
         "OPT_O3",
-        607
+        557
       ],
       [
         "OPT_O",
-        561
-      ],
-      [
-        "OPT_Wall",
-        418
+        486
       ],
       [
         "OPT_march",
-        405
+        390
+      ],
+      [
+        "OPT_Wall",
+        390
       ],
       [
         "OPT_fdump_tree_optimized",
-        391
+        346
       ],
       [
         "OPT_O1",
-        320
+        291
       ],
       [
         "OPT_g",
-        218
-      ],
-      [
-        "OPT_fdump_tree_original",
-        176
+        187
       ],
       [
         "OPT_fsanitize",
-        165
-      ],
-      [
-        "OPT_Os",
         148
       ],
       [
-        "OPT_O0",
-        134
+        "OPT_fdump_tree_original",
+        146
       ],
       [
-        "OPT_msse2",
-        128
+        "OPT_Os",
+        131
       ],
       [
         "OPT_Wno_psabi",
-        127
+        121
       ],
       [
         "OPT_mavx512f",
-        122
+        118
       ],
       [
-        "OPT_fcompare_debug",
-        120
+        "OPT_O0",
+        113
       ],
       [
         "OPT_mavx2",
-        117
+        111
       ],
       [
-        "OPT_ftree_vectorize",
-        111
+        "OPT_msse2",
+        110
       ],
       [
         "OPT_mabi",
         110
       ],
       [
-        "OPT_mtune",
-        103
-      ],
-      [
         "OPT_std_c23",
         101
       ],
       [
-        "OPT_fnon_call_exceptions",
-        99
+        "OPT_ftree_vectorize",
+        100
       ],
       [
         "OPT_mavx512vl",
-        99
+        98
       ],
       [
-        "OPT_mcpu",
+        "OPT_fnon_call_exceptions",
+        98
+      ],
+      [
+        "OPT_mtune",
         96
       ],
       [
+        "OPT_mcpu",
+        87
+      ],
+      [
         "OPT_ftrack_macro_expansion",
-        95
+        85
       ],
       [
         "OPT_mavx",
-        86
+        76
       ],
       [
-        "OPT_fno_tree_fre",
-        78
+        "OPT_fcompare_debug",
+        76
       ],
       [
         "OPT_fno_tree_dce",
@@ -133,188 +129,192 @@
         76
       ],
       [
-        "OPT_Og",
-        74
+        "OPT_fno_tree_fre",
+        73
+      ],
+      [
+        "OPT_fmodules_ts",
+        73
       ]
     ],
     "top_lang": [
       [
         "LANG_builtin",
-        2230
+        2061
       ],
       [
         "LANG_template",
-        2191
+        1949
       ],
       [
         "LANG_attribute",
-        2128
+        1923
       ],
       [
         "LANG_typedef",
-        1682
+        1517
       ],
       [
         "LANG_auto",
-        928
+        860
       ],
       [
         "LANG_constexpr",
-        835
+        774
       ],
       [
         "LANG_fortran_subroutine",
-        809
-      ],
-      [
-        "LANG_cpp_module",
-        649
+        663
       ],
       [
         "LANG_fold_expr",
-        638
+        566
       ],
       [
-        "LANG_volatile",
-        539
+        "LANG_cpp_module",
+        557
       ],
       [
         "LANG_static_assert",
-        533
+        488
       ],
       [
-        "LANG_fortran_allocatable",
-        503
+        "LANG_volatile",
+        461
       ],
       [
         "LANG_fortran_character",
-        492
+        406
       ],
       [
         "LANG_namespace",
-        453
+        399
+      ],
+      [
+        "LANG_fortran_allocatable",
+        395
       ],
       [
         "LANG_decltype",
-        361
+        327
       ],
       [
         "LANG_lambda",
-        339
+        302
       ],
       [
         "LANG_vector_type",
-        318
+        298
       ],
       [
         "LANG_goto",
-        317
+        283
       ],
       [
         "LANG_virtual",
-        299
+        248
       ],
       [
         "LANG_inline_asm",
-        277
+        234
       ],
       [
         "LANG_openmp",
-        225
+        204
       ],
       [
         "LANG_requires",
-        202
+        191
       ],
       [
         "LANG_concept",
-        125
-      ],
-      [
-        "LANG_restrict",
-        86
+        119
       ],
       [
         "LANG_coroutine",
         83
       ],
       [
-        "LANG_alignas",
-        48
+        "LANG_restrict",
+        77
       ],
       [
         "LANG_openacc",
-        43
+        40
       ],
       [
-        "LANG_setjmp",
-        38
-      ],
-      [
-        "LANG_override",
-        36
+        "LANG_alignas",
+        39
       ],
       [
         "LANG_consteval",
-        36
+        35
+      ],
+      [
+        "LANG_structured_binding",
+        34
+      ],
+      [
+        "LANG_setjmp",
+        33
       ]
     ],
     "top_oracle": [
       [
         "DIR_do_compile",
-        8013
-      ],
-      [
-        "DIR_do_run",
-        2154
+        7189
       ],
       [
         "DIR_expect_error",
-        2139
+        1851
+      ],
+      [
+        "DIR_do_run",
+        1838
       ],
       [
         "DIR_scan_tree_dump",
-        1231
+        1044
       ],
       [
         "DIR_expect_warning",
-        1200
+        1043
       ],
       [
         "DIR_scan_assembler",
-        1001
+        885
       ],
       [
         "DIR_expect_bogus",
-        543
+        491
       ],
       [
         "DIR_expect_message",
-        507
+        448
       ],
       [
         "PASS_tree_optimized",
-        267
+        246
       ],
       [
         "DIR_diag_invalid",
-        221
+        192
       ],
       [
         "DIR_skip_if",
-        206
+        190
       ],
       [
         "DIR_diag_expected",
-        196
+        174
       ],
       [
         "DIR_prune_output",
-        184
+        161
       ],
       [
         "DIR_diag_cannot",
-        170
+        141
       ],
       [
         "DIR_module_cmi",
@@ -322,106 +322,106 @@
       ],
       [
         "DIR_add_options",
-        109
-      ],
-      [
-        "DIR_do_link",
-        105
-      ],
-      [
-        "DIR_diag_no_match",
-        97
+        98
       ],
       [
         "DIR_diag_constexpr",
-        94
+        86
       ],
       [
-        "DIR_diag_template",
-        85
-      ],
-      [
-        "PASS_tree_vect",
-        85
-      ],
-      [
-        "DIR_diag_uninitialized",
+        "DIR_diag_no_match",
         84
       ],
       [
-        "DIR_diag_overflow",
-        83
+        "DIR_do_link",
+        78
+      ],
+      [
+        "DIR_diag_uninitialized",
+        77
+      ],
+      [
+        "PASS_tree_vect",
+        77
+      ],
+      [
+        "DIR_diag_template",
+        74
       ],
       [
         "PASS_tree_original",
-        82
-      ],
-      [
-        "DIR_lto",
-        80
-      ],
-      [
-        "DIR_diag_conversion",
         71
       ],
       [
-        "DIR_diag_not_declared",
+        "DIR_lto",
         70
       ],
       [
-        "DIR_expect_output",
-        67
+        "DIR_diag_overflow",
+        70
+      ],
+      [
+        "DIR_diag_conversion",
+        61
       ],
       [
         "DIR_do_assemble",
-        66
+        59
+      ],
+      [
+        "DIR_expect_output",
+        58
+      ],
+      [
+        "DIR_diag_not_declared",
+        58
       ],
       [
         "DIR_additional_sources",
-        62
+        53
       ]
     ]
   },
   "LLVM": {
-    "total_bugs": 8420,
-    "opt_coverage_bugs": 3126,
-    "lang_coverage_bugs": 7270,
-    "oracle_coverage_bugs": 6788,
-    "any_coverage_bugs": 7964,
-    "opt_pct": 37.13,
-    "lang_pct": 86.34,
-    "oracle_pct": 80.62,
+    "total_bugs": 8345,
+    "opt_coverage_bugs": 3093,
+    "lang_coverage_bugs": 7215,
+    "oracle_coverage_bugs": 6722,
+    "any_coverage_bugs": 7893,
+    "opt_pct": 37.06,
+    "lang_pct": 86.46,
+    "oracle_pct": 80.55,
     "any_pct": 94.58,
-    "opt_vocab": 1288,
+    "opt_vocab": 1261,
     "lang_vocab": 1520,
     "oracle_vocab": 286,
-    "avg_opt_per_bug_when_present": 2.77,
+    "avg_opt_per_bug_when_present": 2.76,
     "avg_lang_per_bug_when_present": 5.61,
     "avg_oracle_per_bug_when_present": 3.48,
     "top_opt": [
       [
         "OPT_gnu",
-        537
+        532
       ],
       [
         "OPT_fsyntax_only",
-        501
+        484
       ],
       [
         "OPT_mtriple_x86_64",
-        375
+        372
       ],
       [
         "OPT_std_c__20",
-        330
+        327
       ],
       [
         "OPT_filetype",
-        318
+        316
       ],
       [
         "OPT_ir_has_datalayout",
-        284
+        283
       ],
       [
         "OPT_file",
@@ -429,15 +429,15 @@
       ],
       [
         "OPT_ir_triple_x86_64",
-        158
+        157
       ],
       [
         "OPT_O0",
-        143
+        141
       ],
       [
         "OPT_std_c__11",
-        132
+        128
       ],
       [
         "OPT_mtriple_aarch64",
@@ -453,7 +453,7 @@
       ],
       [
         "OPT_std_c__17",
-        99
+        93
       ],
       [
         "OPT_mtriple_amdgcn",
@@ -469,11 +469,11 @@
       ],
       [
         "OPT_O3",
-        65
+        64
       ],
       [
         "OPT_fcxx_exceptions",
-        61
+        60
       ],
       [
         "OPT_mtriple_dxil",
@@ -484,12 +484,12 @@
         58
       ],
       [
-        "OPT_std_c__23",
+        "OPT_O1",
         57
       ],
       [
-        "OPT_O1",
-        57
+        "OPT_std_c__23",
+        55
       ],
       [
         "OPT_force_vector_width",
@@ -500,102 +500,102 @@
         55
       ],
       [
-        "OPT_O2",
-        54
-      ],
-      [
         "OPT_mtriple_riscv32",
         54
       ],
       [
-        "OPT_fexceptions",
+        "OPT_O2",
         53
       ],
       [
-        "OPT_feature",
-        48
+        "OPT_fexceptions",
+        52
       ],
       [
         "OPT_global_isel",
         48
+      ],
+      [
+        "OPT_feature",
+        47
       ]
     ],
     "top_lang": [
       [
         "LANG_llvm_ir",
-        3618
+        3602
       ],
       [
         "OP_ret",
-        2829
+        2819
       ],
       [
         "OP_call",
-        2260
+        2245
       ],
       [
         "TYPE_fixed_vec",
-        1274
+        1273
       ],
       [
         "OP_store",
-        1239
+        1236
       ],
       [
         "OP_load",
-        1220
+        1215
       ],
       [
         "OP_br",
-        1149
+        1142
       ],
       [
         "OP_icmp",
-        1120
+        1114
       ],
       [
         "LANG_template",
-        1006
+        989
       ],
       [
         "LANG_namespace",
-        924
+        905
       ],
       [
         "OP_getelementptr",
-        821
+        816
       ],
       [
         "OP_phi",
-        813
-      ],
-      [
-        "LANG_auto",
-        549
+        809
       ],
       [
         "LANG_cpp_module",
-        546
+        542
+      ],
+      [
+        "LANG_auto",
+        540
       ],
       [
         "LANG_constexpr",
-        536
+        527
       ],
       [
         "OP_select",
-        492
+        491
       ],
       [
         "OP_alloca",
-        485
+        481
       ],
       [
         "ATTR_nounwind",
-        447
+        445
       ],
       [
         "OP_zext",
-        442
+        440
       ],
       [
         "OP_shufflevector",
@@ -607,101 +607,101 @@
       ],
       [
         "ATTR_noundef",
-        418
+        416
       ],
       [
         "LANG_asm_test",
-        402
-      ],
-      [
-        "LANG_static_assert",
-        390
+        400
       ],
       [
         "OP_insertelement",
         388
       ],
       [
-        "LANG_fold_expr",
-        363
+        "LANG_static_assert",
+        384
       ],
       [
         "OP_bitcast",
         360
       ],
       [
-        "OP_trunc",
-        350
+        "LANG_fold_expr",
+        358
       ],
       [
-        "LANG_requires",
-        311
+        "OP_trunc",
+        349
       ],
       [
         "LANG_hlsl",
         308
+      ],
+      [
+        "LANG_requires",
+        306
       ]
     ],
     "top_oracle": [
       [
         "DIR_run",
-        3917
+        3873
       ],
       [
         "DIR_check_next",
-        3239
+        3225
       ],
       [
         "DIR_check",
-        3177
+        3152
       ],
       [
         "TOOL_FileCheck",
-        2954
+        2932
       ],
       [
         "DIR_check_label",
-        2483
+        2477
       ],
       [
         "DIR_verify",
-        1134
+        1110
       ],
       [
         "DIR_emit_asm",
-        1033
+        1028
       ],
       [
         "DIR_expect_error",
-        937
+        919
       ],
       [
         "DIR_check_same",
-        633
+        631
       ],
       [
         "DIR_expect_note",
-        542
+        526
       ],
       [
         "DIR_emit_llvm",
-        521
+        515
       ],
       [
         "DIR_expect_warning",
-        463
+        439
       ],
       [
         "DIR_check_not",
-        384
+        382
       ],
       [
         "DIR_expect_no_diagnostics",
-        239
+        236
       ],
       [
         "DIR_check_dag",
-        204
+        199
       ],
       [
         "DIR_split_file",
@@ -717,11 +717,11 @@
       ],
       [
         "DIR_unsupported",
-        127
+        126
       ],
       [
         "DIR_not_expect_fail",
-        77
+        76
       ],
       [
         "PASS_instcombine",
@@ -748,16 +748,16 @@
         24
       ],
       [
-        "TOOL_llvm_dwarfdump",
-        21
-      ],
-      [
         "PASS_print_scalar_evolution_",
         21
       ],
       [
         "PASS_simplifycfg",
         21
+      ],
+      [
+        "TOOL_llvm_dwarfdump",
+        20
       ],
       [
         "DIR_emit_obj",

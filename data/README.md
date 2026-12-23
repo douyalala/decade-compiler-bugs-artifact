@@ -3,20 +3,29 @@
 The data are distributed as JSON shards. Every shard contains one JSON array
 of bug records.
 
+We collected reports in January 2026. The study includes fixed reports created
+between January 1, 2016 and December 31, 2025. Dataset-Full supplies the creation date for both layers. Each Patch
+timestamp is the corresponding Full date at midnight UTC. See [collection metadata](collection.json) and [annual counts](../results/rq1/annual.csv).
+
+[Reported values](reported_values.json) records the original collection
+counts, cited historical comparisons and the fixed change-point method
+comparison separately from the creation-year cohort results.
+
 ## Layout and record counts
 
 | Directory | Records | Description |
 |---|---:|---|
-| `dataset_full/gcc` | 23,509 | GCC tracker reports and discussion metadata |
-| `dataset_full/llvm` | 15,447 | LLVM tracker reports and discussion metadata |
-| `dataset_patch/gcc` | 12,858 | GCC bugs linked to fix and regression-test patches |
-| `dataset_patch/llvm` | 8,420 | LLVM bugs linked to fix and regression-test patches |
+| `dataset_full/gcc` | 20,174 | GCC tracker reports and discussion metadata |
+| `dataset_full/llvm` | 14,443 | LLVM tracker reports and discussion metadata |
+| `dataset_patch/gcc` | 11,381 | GCC bugs linked to fix and regression-test patches |
+| `dataset_patch/llvm` | 8,345 | LLVM bugs linked to fix and regression-test patches |
 
 ## Ground truth and model records
 
 | Path | Contents |
 |---|---|
-| `human-annotations/gcc.jsonl`, `human-annotations/llvm.jsonl` | Author labels for the 240-report validation sample: `id`, `channel` (four-way), `symptom` (six-way). Nothing else is recorded; the review protocol is documented in the manuscript. |
+| `human-annotations/gcc.jsonl`, `human-annotations/llvm.jsonl` | Author labels for the 200-report validation sample: `id`, `channel` (four-way), `symptom` (six-way). Nothing else is recorded; the review protocol is documented in the manuscript. |
+| `human-annotations/second-author/gcc.jsonl`, `human-annotations/second-author/llvm.jsonl` | Second author’s labels for the same reports before discussion, used to compute agreement. |
 | `models/bge-large-en.json` | Encoder identity and configuration (max positions, hidden size, layers) used by the RQ2 classifier and RQ4 file localization. |
 
 ## Common fields

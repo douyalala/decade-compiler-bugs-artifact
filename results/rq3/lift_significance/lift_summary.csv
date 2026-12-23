@@ -1,7 +1,7 @@
 compiler,dimension,tokens,targets,tests,display,display_positive,display_positive_pass,all_pass
-gcc,options,119,23,2737,341,263,144,145
-gcc,lang,32,23,736,210,117,57,57
-gcc,oracles,61,6,366,218,134,46,46
-llvm,options,66,55,3630,233,208,127,132
-llvm,lang,173,55,9515,1200,992,430,437
-llvm,oracles,29,6,174,110,58,34,34
+gcc,options,111,23,2553,307,242,132,133
+gcc,lang,32,23,736,198,112,59,59
+gcc,oracles,60,6,360,213,130,40,40
+llvm,options,64,54,3456,230,205,125,128
+llvm,lang,173,54,9342,1191,987,431,438
+llvm,oracles,29,6,174,110,59,35,35

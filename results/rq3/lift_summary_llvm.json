@@ -1,35 +1,35 @@
 {
   "compiler_options": {
-    "n_records": 8069,
-    "x_vocab_after_filter": 66,
-    "y_vocab_after_filter": 55,
-    "chi2": 24507.661891481595,
+    "n_records": 8005,
+    "x_vocab_after_filter": 64,
+    "y_vocab_after_filter": 54,
+    "chi2": 24057.7493752949,
     "p_value": 0.0,
-    "dof": 3510,
-    "cramers_v": 0.28,
-    "lift_min_among_top20": 29.92,
-    "lift_max": 143.148
+    "dof": 3339,
+    "cramers_v": 0.2829,
+    "lift_min_among_top20": 27.452,
+    "lift_max": 142.012
   },
   "language_features": {
-    "n_records": 8069,
+    "n_records": 8005,
     "x_vocab_after_filter": 173,
-    "y_vocab_after_filter": 55,
-    "chi2": 87383.14257453498,
+    "y_vocab_after_filter": 54,
+    "chi2": 86819.01296720469,
     "p_value": 0.0,
-    "dof": 9288,
-    "cramers_v": 0.2141,
-    "lift_min_among_top20": 23.311,
-    "lift_max": 207.838
+    "dof": 9116,
+    "cramers_v": 0.2163,
+    "lift_min_among_top20": 23.465,
+    "lift_max": 206.189
   },
   "test_oracles": {
-    "n_records": 8377,
+    "n_records": 8302,
     "x_vocab_after_filter": 29,
     "y_vocab_after_filter": 6,
-    "chi2": 3582.039974169721,
+    "chi2": 3491.82648382035,
     "p_value": 0.0,
     "dof": 140,
-    "cramers_v": 0.1771,
-    "lift_min_among_top20": 1.938,
-    "lift_max": 15.526
+    "cramers_v": 0.1757,
+    "lift_min_among_top20": 1.926,
+    "lift_max": 16.759
   }
 }

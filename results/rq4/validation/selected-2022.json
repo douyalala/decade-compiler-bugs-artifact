@@ -1,1 +1,1 @@
-{"bm25_base":[1.5,0.75,0,0],"bm25_full":[1.2,1.0,1.0,0.25],"bge_base":[null,null,0,0],"bge_full":[null,null,0.25,0.1],"hybrid_base":[1.5,1.0,0,0],"hybrid_full":[2.0,1.0,0.25,0.25]}
+{"bm25_base":[1.5,0.9,0,0],"bm25_full":[1.0,1.0,1.0,0.25],"bge_base":[null,null,0,0],"bge_full":[null,null,0.25,0.1],"hybrid_base":[2.0,1.0,0,0],"hybrid_full":[1.5,1.0,0.5,0.25]}

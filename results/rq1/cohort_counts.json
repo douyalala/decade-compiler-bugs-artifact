@@ -1,0 +1,12 @@
+{
+  "gcc": {
+    "full": 20174,
+    "patch_rows": 11381,
+    "annotations": 100
+  },
+  "llvm": {
+    "full": 14443,
+    "patch_rows": 8345,
+    "annotations": 100
+  }
+}

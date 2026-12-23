@@ -83,6 +83,14 @@ def main():
     with open(SUMMARY_FILE) as f:
         summary = json.load(f)
 
+    # Table 4 uses a common valid T3 subset for both stages.
+    from rq1.study_tables import main as study_tables
+    study_tables()
+    import csv
+    with open(os.path.join(OUT_DIR, 'table4.csv'), newline='') as f:
+        valid = {(r['compiler'].lower(), r['interval']): float(r['days'])
+                 for r in csv.DictReader(f)
+                 if r['group'] == 'T3-valid' and r['stat'] == 'median'}
     rows = []
     for compiler in ('gcc', 'llvm'):
         s_us = summary.get(compiler, {})
@@ -120,12 +128,12 @@ def main():
         # T2--T3 and T3--T4: our contribution, Sun did not report
         for phase_key, phase_label in (('T2_T3', 'T2--T3 median (days)'),
                                         ('T3_T4', 'T3--T4 median (days)')):
-            us_phase = phases.get(phase_key, {})
+            us_phase = valid[compiler, phase_key]
             rows.append({
                 'compiler': compiler.upper(),
-                'metric': phase_label,
+                'metric': phase_label.replace('(days)', '(days, T3-valid bugs)'),
                 'sun': 'N/R',   # Not reported
-                'ours': us_phase.get('median'),
+                'ours': us_phase,
                 'abs_delta': 'N/A',
                 'pct_delta': 'N/A',
             })
@@ -159,7 +167,6 @@ def main():
                              'abs_delta': 'N/A', 'pct_delta': 'N/A'})
 
     # Write CSV
-    import csv
     with open(CSV_OUT, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
@@ -189,7 +196,7 @@ def main():
                 if v is None:
                     return '--'
                 if isinstance(v, (int, float)):
-                    return f'{v:.1f}' if isinstance(v, float) else f'{v}'
+                    return f'{v:.2f}' if isinstance(v, float) else f'{v}'
                 return str(v)
             f.write(f"{r['compiler']} & {r['metric']} & {fmt(r['sun'])} & "
                     f"{fmt(r['ours'])} & {fmt(r['abs_delta'])} & "

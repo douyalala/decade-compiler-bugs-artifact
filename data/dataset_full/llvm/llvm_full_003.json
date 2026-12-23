@@ -49343,44 +49343,6 @@
  },
  {
   "repo": "llvm",
-  "instance_id": "issue-22617",
-  "version": "",
-  "created_at": "2015-01-16",
-  "commit_contexts": {
-   "c5b611a419ca8acab041ca52a94c6338bdcd1756": "issue#22617-closed"
-  },
-  "comment_details": [
-   {
-    "ID": "title",
-    "Commenter": "llvmbot",
-    "Time": "Fri Jan 16 01:08:14 UTC 2015",
-    "Text": "`SourceRange.__contains__` may return wrong result in python bindings"
-   },
-   {
-    "ID": "body",
-    "Commenter": "llvmbot",
-    "Time": "Fri Jan 16 01:08:14 UTC 2015",
-    "Text": "|  |  |\r\n| --- | --- |\r\n| Bugzilla Link | 22243\n|\r\n| Version | trunk |\r\n| OS | Linux |\r\n| Reporter | LLVM Bugzilla Contributor |\r\n\r\n## Extended Description \r\nThe function tests if a given location is inside the represented range, but it may give wrong result when the given location is on the same line with the current one-line range.\r\n\r\nFor example,\r\n``python\r\n    tu = ...\r\n    extent = tu.getextent('test.c', ((1, 1), (1, 14)))\r\n    location = tu.getlocation('test.c', (1, 20))\r\n    print location\r\n    print extent\r\n    print location in extent\r\n`\r\nIt gives:\r\n`\n, end\n>\r\nTrue  ### should be a False ###\r\n`\r\nIt's due to a missing condition in SourceRange.contains in cindex.py. And here's a simple fix.\r\n`diff\r\n    def contains(self, other):\r\n        ...\r\n        # same file, in between lines\r\n        if self.start.line < other.line < self.end.line:\r\n            return True\r\n+        # same file, same line\r\n+        elif self.start.line == other.line == self.end.line:\r\n+            if self.start.column <= other.column <= self.end.column:\r\n+               return True\r\n        elif self.start.line == other.line:\r\n            # same file first line\r\n            if self.start.column <= other.column:\r\n                return True\r\n        elif other.line == self.end.line:\r\n            # same file last line\r\n            if other.column <= self.end.column:\r\n                return True\r\n        return False\r\n``"
-   }
-  ],
-  "product": "llvm-project",
-  "component": "unknown",
-  "summary": "`SourceRange.__contains__` may return wrong result in python bindings",
-  "url": "https://github.com/llvm/llvm-project/issues/22617",
-  "fix_commit": "c5b611a419ca8acab041ca52a94c6338bdcd1756",
-  "fix_commit_candidates": [
-   "c5b611a419ca8acab041ca52a94c6338bdcd1756"
-  ],
-  "duplicate": [
-   "issue-52827"
-  ],
-  "label": [
-   "clang:as-a-library",
-   "bugzilla"
-  ]
- },
- {
-  "repo": "llvm",
   "instance_id": "issue-52821",
   "version": "",
   "created_at": "2021-12-21",

@@ -2,41 +2,41 @@
   "gcc": {
     "groups": {
       "fuzzer-found": {
-        "numerator": 1787,
-        "total": 1874,
-        "classified": 1839,
-        "overall_share": 0.9535752401280683,
-        "classified_share": 0.9717237629146275
+        "numerator": 1590,
+        "total": 1662,
+        "classified": 1636,
+        "overall_share": 0.9566787003610109,
+        "classified_share": 0.9718826405867971
       },
       "non-fuzzer-marked": {
-        "numerator": 9647,
-        "total": 21635,
-        "classified": 14830,
-        "overall_share": 0.44589785070487636,
-        "classified_share": 0.6505057316250843
+        "numerator": 8654,
+        "total": 18512,
+        "classified": 12763,
+        "overall_share": 0.46748055315471043,
+        "classified_share": 0.6780537491185458
       }
     },
-    "overall_ratio": 2.138550878010859,
-    "classified_ratio": 1.4937973882060667
+    "overall_ratio": 2.046456679117522,
+    "classified_ratio": 1.4333415925363175
   },
   "llvm": {
     "groups": {
       "fuzzer-found": {
-        "numerator": 558,
-        "total": 705,
-        "classified": 582,
-        "overall_share": 0.7914893617021277,
-        "classified_share": 0.9587628865979382
+        "numerator": 541,
+        "total": 681,
+        "classified": 565,
+        "overall_share": 0.7944199706314243,
+        "classified_share": 0.9575221238938053
       },
       "non-fuzzer-marked": {
-        "numerator": 3704,
-        "total": 14742,
-        "classified": 5284,
-        "overall_share": 0.2512549179215846,
-        "classified_share": 0.7009841029523088
+        "numerator": 3553,
+        "total": 13762,
+        "classified": 5030,
+        "overall_share": 0.25817468391222204,
+        "classified_share": 0.7063618290258449
       }
     },
-    "overall_ratio": 3.1501447543770964,
-    "classified_ratio": 1.3677384159782682
+    "overall_ratio": 3.077063787174124,
+    "classified_ratio": 1.3555688947891475
   }
 }

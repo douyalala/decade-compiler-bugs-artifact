@@ -92,8 +92,28 @@ def paired_tests():
     return results
 
 
+def ranked_example():
+    """Rank of the target file in the LLVM lifecycle example."""
+    import csv
+    import numpy as np
+
+    folder = OUT.parent / "lifecycle" / "llvm"
+    queries = json.loads((folder / "split.json").read_text())["queries"]
+    index, = (i for i, q in enumerate(queries) if q["report_id"] == "llvm-issue-122691")
+    target = "llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp"
+    file_index = json.loads((folder / "files.json").read_text()).index(target)
+    with (OUT / "example122691.csv").open("w", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(("method", "query_index", "file_index", "rank"))
+        for method in ("bm25_base", "bm25_full"):
+            with np.load(folder / f"{method}.npz") as ranks:
+                hits = np.flatnonzero(ranks["ranking"][index] == file_index)
+            writer.writerow((method, index, file_index, int(hits[0]) + 1 if hits.size else "absent"))
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
+    ranked_example()
     checks = dict(lifetime_blocks(), **paired_tests())
     (OUT / "section6.json").write_text(json.dumps(checks, indent=2) + "\n")
     for name in sorted(checks):

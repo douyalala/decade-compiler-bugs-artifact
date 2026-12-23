@@ -1,0 +1,21 @@
+{
+  "": {
+    "non-fuzzer": 83,
+    "unknown": 11,
+    "likely-fuzzer": 6
+  },
+  "reporter": {
+    "likely-fuzzer": 32,
+    "non-fuzzer": 6,
+    "fuzzer": 6
+  },
+  "both": {
+    "fuzzer": 12,
+    "likely-fuzzer": 3
+  },
+  "text": {
+    "fuzzer": 25,
+    "non-fuzzer": 15,
+    "likely-fuzzer": 1
+  }
+}

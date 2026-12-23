@@ -11,7 +11,7 @@ outputs are written to the matching directory under `results/`.
 | `rq1/analyze_yearly_trends.py` | Annual symptom trends |
 | `rq1/analyze_correctness_scope.py` | Correctness-scope breakdown |
 | `rq1/compute_lifecycle_full.py` | T1–T4 per-bug intervals and summaries |
-| `rq1/compare_sun_2016.py` | Lifecycle comparison with Sun et al. |
+| `rq1/compare_sun_2016.py` | Lifecycle comparison with Sun et al., including `table4.csv`, creation-year counts, and symptom subgroups from `study_tables.py` |
 | `rq1/analyze_metadata_component_hotspots.py` | Component-conditioned fix-file hotspots |
 | `rq1/fix_function_count.py` | Fix files, functions, and changed lines |
 
@@ -188,16 +188,16 @@ this family, including pairs with zero overlap. The ranking threshold
 | [lift_summary.csv](../results/rq3/lift_significance/lift_summary.csv) | Per-group counts of tests, displayed pairs, displayed positive pairs and their BY rejections. `all_pass` includes rejections below the ranking threshold. All decisions use the same global adjustment. |
 | [lift_examples.csv](../results/rq3/lift_significance/lift_examples.csv) | Pairs for the worked example, the reported associations and additional pass checks, matched by name using [lift_examples.json](rq3/lift_examples.json). |
 
-All six maximum-lift pairs and all pairs used as association examples in
+All six maximum-lift pairs and all but one of the association examples in
 Section 5.2 (`role=association`) pass the BY adjustment at a false discovery
-rate of 0.05. The worked example in Section 5.1 (`role=illustration`) shows
+rate of 0.05. The exception is GCC `DIR_expect_note` with Diagnostic. The worked example in Section 5.1 (`role=illustration`) shows
 how to form pairs. The file also includes the other named-pass checks
 (`role=other_pass`), including those that did not pass the adjustment.
 
 The original lift CSV files retain their three-decimal values. Computing the
 two-decimal display directly from counts avoids double rounding. For example,
-the GCC language maximum for `LANG_atomic` and `c` is
-`17 * 12858 / (30 * 562)`, which rounds to 12.96.
+the GCC language maximum for `LANG_fortran_character` and `libfortran` is
+`27 * 11381 / (406 * 52)`, which rounds to 14.56.
 
 ## RQ4
 

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Score the fuzzer/non-fuzzer classifier against the author annotations.
 
-``data/human-annotations`` is the ground truth: 240 reports labelled by hand
+``data/human-annotations`` is the ground truth: 200 reports labelled by hand
 into four channels and six symptoms. This script scores the published
 classifier and the revised one against those labels and writes the counts the
 Discussion section quotes.
 
     python3 analysis/discussion/evaluate_human_labels.py
 """
+import csv
 import json
 import sys
 from collections import Counter
@@ -19,7 +20,7 @@ from common.paths import DATA_ROOT, RESULTS_ROOT, result_dir  # noqa: E402
 
 LABELS = DATA_ROOT / "human-annotations"
 OUT = result_dir("discussion")
-METHODS = {"published": RESULTS_ROOT / "rq2" / "fuzzer_user_classification_full.json",
+METHODS = {"published": OUT / "marker_only.json",
            "revised": OUT / "fuzzer_user_classification_full.json"}
 TARGET = OUT / "human-label-metrics.json"
 POSITIVE = {"confirmed": {"fuzzer"},
@@ -64,6 +65,19 @@ def score(rows, predicted, positive):
 def main():
     rows = annotations()
     predicted = predictions()
+    strata = Counter((r["id"].split("-")[0], predicted["published"][r["id"]])
+                     for r in rows)
+    with (OUT / "retained.csv").open("w", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(("compiler", "predicted", "n"))
+        writer.writerows((c, label, n) for (c, label), n in sorted(strata.items()))
+    markers = {f"{c.lower()}-{r['instance_id']}": r["matched_by"]
+               for c, records in json.loads(METHODS["published"].read_text()).items()
+               for r in records}
+    audit = {}
+    for r in rows:
+        audit.setdefault(markers[r["id"]], Counter())[r["channel"]] += 1
+    (OUT / "marker-audit.json").write_text(json.dumps(audit, indent=2) + "\n")
     changed = [key for key, value in predicted["published"].items()
                if predicted["revised"][key] != value]
     summary = dict(annotations=dict(total=len(rows),

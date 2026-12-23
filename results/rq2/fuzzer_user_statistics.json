@@ -1,78 +1,78 @@
 {
   "GCC_symptom": {
     "compiler": "GCC",
-    "fuzzer_n": 1790,
-    "user_n": 21719,
-    "chi2": 1845.3870229117238,
+    "fuzzer_n": 1662,
+    "user_n": 18512,
+    "chi2": 1567.4511821813026,
     "p_value": 0.0,
     "dof": 5,
-    "cramers_v": 0.2801732404423927,
+    "cramers_v": 0.27874109618133436,
     "fuzzer_counts": {
-      "Crash": 1230,
+      "Crash": 1101,
       "Correctness": 3,
-      "Miscompilation": 503,
-      "Diagnostic": 15,
-      "Misoptimization": 10,
-      "Uncategorized": 29
+      "Miscompilation": 489,
+      "Diagnostic": 13,
+      "Misoptimization": 30,
+      "Uncategorized": 26
     },
     "user_counts": {
-      "Crash": 7420,
-      "Correctness": 1751,
-      "Miscompilation": 2281,
-      "Diagnostic": 1579,
-      "Misoptimization": 1877,
-      "Uncategorized": 6811
+      "Crash": 6760,
+      "Correctness": 1395,
+      "Miscompilation": 1894,
+      "Diagnostic": 1269,
+      "Misoptimization": 1445,
+      "Uncategorized": 5749
     }
   },
   "LLVM_symptom": {
     "compiler": "LLVM",
-    "fuzzer_n": 571,
-    "user_n": 14876,
-    "chi2": 1107.6882099607558,
-    "p_value": 2.891892637567417e-237,
+    "fuzzer_n": 681,
+    "user_n": 13762,
+    "chi2": 1036.405254322295,
+    "p_value": 7.885481953347903e-222,
     "dof": 5,
-    "cramers_v": 0.2677852756214005,
+    "cramers_v": 0.2678774137967323,
     "fuzzer_counts": {
-      "Crash": 306,
-      "Correctness": 3,
-      "Miscompilation": 173,
+      "Crash": 370,
+      "Correctness": 16,
+      "Miscompilation": 171,
       "Diagnostic": 0,
-      "Misoptimization": 7,
-      "Uncategorized": 82
+      "Misoptimization": 8,
+      "Uncategorized": 116
     },
     "user_counts": {
-      "Crash": 3004,
-      "Correctness": 205,
-      "Miscompilation": 779,
-      "Diagnostic": 669,
-      "Misoptimization": 720,
-      "Uncategorized": 9499
+      "Crash": 2832,
+      "Correctness": 152,
+      "Miscompilation": 721,
+      "Diagnostic": 641,
+      "Misoptimization": 684,
+      "Uncategorized": 8732
     }
   },
   "GCC_priority": {
-    "fuzzer_n": 1790,
-    "user_n": 21719,
-    "chi2": 364.26562859257496,
-    "chi_p_value": 1.4571019758324395e-77,
+    "fuzzer_n": 1662,
+    "user_n": 18512,
+    "chi2": 346.4564936337111,
+    "chi_p_value": 1.0210496579991677e-73,
     "chi_dof": 4,
-    "cramers_v": 0.1244778329431999,
-    "mannwhitney_u": 15377057.5,
-    "mannwhitney_p_value": 1.6471220758193727e-74,
-    "fuzzer_mean_score": 2.412290502793296,
-    "user_mean_score": 2.75408628389889,
+    "cramers_v": 0.13104738060262447,
+    "mannwhitney_u": 11999650.5,
+    "mannwhitney_p_value": 5.189727647937528e-74,
+    "fuzzer_mean_score": 2.38086642599278,
+    "user_mean_score": 2.7347666378565254,
     "fuzzer_counts": {
-      "P1": 381,
+      "P1": 367,
       "P2": 344,
-      "P3": 1014,
-      "P4": 48,
+      "P3": 905,
+      "P4": 43,
       "P5": 3
     },
     "user_counts": {
-      "P1": 2049,
-      "P2": 2758,
-      "P3": 15507,
-      "P4": 1295,
-      "P5": 110
+      "P1": 1942,
+      "P2": 2331,
+      "P3": 13003,
+      "P4": 1167,
+      "P5": 69
     }
   }
 }

@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild the revised fuzzer/non-fuzzer labels the manuscript reports.
 
-The published classifier in ``results/rq2`` only uses reporter identity, report
-keywords and fix-commit markers. The Discussion section reports a revision on
+The marker-only predictions use reporter identity and text markers. The Discussion section reports a revision on
 top of it: an issue counts as fuzzer-found when the published prediction says so
 *or* when the issue appears in the attributed-discovery catalogue in
 ``analysis/common/discovery_sources.json``.
@@ -54,7 +53,19 @@ def crosswalk():
 
 def main():
     catalogue = json.loads(CATALOGUE.read_text())["issues"]
-    published = json.loads(PUBLISHED.read_text())
+    classified = json.loads(PUBLISHED.read_text())
+    # The validation strata were sampled before matching attributed discoveries.
+    published = {}
+    for compiler, records in classified.items():
+        marked = []
+        for record in records:
+            row = {k: v for k, v in record.items() if k != "registry_keys"}
+            row["is_fuzzer"] = bool(row["identity_marker"] or row["keyword_hit"])
+            if row["matched_by"] == "registry":
+                row["matched_by"] = ""
+            marked.append(row)
+        published[compiler] = marked
+    (OUT / "marker_only.json").write_text(json.dumps(published, indent=1) + "\n")
     mapped = crosswalk()
     revised = {}
     for compiler, records in published.items():
@@ -67,6 +78,9 @@ def main():
             matched = [key for key in keys if key in catalogue]
             rows.append(dict(record, is_fuzzer=bool(matched) or record["is_fuzzer"],
                              registry_keys=matched))
+        for before, after in zip(classified[compiler], rows, strict=True):
+            if before["is_fuzzer"] != after["is_fuzzer"]:
+                raise ValueError(f"Conflicting labels for {compiler} {after['instance_id']}")
         revised[compiler] = rows
     TARGET.write_text(json.dumps(revised, indent=1) + "\n")
     for compiler, rows in revised.items():

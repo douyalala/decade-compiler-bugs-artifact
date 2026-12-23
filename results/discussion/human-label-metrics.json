@@ -1,23 +1,23 @@
 {
   "annotations": {
-    "total": 240,
+    "total": 200,
     "channel": {
-      "non-fuzzer": 129,
-      "likely-fuzzer": 49,
-      "fuzzer": 48,
-      "unknown": 14
+      "non-fuzzer": 104,
+      "likely-fuzzer": 42,
+      "fuzzer": 43,
+      "unknown": 11
     },
     "symptom": {
-      "outside": 39,
-      "Crash": 95,
-      "Correctness": 17,
-      "Miscompilation": 53,
-      "Misoptimization": 22,
-      "Diagnostic": 14
+      "outside": 35,
+      "Crash": 82,
+      "Correctness": 16,
+      "Miscompilation": 41,
+      "Misoptimization": 15,
+      "Diagnostic": 11
     },
     "by_compiler": {
-      "gcc": 120,
-      "llvm": 120
+      "gcc": 100,
+      "llvm": 100
     }
   },
   "relabelled": {
@@ -246,58 +246,58 @@
   "scores": {
     "published": {
       "confirmed": {
-        "n": 177,
-        "tp": 47,
-        "tn": 101,
-        "fp": 28,
-        "fn": 1,
-        "positives": 48,
-        "predicted_positives": 75,
-        "correct": 148,
-        "accuracy": 83.61581920903954,
-        "recall": 97.91666666666667,
-        "precision": 62.666666666666664
+        "n": 147,
+        "tp": 43,
+        "tn": 83,
+        "fp": 21,
+        "fn": 0,
+        "positives": 43,
+        "predicted_positives": 64,
+        "correct": 126,
+        "accuracy": 85.71428571428571,
+        "recall": 100.0,
+        "precision": 67.1875
       },
       "including_likely": {
-        "n": 226,
-        "tp": 90,
-        "tn": 101,
-        "fp": 28,
-        "fn": 7,
-        "positives": 97,
-        "predicted_positives": 118,
-        "correct": 191,
-        "accuracy": 84.51327433628319,
-        "recall": 92.78350515463917,
-        "precision": 76.27118644067797
+        "n": 189,
+        "tp": 79,
+        "tn": 83,
+        "fp": 21,
+        "fn": 6,
+        "positives": 85,
+        "predicted_positives": 100,
+        "correct": 162,
+        "accuracy": 85.71428571428571,
+        "recall": 92.94117647058823,
+        "precision": 79.0
       }
     },
     "revised": {
       "confirmed": {
-        "n": 177,
-        "tp": 48,
-        "tn": 101,
-        "fp": 28,
+        "n": 147,
+        "tp": 43,
+        "tn": 83,
+        "fp": 21,
         "fn": 0,
-        "positives": 48,
-        "predicted_positives": 76,
-        "correct": 149,
-        "accuracy": 84.18079096045197,
+        "positives": 43,
+        "predicted_positives": 64,
+        "correct": 126,
+        "accuracy": 85.71428571428571,
         "recall": 100.0,
-        "precision": 63.1578947368421
+        "precision": 67.1875
       },
       "including_likely": {
-        "n": 226,
-        "tp": 91,
-        "tn": 101,
-        "fp": 28,
+        "n": 189,
+        "tp": 79,
+        "tn": 83,
+        "fp": 21,
         "fn": 6,
-        "positives": 97,
-        "predicted_positives": 119,
-        "correct": 192,
-        "accuracy": 84.95575221238938,
-        "recall": 93.81443298969072,
-        "precision": 76.47058823529412
+        "positives": 85,
+        "predicted_positives": 100,
+        "correct": 162,
+        "accuracy": 85.71428571428571,
+        "recall": 92.94117647058823,
+        "precision": 79.0
       }
     }
   }

@@ -1,7 +1,7 @@
 # Discussion: human labels and the revised channel classification
 
-`data/human-annotations` is the ground truth for the Discussion section: 240
-reports (120 GCC, 120 LLVM) that the author read and labelled by hand. Each row
+`data/human-annotations` is the ground truth for the Discussion section: 200
+reports (100 GCC, 100 LLVM) that the author read and labelled by hand. Each row
 carries only three fields:
 
 ```json
@@ -16,8 +16,17 @@ produced, not what the label is.
 
 The manuscript also reports a **revised** classifier that adds attributed
 discoveries from the published literature to the marker-based prediction. It is
-not stored as a table; it is rebuilt from `analysis/common/discovery_sources.json`
-and the published labels in `results/rq2`.
+rebuilt from `analysis/common/discovery_sources.json`
+and the reporter and text markers in `results/rq2`. The original predictions
+used for stratified sampling are stored in `results/discussion/marker_only.json`.
+The validation sample contains 50 reports per original prediction stratum
+for each compiler.
+
+The two authors' labels before discussion are in the top-level files of
+`data/human-annotations` and its `second-author` subdirectory, respectively.
+After discussion, the authors retained the top-level labels for classifier
+evaluation. Agreement is the fraction of exact matches for each task across
+all reports, including `outside`, `likely-fuzzer` and `unknown`.
 
 ## Pipeline
 
@@ -26,6 +35,7 @@ Run from the repository root, in this order:
 ```bash
 python3 analysis/discussion/build_revised_labels.py      # revised labels
 python3 analysis/discussion/evaluate_human_labels.py     # accuracy / recall / counts
+python3 analysis/discussion/annotation_agreement.py     # agreement before discussion
 python3 analysis/discussion/evaluate_symptom_labels.py   # six-way symptom confusion
 python3 analysis/discussion/summarise_channels.py        # Full and Patch shares
 DECADE_BUGS_RESULT_SUBDIR=discussion \
@@ -38,16 +48,20 @@ python3 analysis/discussion/ablation_reporter.py         # reporter ablation
 python3 analysis/discussion/coverage_counts.py           # label coverage
 ```
 
-Everything lands in `results/discussion`; `results/rq2` keeps the published
-numbers, so the two can be compared side by side. The three RQ2 scripts take
-the subdirectory through `DECADE_BUGS_RESULT_SUBDIR` and otherwise run
-unchanged; that is what allows the same code to score both label sets.
+Everything lands in `results/discussion`; `results/rq2` keeps the corresponding three-signal
+numbers. The three RQ2 scripts take the subdirectory through
+`DECADE_BUGS_RESULT_SUBDIR`. The marker-only predictions and three-signal
+predictions are compared in `human-label-metrics.json`.
 
 ## Outputs
 
 | File | Contents |
 |---|---|
 | `fuzzer_user_classification_full.json` | Revised per-issue labels, same schema as `results/rq2` |
+| `retained.csv` | Retained author annotations by compiler and original prediction |
+| `marker-audit.json` | Author labels by reporter and keyword matches |
+| `marker_only.json` | Reporter and text predictions before matching attributed reports |
+| `annotation-agreement.json` | Exact label agreement before discussion for each task |
 | `human-label-metrics.json` | Four-way counts and 2×2 accuracy, recall, precision for both label sets |
 | `human-label-decisions.jsonl` | Per-report author label, published label, revised label |
 | `symptom-sample-metrics.json` | Confusion matrix of the symptom classifier against the author labels |
@@ -60,10 +74,9 @@ unchanged; that is what allows the same code to score both label sets.
 
 - `matplotlib` is optional. The three RQ2 scripts that plot figures skip them
   when it is missing; every statistic is still written.
-- Do not run `analysis/rq2/classify_fuzzer_user.py` with
-  `DECADE_BUGS_RESULT_SUBDIR=discussion`: it would overwrite the revised label
-  file with the published one. `summarise_channels.py` produces the summary
-  table without touching the labels.
+- `analysis/rq2/classify_fuzzer_user.py` writes the three-signal predictions
+  to `results/rq2`. `summarise_channels.py` produces the summary table
+  without touching the labels.
 - Percentages are derived from counts in the outputs; nothing here is typed in
   by hand. A value that appears in the manuscript must be traceable to a field
   in one of these files.

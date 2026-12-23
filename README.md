@@ -14,8 +14,8 @@ analysis code, and the generated results.
 
 | Layer | GCC | LLVM |
 |---|---:|---:|
-| Dataset-Full | 23,509 | 15,447 |
-| Dataset-Patch | 12,858 | 8,420 |
+| Dataset-Full | 20,174 | 14,443 |
+| Dataset-Patch | 11,381 | 8,345 |
 
 ## Environment
 

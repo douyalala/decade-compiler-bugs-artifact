@@ -1,0 +1,92 @@
+{
+  "original_collection": {
+    "llvm-raw": {
+      "value": 80323,
+      "unit": "reports",
+      "reported_line_sha256": "e89e373aa98bfefa9e95db0acb90a27f0c947bb09c27368eaeb444bc77e3ae6c"
+    },
+    "gcc-pre": {
+      "value": 25454,
+      "unit": "reports",
+      "reported_line_sha256": "b9f8491cd18951aea50a42de437ca6abac912912e43490438b4e6a75b4c33052"
+    },
+    "llvm-pre": {
+      "value": 18740,
+      "unit": "reports",
+      "reported_line_sha256": "b9f8491cd18951aea50a42de437ca6abac912912e43490438b4e6a75b4c33052"
+    },
+    "llvm_migration_year": 2021,
+    "version_ranges": {
+      "source": "Table 1, Version Range",
+      "fixed": true,
+      "gcc": {
+        "first": "4.0.0",
+        "last": "15.2.0",
+        "reported_line_sha256": "babadd79b37584e5415cf268418cc67e086fea5fd3214302243e948cca2f7f85"
+      },
+      "llvm": {
+        "first": "2.7.0",
+        "last": "20.1.7",
+        "reported_line_sha256": "09706fb057416278d007798c57d830ced461825dc4484b31bc7399893c163d14"
+      }
+    }
+  },
+  "comparator": {
+    "source": "Sun et al. (2016), doi:10.1145/2931037.2931074",
+    "sun-gcc-lines": {
+      "value": 43,
+      "unit": "lines",
+      "reported_line_sha256": "6f728d06856b222e3e4221ff2446731d00834a9a381015920ab3ce3308d18693"
+    },
+    "sun-llvm-lines": {
+      "value": 38,
+      "unit": "lines",
+      "reported_line_sha256": "6f728d06856b222e3e4221ff2446731d00834a9a381015920ab3ce3308d18693"
+    },
+    "sun-gcc-bugs": {
+      "value": 39890,
+      "unit": "reports",
+      "reported_line_sha256": "d7eb0da70c386f67e6b70d778f81d199639fc3c6ca535cb82654491932e043af"
+    },
+    "sun-llvm-bugs": {
+      "value": 12842,
+      "unit": "reports",
+      "reported_line_sha256": "d7eb0da70c386f67e6b70d778f81d199639fc3c6ca535cb82654491932e043af"
+    },
+    "sun-gcc-revs": {
+      "value": 22947,
+      "unit": "revisions",
+      "reported_line_sha256": "d7eb0da70c386f67e6b70d778f81d199639fc3c6ca535cb82654491932e043af"
+    },
+    "sun-llvm-revs": {
+      "value": 8452,
+      "unit": "revisions",
+      "reported_line_sha256": "d7eb0da70c386f67e6b70d778f81d199639fc3c6ca535cb82654491932e043af"
+    },
+    "publication_year": 2016,
+    "through": "2015-10"
+  },
+  "method_comparison": {
+    "source": "Reported PELT comparison with Binary Segmentation (pelt) and CUSUM (cusum). Historical aggregates only.",
+    "pelt-low": {
+      "value": 93,
+      "unit": "percent",
+      "reported_line_sha256": "a9af150af08aa989be44d797d76028ff22ddf0d674942b8829ba9123a81a43c1"
+    },
+    "pelt-high": {
+      "value": 96,
+      "unit": "percent",
+      "reported_line_sha256": "a9af150af08aa989be44d797d76028ff22ddf0d674942b8829ba9123a81a43c1"
+    },
+    "cusum-low": {
+      "value": 0.6,
+      "unit": "days",
+      "reported_line_sha256": "a9af150af08aa989be44d797d76028ff22ddf0d674942b8829ba9123a81a43c1"
+    },
+    "cusum-high": {
+      "value": 1.0,
+      "unit": "days",
+      "reported_line_sha256": "a9af150af08aa989be44d797d76028ff22ddf0d674942b8829ba9123a81a43c1"
+    }
+  }
+}

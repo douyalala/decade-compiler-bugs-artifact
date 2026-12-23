@@ -1,9 +1,9 @@
 compiler,dimension,coverage_bugs,total_bugs,coverage_pct,vocab_size,avg_tokens_per_bug_when_present
-GCC,compiler_options,6873,12858,53.45,1597,2.36
-GCC,language_features,8607,12858,66.94,35,2.04
-GCC,test_oracles,11247,12858,87.47,397,1.92
-GCC,any,12321,12858,95.82,-,-
-LLVM,compiler_options,3126,8420,37.13,1288,2.77
-LLVM,language_features,7270,8420,86.34,1520,5.61
-LLVM,test_oracles,6788,8420,80.62,286,3.48
-LLVM,any,7964,8420,94.58,-,-
+GCC,compiler_options,6128,11381,53.84,1474,2.37
+GCC,language_features,7684,11381,67.52,35,2.04
+GCC,test_oracles,9983,11381,87.72,376,1.9
+GCC,any,10932,11381,96.05,-,-
+LLVM,compiler_options,3093,8345,37.06,1261,2.76
+LLVM,language_features,7215,8345,86.46,1520,5.61
+LLVM,test_oracles,6722,8345,80.55,286,3.48
+LLVM,any,7893,8345,94.58,-,-

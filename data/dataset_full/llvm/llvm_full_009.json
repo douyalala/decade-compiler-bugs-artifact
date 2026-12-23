@@ -31775,51 +31775,6 @@
  },
  {
   "repo": "llvm",
-  "instance_id": "issue-13920",
-  "version": "",
-  "created_at": "2012-08-08",
-  "commit_contexts": {
-   "7ff507f1448bfdfcaa91d177d1f655dcb17557e7": "issue#13920-closed"
-  },
-  "comment_details": [
-   {
-    "ID": "title",
-    "Commenter": "llvmbot",
-    "Time": "Wed Aug 08 01:09:39 UTC 2012",
-    "Text": "#pragma clang diagnostic push ignores garbage at end of line without warning"
-   },
-   {
-    "ID": "body",
-    "Commenter": "llvmbot",
-    "Time": "Wed Aug 08 01:09:39 UTC 2012",
-    "Text": "|  |  |\n| --- | --- |\n| Bugzilla Link | 13548\n|\n| Version | 3.1 |\n| OS | MacOS X |\n| Reporter | LLVM Bugzilla Contributor |\n\n## Extended Description \nI blithely wrote the following code:\n\n#pragma clang diagnostic push ignored \"-Wdeprecated-declarations\"\n\nWhich should not be expected to work, nor is it documented to. Owing to a mental scotoma I could not comprehend why deprecated-declaration warning continued to be issued.\nAs it happens you can put nigh anything at the end of the line and the compiler will silently ignore it.\n\nIf the compiler had warned about the garbage, it would have saved me some mental anguish. Perhaps we need to add -Wextra-stuff-at-end-of-pragma. Or perhaps we don't need to make that one optional."
-   },
-   {
-    "ID": "1556140872",
-    "Commenter": "Endilll",
-    "Time": "Sun May 21 10:20:01 UTC 2023",
-    "Text": "Nothing has changed as of Clang 16: https://godbolt.org/z/3sbWdeK6r"
-   }
-  ],
-  "product": "llvm-project",
-  "component": "unknown",
-  "summary": "#pragma clang diagnostic push ignores garbage at end of line without warning",
-  "url": "https://github.com/llvm/llvm-project/issues/13920",
-  "fix_commit": "7ff507f1448bfdfcaa91d177d1f655dcb17557e7",
-  "fix_commit_candidates": [
-   "7ff507f1448bfdfcaa91d177d1f655dcb17557e7"
-  ],
-  "duplicate": [
-   "issue-63859"
-  ],
-  "label": [
-   "bugzilla",
-   "clang:diagnostics",
-   "confirmed"
-  ]
- },
- {
-  "repo": "llvm",
   "instance_id": "issue-63856",
   "version": "",
   "created_at": "2023-07-14",

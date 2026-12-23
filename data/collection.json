@@ -1,0 +1,35 @@
+{
+  "collected": "2026-01",
+  "precision": "month",
+  "source": "Author-confirmed crawl month and reported aggregate counts prior to the creation-year criterion.",
+  "collection_examples": {
+    "gcc": [
+      121350,
+      12392
+    ]
+  },
+  "llvm_raw": 80323,
+  "after_exact_instance_removal": {
+    "gcc": 25454,
+    "llvm": 18740
+  },
+  "study": {
+    "field": "Dataset-Full.created_at",
+    "first_year": 2016,
+    "last_year": 2025
+  },
+  "created_range": {
+    "start": "2016-01-01",
+    "end": "2025-12-31"
+  },
+  "annotation_design": {
+    "compilers": [
+      "gcc",
+      "llvm"
+    ],
+    "per_compiler": 100,
+    "per_prediction_stratum": 50,
+    "total": 200,
+    "seed": 20261205
+  }
+}

@@ -60,8 +60,11 @@ def main():
                              reporter=report["identity_marker"], text=report["keyword_hit"],
                              registry=report["registry_keys"],
                              with_reporter=full, without_reporter=other))
-    if not (len(rows) == len(sample) == len({row["id"] for row in rows}) == 240):
-        raise ValueError(f"expected 240 annotated reports, assembled {len(rows)}")
+    labels = Path(__file__).resolve().parents[2] / "data" / "human-annotations"
+    ids = {json.loads(s)["id"] for path in labels.glob("*.jsonl")
+           for s in path.read_text().splitlines()}
+    if set(sample) != ids or len(rows) != len(ids) or {row["id"] for row in rows} != ids:
+        raise ValueError(f"expected {len(ids)} annotated reports, assembled {len(rows)}")
     rows.sort(key=lambda row: row["id"])
     (OUT / "ablation-decisions.jsonl").write_text(
         "".join(json.dumps(row) + "\n" for row in rows))

@@ -1,23 +1,23 @@
 {
-  "unit": "unique LLVM Dataset-Patch instance_id \u00d7 tested version label",
-  "population_source": "summaries/instance-t1-qualified/llvm-instances.jsonl",
+  "unit": "unique LLVM Dataset-Patch instance_id × tested version label",
+  "population_source": "data/dataset_patch/llvm/*.json",
   "rule": "any qualified fail => fail; otherwise any qualified pass => pass; otherwise unsupported",
   "precision": "exact counts",
   "uses": [
-    "results/llvm_bug_version_results.csv",
-    "results/llvm_regression.json"
+    "data/llvm_t1/llvm_bug_version_results.csv",
+    "data/llvm_t1/llvm_regression.json"
   ],
   "unsupported": "includes unknown, unadapted, execution errors, missing observations and excluded version labels; not a claim that execution occurred",
-  "at": "2026-12-07T07:21:10.437693+00:00",
-  "instance_count": 8377,
+  "at": "2026-12-23",
+  "instance_count": 8302,
   "version_columns": 125,
-  "cells": 1047125,
+  "cells": 1037750,
   "status_counts": {
-    "unsupported": 807228,
-    "pass": 174561,
-    "fail": 65336
+    "fail": 64715,
+    "pass": 171559,
+    "unsupported": 801476
   },
-  "instances_with_known_to_fail": 1925,
+  "instances_with_known_to_fail": 1906,
   "release_date_count": 124,
   "excluded_release_labels": [
     {
@@ -32,29 +32,34 @@
     }
   ],
   "inputs": {
-    "summaries/instance-t1-qualified/llvm-instances.jsonl": "eb162b5c1be9be0d6560e16e2dee7b95a9413d48a395c7cfabae95966153cea1",
-    "summaries/instance-t1-qualified/llvm-instance-versions.jsonl": "4c40ed0daf1ba338ad4d67e5cfcda8b70aceb4c23121803225968e177991db99",
-    "summaries/instance-t1-qualified/release-dates.json": "3ee2be3e651c53c621b1c3a1f7684836592a67baafaff72a09b6b1797075dde5",
-    "summaries/instance-t1-qualified/effective-test-version-matrix.npz": "115215a71e931041ff51e4cc1a29d3a309afa3e6e64dbdc965368f1ad96bd2b0"
+    "data/dataset_patch/llvm/llvm_patch_001.json": "4c97ed8fd069cb2e8c05676b13026bc4b57be91060c70c362c6766cb70125b49",
+    "data/dataset_patch/llvm/llvm_patch_002.json": "e3059e81ca0c5b4d69e28a96ca08091f62d09a5537db607b0f015dd8e7569770",
+    "data/dataset_patch/llvm/llvm_patch_003.json": "475de31ea44d8b9ac4194216ad3ed043d6af2d7ed4e0a69d1ca8f475a521fa42",
+    "data/dataset_patch/llvm/llvm_patch_004.json": "10d4e7fec925e897c95261e6866cd51a36644c574c8039524e538bebbc7c08c9",
+    "data/dataset_patch/llvm/llvm_patch_005.json": "4232291be851ecf0b07a740eb2955a2800ea6648d76dc51e8b4fcc683e52b999",
+    "data/dataset_patch/llvm/llvm_patch_006.json": "30f6544147c2a0857eab217e433c57f2925fe7b26b9826500344f87cb5684009",
+    "data/dataset_patch/llvm/llvm_patch_007.json": "12defbd7dd4363ddf758f17fc724b41bec34b57afc5bb14c78130e3c8052a11f",
+    "data/dataset_patch/llvm/llvm_patch_008.json": "57a6b7e7aafeb28d075f1f89e6838c2cd2562aa10d2d0f58871622a2f0b523d5",
+    "data/dataset_patch/llvm/llvm_patch_009.json": "feb9f68402d9c790e44b483add1ed9a4ec0c55272d14b364cc564f005f7c6b71"
   },
   "outputs": {
     "llvm_bug_version_results.csv": {
-      "bytes": 11040358,
-      "sha256": "54c98e294d0dbb2380932515b8a9675893550180a5ec3e786b32e08668eae770"
+      "bytes": 10943572,
+      "sha256": "bcf21db000a071aea04491e08a9449937f4dc08a2c3dc02561274520b24e89cc"
     },
     "llvm_regression.json": {
-      "bytes": 5959966,
-      "sha256": "cd3adae060d96536a23c089776c143fddb20faa605f22b258aaf2b7c8831e593"
+      "bytes": 5880493,
+      "sha256": "f5c0c45aea2fc9209a768c796e588266996dacdfcaa267473e569edc35aac2eb"
     },
     "llvm_version_release_dates.json": {
       "bytes": 3191,
       "sha256": "9e00863f413a5d1ead14f95c14ac45ab1bba327b0602db3daa13a484f9d729e2"
-    },
-    "llvm_version_releases.py": {
-      "bytes": 3796,
-      "sha256": "0249415c5bc78c370d2965a62c7d550d6a355d10484916d72d2a7a13e5105692"
     }
   },
-  "export_script_sha256": "9948b5f3c0eb48643eeb74b60fe4504e7ea316b1cff192cbaabeab8bd23b7d3a",
-  "validation": "all cells round-tripped; counts/known fields match validated instance inputs; all known versions have dates; every output below 100000000 bytes"
+  "validation": "All unique cohort IDs checked against the Patch rows. All matrix outcomes agree with the known version lists. All known versions have dates.",
+  "cohort": {
+    "field": "Dataset-Full.created_at",
+    "first_year": 2016,
+    "last_year": 2025
+  }
 }

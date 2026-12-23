@@ -6,41 +6,41 @@
 \hline
 Configuration & Top-1 & Top-5 & Top-10 & MAP \\ \hline
 \multicolumn{5}{l}{\textbf{GCC}} \\ \hline
-BM25 Base & 19.40 & 33.88 & 40.16 & 0.2223 \\ % gcc-bm25-base
-BM25 Full & 24.86 & 46.45 & 53.01 & 0.3138 \\ % gcc-bm25-full
-Absolute gain & +5.46 & +12.57 & +12.84 & +0.0915 \\ % gcc-bm25-absolute
-Relative gain & +28.17 & +37.10 & +31.97 & +41.17 \\ % gcc-bm25-relative
+BM25 Base & 19.24 & 33.60 & 39.84 & 0.2238 \\ % gcc-bm25-base
+BM25 Full & 23.85 & 43.90 & 52.57 & 0.3023 \\ % gcc-bm25-full
+Absolute gain & +4.61 & +10.30 & +12.74 & +0.0785 \\ % gcc-bm25-absolute
+Relative gain & +23.94 & +30.65 & +31.97 & +35.09 \\ % gcc-bm25-relative
 \hline
-BGE Base & 18.31 & 35.25 & 43.44 & 0.2284 \\ % gcc-bge-base
-BGE Full & 19.13 & 37.98 & 49.73 & 0.2593 \\ % gcc-bge-full
-Absolute gain & +0.82 & +2.73 & +6.28 & +0.0309 \\ % gcc-bge-absolute
-Relative gain & +4.48 & +7.75 & +14.47 & +13.54 \\ % gcc-bge-relative
+BGE Base & 20.33 & 36.31 & 44.17 & 0.2317 \\ % gcc-bge-base
+BGE Full & 18.70 & 39.02 & 50.14 & 0.2608 \\ % gcc-bge-full
+Absolute gain & -1.63 & +2.71 & +5.96 & +0.0291 \\ % gcc-bge-absolute
+Relative gain & -8.00 & +7.46 & +13.50 & +12.56 \\ % gcc-bge-relative
 \hline
-Hybrid Base & 21.58 & 35.52 & 44.81 & 0.2422 \\ % gcc-hybrid-base
-Hybrid Full & 23.22 & 44.26 & 56.01 & 0.3013 \\ % gcc-hybrid-full
-Absolute gain & +1.64 & +8.74 & +11.20 & +0.0590 \\ % gcc-hybrid-absolute
-Relative gain & +7.59 & +24.62 & +25.00 & +24.36 \\ % gcc-hybrid-relative
+Hybrid Base & 20.05 & 37.40 & 46.88 & 0.2403 \\ % gcc-hybrid-base
+Hybrid Full & 22.49 & 45.53 & 56.64 & 0.2949 \\ % gcc-hybrid-full
+Absolute gain & +2.44 & +8.13 & +9.76 & +0.0546 \\ % gcc-hybrid-absolute
+Relative gain & +12.16 & +21.74 & +20.81 & +22.73 \\ % gcc-hybrid-relative
 \hline
-Popularity & 5.46 & 18.58 & 27.32 & 0.1057 \\ % gcc-popularity
-Oracle ceiling & \multicolumn{3}{c}{98.09} & --- \\ % gcc-oracle
+Popularity & 5.42 & 17.89 & 27.64 & 0.1070 \\ % gcc-popularity
+Oracle ceiling & \multicolumn{3}{c}{98.10} & --- \\ % gcc-oracle
 \multicolumn{5}{l}{\textbf{LLVM}} \\ \hline
-BM25 Base & 15.96 & 30.18 & 36.47 & 0.1806 \\ % llvm-bm25-base
-BM25 Full & 17.91 & 32.12 & 38.09 & 0.2011 \\ % llvm-bm25-full
-Absolute gain & +1.95 & +1.95 & +1.62 & +0.0206 \\ % llvm-bm25-absolute
-Relative gain & +12.20 & +6.45 & +4.45 & +11.40 \\ % llvm-bm25-relative
+BM25 Base & 15.74 & 30.57 & 37.18 & 0.1814 \\ % llvm-bm25-base
+BM25 Full & 18.26 & 33.03 & 38.67 & 0.2062 \\ % llvm-bm25-full
+Absolute gain & +2.53 & +2.46 & +1.49 & +0.0248 \\ % llvm-bm25-absolute
+Relative gain & +16.05 & +8.05 & +4.01 & +13.66 \\ % llvm-bm25-relative
 \hline
-BGE Base & 17.33 & 31.34 & 37.44 & 0.1911 \\ % llvm-bge-base
-BGE Full & 16.42 & 34.07 & 40.95 & 0.1997 \\ % llvm-bge-full
-Absolute gain & -0.91 & +2.73 & +3.50 & +0.0086 \\ % llvm-bge-absolute
-Relative gain & -5.24 & +8.70 & +9.36 & +4.48 \\ % llvm-bge-relative
+BGE Base & 17.23 & 31.22 & 37.31 & 0.1901 \\ % llvm-bge-base
+BGE Full & 16.19 & 33.94 & 40.74 & 0.1986 \\ % llvm-bge-full
+Absolute gain & -1.04 & +2.72 & +3.43 & +0.0085 \\ % llvm-bge-absolute
+Relative gain & -6.02 & +8.71 & +9.20 & +4.47 \\ % llvm-bge-relative
 \hline
-Hybrid Base & 18.49 & 32.84 & 40.30 & 0.2042 \\ % llvm-hybrid-base
-Hybrid Full & 19.47 & 35.76 & 42.50 & 0.2235 \\ % llvm-hybrid-full
-Absolute gain & +0.97 & +2.92 & +2.21 & +0.0192 \\ % llvm-hybrid-absolute
-Relative gain & +5.26 & +8.89 & +5.48 & +9.43 \\ % llvm-hybrid-relative
+Hybrid Base & 18.59 & 33.10 & 40.16 & 0.2049 \\ % llvm-hybrid-base
+Hybrid Full & 19.17 & 34.91 & 40.74 & 0.2196 \\ % llvm-hybrid-full
+Absolute gain & +0.58 & +1.81 & +0.58 & +0.0147 \\ % llvm-hybrid-absolute
+Relative gain & +3.14 & +5.48 & +1.45 & +7.18 \\ % llvm-hybrid-relative
 \hline
-Popularity & 1.75 & 10.51 & 15.38 & 0.0534 \\ % llvm-popularity
-Oracle ceiling & \multicolumn{3}{c}{88.12} & --- \\ % llvm-oracle
+Popularity & 1.75 & 10.49 & 15.35 & 0.0533 \\ % llvm-popularity
+Oracle ceiling & \multicolumn{3}{c}{88.15} & --- \\ % llvm-oracle
 \hline
 \end{tabular}
 \end{table}
