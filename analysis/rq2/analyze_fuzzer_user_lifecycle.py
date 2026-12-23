@@ -52,7 +52,7 @@ def compare(df, phase):
         return None
     U, p = mannwhitneyu(fz, us, alternative='two-sided')
     n1, n2 = len(fz), len(us)
-    # rank-biserial: positive means fuzzer > user (bigger values)
+    # rank-biserial: positive means shorter times in the fuzzer-marked group
     rb = 1.0 - 2.0 * U / (n1 * n2)
     return {
         'n_fuzzer': n1, 'n_user': n2,

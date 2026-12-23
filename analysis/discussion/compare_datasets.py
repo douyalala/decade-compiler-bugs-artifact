@@ -119,7 +119,7 @@ def percentage(n, total):
 def durations(rows, phase):
     for row in rows:
         days = row["days"]
-        # Both engagement phases use the common, chronologically valid RQ1 subset.
+        # Both stages of the discussion use the common, chronologically valid RQ1 subset.
         if phase in ("T2_T3", "T3_T4") and any(days[p] is None for p in PHASES[:3]):
             continue
         if days[phase] is not None:

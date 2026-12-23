@@ -116,22 +116,44 @@ zero-based array index, report ID, and fix commit.
 | `priority.csv` | GCC P1 through P5 among valid priorities. The P1+P2 row combines two existing groups. Missing priorities have counts only. |
 | `lifecycle.csv` | Valid sample sizes and median days from `results/rq1/time_intervals_full_*.csv`. Each Patch record inherits its report's intervals and resolution source. Differences use unrounded medians. |
 
-T2–T4 uses every valid resolution interval. Both engagement phases use
+T2–T4 uses every valid resolution interval. Both stages of the discussion use
 the same records with T2 ≤ T3 ≤ T4, as in the RQ1 table. GCC T1–T2 uses
-valid nonnegative reporting delays. LLVM T1 depends on running available
+valid nonnegative estimates of regression latency. LLVM T1 depends on running available
 regression tests on release binaries, so we omit that comparison.
 `NA` marks an undefined or inapplicable value.
 
 ## Lifecycle timestamps
 
-From the artifact root, run the following command in the project environment.
+From the artifact root, run the following commands in the project environment.
 Use --output-dir to write a separate copy of the results. The analysis reads
 the supplied RQ1 interval files, Dataset-Full and the revised Full discovery
 labels. It needs no network access or new change point detection.
 
 ```bash
 python3 analysis/discussion/compare_lifecycle.py
+python3 analysis/discussion/compare_t1_selection.py
 ```
+
+### GCC T1 selection
+
+The second command compares reports with a mapped failing release date (T1)
+on or before report creation (T2) with reports whose mapped date falls later.
+Only the first group contributes to the regression latency estimates in Table 4.
+Both groups have version information. Reports without a mapped T1 enter neither group.
+
+The [selection table](../../results/discussion/lifecycle/gcc_t1_selection.csv)
+counts each report once by the mapping that determines its earliest date.
+For ties, the order is exact match, removal of a trailing patch-level zero,
+development version `x.0` mapped to release `x.1`, then other fallbacks to `x.1`.
+The last two rules may assign a release date after a report filed during development.
+The script checks each date against the supplied RQ1 intervals.
+
+Mapping, Crash and Fuzzer-found percentages use all reports in the group,
+including unclassified reports. Symptoms follow RQ1 and discovery labels come
+from the revised Full classification. Median T2–T4 uses finite nonnegative
+intervals. For the per-report version matches, dates, labels and durations,
+run the second command with `--records --output-dir path/to/output` to generate
+`gcc_t1_reports.jsonl` alongside the table.
 
 ### GCC annotation history
 
@@ -171,6 +193,62 @@ are in percentage points and median differences are in days.
 
 The [lifecycle directory](../../results/discussion/lifecycle/) contains
 history_summary.json (recording lags, coverage and paired changes), paired.csv
-(one row per GCC report in the T1 analysis), t3_membership.csv (group for
+(one row per GCC report with a valid T1–T2), gcc_t1_selection.csv (mapped
+GCC reports grouped by T1–T2 validity), t3_membership.csv (group for
 every Full report), t3_profiles.csv (counts, denominators and summaries) and
 t3_comparison.csv (differences between groups).
+
+
+### Git endpoint and change point checks
+
+From the artifact root, the first command reads the supplied permutation
+archives and the second regenerates them from Dataset-Full. Both use the
+same RQ1 interval files and [event inputs](../../data/README.md#git-timestamps-and-assignment-histories).
+
+```bash
+python3 analysis/discussion/validate_lifecycle.py
+python3 analysis/discussion/validate_lifecycle.py --simulate --workers 4 --output-dir results/rebuilt
+```
+
+RQ1 uses the report creation date at midnight UTC for T2. The unique
+linked Git object's committer timestamp is T4. The columns
+`t4_status` and `valid_decomposition` identify a nonnegative total duration
+and a complete two-stage observation, respectively. Both stage durations
+are empty unless T2 ≤ T3 ≤ T4. The legacy flag `has_valid_T3` records detection
+alone. Use `compare_lifecycle.py --t3-only` to refresh the T3 profiles without
+replaying T1 histories.
+
+The detector sorts all parseable `Time` entries in `comment_details`, retaining
+ties and automated entries. It requires at least five timestamps. It applies
+PELT to successive gaps in hours with L2 cost, minimum segment length 2,
+a candidate grid spacing of 5 and penalty log(number of gaps). At the first
+internal cut where the mean of up to three following gaps is lower than
+the positive mean of up to three preceding gaps, it records the timestamp
+ending the first gap after the cut. The full thread can include later
+comments. Only the timestamp of the selected acceleration is tested against T4.
+
+Each eligible report with valid T2–T4 enters 999 trials, including reports
+without an observed T3. Each trial shuffles gaps separately on either side
+of T4. The first and last timestamps, ties at the first timestamp and T4,
+and the gap straddling T4 are fixed. A sequence with no movable gaps retains
+its original detection result. The Python random seed string joins 20261223,
+the lowercase compiler and the report ID with vertical bars. Archives in
+`shuffles/` store the report IDs, times and one T3 per report and round in
+UTC seconds. A value of -1 records no detection.
+
+The assignment check uses the earliest identifiable assignment to a person
+in the tracker histories. Queues, bots, unassignments and placeholders
+are excluded. An ambiguous earlier assignment or an uncertain initial
+assignee prevents substitution of a later reassignment. For migrated LLVM
+reports the two histories are reconciled in UTC. Only assignments between
+T2 and T4 inclusive enter the comparison.
+
+The following outputs are in [results/discussion/lifecycle](../../results/discussion/lifecycle/).
+
+| File | Interpretation |
+|---|---|
+| `t3_stages.csv` | Pre- and post-boundary medians in days, with their difference. The observed and shuffled rows use each order's valid splits. The paired rows use identical reports with the two different boundaries. |
+| `t3_assignment.csv` | Coverage among reports with a valid T3, median signed T3 minus assignment, and median absolute distance in days. |
+| `t3_matched.csv` | Medians across rounds of the matched count and both within-round absolute distance medians. Reports must have a valid assignment and both valid splits in the same round. |
+| `*_pairs.csv` | Assignment evidence, pair status and differences for each valid T3. |
+| `*_rounds.csv` | Stage medians, their difference and the matched comparison for every round. Each summary column takes its own median across rounds. |

@@ -1,0 +1,15 @@
+group,metric,n,denominator,value,unit
+valid,exact,282,3048,9.25,percent
+valid,strip_patch_zero,1903,3048,62.43,percent
+valid,development_to_dot1,54,3048,1.77,percent
+valid,other_to_dot1,809,3048,26.54,percent
+valid,Crash,1457,3048,47.80,percent
+valid,Fuzzer-found,391,3048,12.83,percent
+valid,median_T2_T4,2975,2975,37.84,days
+excluded,exact,2,2044,0.10,percent
+excluded,strip_patch_zero,372,2044,18.20,percent
+excluded,development_to_dot1,1609,2044,78.72,percent
+excluded,other_to_dot1,61,2044,2.98,percent
+excluded,Crash,1274,2044,62.33,percent
+excluded,Fuzzer-found,527,2044,25.78,percent
+excluded,median_T2_T4,1998,1998,7.09,days

@@ -4,20 +4,24 @@
     "total_bugs": 20174,
     "t1_available": 5092,
     "t1_coverage_pct": 25.24,
-    "t3_valid_count": 5637,
-    "t3_valid_pct": 27.94,
-    "t4_present_count": 20174,
+    "t3_detected_count": 5637,
+    "t3_detected_pct": 27.94,
+    "valid_decomposition_count": 3754,
+    "t3_after_t4": 1883,
+    "t3_without_t4": 0,
+    "t4_status_counts": {
+      "valid": 19671,
+      "before_creation": 502,
+      "no_time": 1
+    },
+    "t4_present_count": 20173,
     "t4_present_pct": 100.0,
     "t4_source_counts": {
-      "A": 11381,
-      "B": 7050,
-      "C": 1743,
-      "missing": 0
+      "Git": 20173,
+      "missing": 1
     },
     "t4_source_pct": {
-      "A": 56.41,
-      "B": 34.95,
-      "C": 8.64,
+      "Git": 100.0,
       "missing": 0.0
     },
     "phases": {
@@ -30,36 +34,36 @@
         "max": 6875.0
       },
       "T2_T3": {
-        "n": 5637,
-        "mean": 178.74,
-        "median": 22.25,
-        "p25": 3.49,
-        "p75": 159.08,
-        "max": 3091.11
+        "n": 3754,
+        "mean": 163.03,
+        "median": 15.67,
+        "p25": 2.66,
+        "p75": 133.95,
+        "max": 2893.29
       },
       "T3_T4": {
-        "n": 5464,
-        "mean": 115.77,
-        "median": 5.04,
-        "p25": 0.34,
-        "p75": 56.36,
-        "max": 3394.17
+        "n": 3754,
+        "mean": 83.28,
+        "median": 7.33,
+        "p25": 1.0,
+        "p75": 45.91,
+        "max": 3380.76
       },
       "T2_T4": {
-        "n": 20174,
-        "mean": 192.06,
-        "median": 20.23,
-        "p25": 3.39,
-        "p75": 150.84,
-        "max": 3397.66
+        "n": 19671,
+        "mean": 138.22,
+        "median": 13.58,
+        "p25": 2.62,
+        "p75": 94.72,
+        "max": 3384.24
       },
       "T1_T4": {
-        "n": 3557,
-        "mean": 771.32,
-        "median": 401.83,
-        "p25": 169.76,
-        "p75": 1019.7,
-        "max": 7302.4
+        "n": 3286,
+        "mean": 701.39,
+        "median": 350.68,
+        "p25": 155.74,
+        "p75": 814.2,
+        "max": 7021.55
       }
     }
   },
@@ -68,21 +72,25 @@
     "total_bugs": 14443,
     "t1_available": 1906,
     "t1_coverage_pct": 13.2,
-    "t3_valid_count": 1915,
-    "t3_valid_pct": 13.26,
-    "t4_present_count": 14443,
-    "t4_present_pct": 100.0,
+    "t3_detected_count": 1915,
+    "t3_detected_pct": 13.26,
+    "valid_decomposition_count": 1133,
+    "t3_after_t4": 624,
+    "t3_without_t4": 158,
+    "t4_status_counts": {
+      "valid": 12348,
+      "before_creation": 1340,
+      "no_time": 755
+    },
+    "t4_present_count": 13688,
+    "t4_present_pct": 94.77,
     "t4_source_counts": {
-      "A": 8289,
-      "B": 3926,
-      "C": 2228,
-      "missing": 0
+      "Git": 13688,
+      "missing": 755
     },
     "t4_source_pct": {
-      "A": 57.39,
-      "B": 27.18,
-      "C": 15.43,
-      "missing": 0.0
+      "Git": 94.77,
+      "missing": 5.23
     },
     "phases": {
       "T1_T2": {
@@ -94,36 +102,36 @@
         "max": 5551.0
       },
       "T2_T3": {
-        "n": 1915,
-        "mean": 130.76,
-        "median": 14.37,
-        "p25": 3.63,
-        "p75": 81.62,
-        "max": 3036.85
+        "n": 1133,
+        "mean": 132.26,
+        "median": 14.32,
+        "p25": 3.53,
+        "p75": 85.68,
+        "max": 2491.79
       },
       "T3_T4": {
-        "n": 1563,
-        "mean": 124.56,
-        "median": 8.67,
-        "p25": 1.35,
-        "p75": 62.05,
-        "max": 3235.51
+        "n": 1133,
+        "mean": 86.4,
+        "median": 11.78,
+        "p25": 2.89,
+        "p75": 52.95,
+        "max": 3235.18
       },
       "T2_T4": {
-        "n": 14438,
-        "mean": 146.62,
-        "median": 8.26,
-        "p25": 1.19,
-        "p75": 76.28,
-        "max": 3367.03
+        "n": 12348,
+        "mean": 134.92,
+        "median": 12.91,
+        "p25": 2.77,
+        "p75": 79.53,
+        "max": 3366.69
       },
       "T1_T4": {
-        "n": 1675,
-        "mean": 1145.26,
-        "median": 717.82,
-        "p25": 294.29,
-        "p75": 1542.16,
-        "max": 5555.49
+        "n": 1562,
+        "mean": 1111.28,
+        "median": 685.81,
+        "p25": 285.96,
+        "p75": 1438.54,
+        "max": 5555.16
       }
     }
   }

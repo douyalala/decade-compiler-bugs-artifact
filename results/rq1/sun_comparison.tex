@@ -4,24 +4,24 @@
 % Sun did not report T2--T3 / T3--T4 decomposition (marked N/R).
 \begin{table}[t]
 \centering
-\caption{Lifecycle comparison with Sun et al.~\cite{gcc-llvm-issta16}. Numbers are in days on the ``fixed bugs'' subset of each dataset. Sun did not decompose T2--T4 into dormancy (T2--T3) and active fixing (T3--T4); those cells are marked N/R (not reported).}
+\caption{Lifecycle comparison with Sun et al.~\cite{gcc-llvm-issta16}. Numbers are in days on the ``fixed bugs'' subset of each dataset. Sun did not decompose T2--T4 at the first detected acceleration in comment activity. Those cells are marked N/R (not reported).}
 \label{tab:sun-comparison}
 \begin{tabular}{llrrrr}
 \toprule
 Compiler & Metric & Sun 2016 & Ours & $\Delta$ (days) & $\Delta$ (\%) \\
 \midrule
-GCC & T2--T4 mean (days) & 200.00 & 192.06 & -7.94 & -4.00 \\
-GCC & T2--T4 median (days) & 28.00 & 20.23 & -7.77 & -27.80 \\
-GCC & T2--T4 max (days) & 5686.00 & 3397.66 & -2288.34 & -40.20 \\
-GCC & T2--T3 median (days, T3-valid bugs) & N/R & 21.26 & N/A & N/A \\
-GCC & T3--T4 median (days, T3-valid bugs) & N/R & 5.04 & N/A & N/A \\
+GCC & T2--T4 mean (days) & 200.00 & 138.22 & -61.78 & -30.90 \\
+GCC & T2--T4 median (days) & 28.00 & 13.58 & -14.42 & -51.50 \\
+GCC & T2--T4 max (days) & 5686.00 & 3384.24 & -2301.76 & -40.50 \\
+GCC & T2--T3 median (days, T3-valid bugs) & N/R & 15.67 & N/A & N/A \\
+GCC & T3--T4 median (days, T3-valid bugs) & N/R & 7.33 & N/A & N/A \\
 GCC & T1--T2 mean (days, GCC regressions) & 163.00 & 570.94 & 407.94 & 250.30 \\
 GCC & T1--T2 median (days, GCC regressions) & 20.00 & 282.00 & 262.00 & 1310.00 \\
-LLVM & T2--T4 mean (days) & 111.00 & 146.62 & 35.62 & 32.10 \\
-LLVM & T2--T4 median (days) & 7.00 & 8.26 & 1.26 & 18.00 \\
-LLVM & T2--T4 max (days) & 2967.00 & 3367.03 & 400.03 & 13.50 \\
-LLVM & T2--T3 median (days, T3-valid bugs) & N/R & 13.75 & N/A & N/A \\
-LLVM & T3--T4 median (days, T3-valid bugs) & N/R & 8.67 & N/A & N/A \\
+LLVM & T2--T4 mean (days) & 111.00 & 134.92 & 23.92 & 21.50 \\
+LLVM & T2--T4 median (days) & 7.00 & 12.91 & 5.91 & 84.40 \\
+LLVM & T2--T4 max (days) & 2967.00 & 3366.69 & 399.69 & 13.50 \\
+LLVM & T2--T3 median (days, T3-valid bugs) & N/R & 14.32 & N/A & N/A \\
+LLVM & T3--T4 median (days, T3-valid bugs) & N/R & 11.78 & N/A & N/A \\
 LLVM & T1--T2 mean (days, T1-valid bugs) & N/R & 1120.70 & N/A & N/A \\
 LLVM & T1--T2 median (days, T1-valid bugs) & N/R & 689.50 & N/A & N/A \\
 \bottomrule

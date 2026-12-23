@@ -1,8 +1,8 @@
 compiler,phase,population,full_n,full_median_days,patch_n,patch_median_days,delta_days
-GCC,T2_T4,valid interval,20174,20.23,11381,22.18,1.95
-GCC,T2_T3,T3-valid,5464,21.26,3289,22.56,1.31
-GCC,T3_T4,T3-valid,5464,5.04,3289,4.47,-0.57
+GCC,T2_T4,valid interval,19671,13.58,11313,16.57,2.99
+GCC,T2_T3,T3-valid,3754,15.67,2308,19.62,3.96
+GCC,T3_T4,T3-valid,3754,7.33,2308,8.85,1.52
 GCC,T1_T2,valid interval,3048,282.00,2119,283.00,1.00
-LLVM,T2_T4,valid interval,14438,8.26,8345,18.01,9.75
-LLVM,T2_T3,T3-valid,1563,13.75,1044,15.57,1.83
-LLVM,T3_T4,T3-valid,1563,8.67,1044,11.43,2.76
+LLVM,T2_T4,valid interval,12348,12.91,7809,14.75,1.84
+LLVM,T2_T3,T3-valid,1133,14.32,740,16.75,2.43
+LLVM,T3_T4,T3-valid,1133,11.78,740,12.94,1.16

@@ -227,7 +227,7 @@ def compute_arrival_intervals(timestamps: List[datetime]) -> List[float]:
     return intervals
 
 
-def get_first_acceleration_time(timestamps: List[datetime], penalty: float = None, min_size: int = 2) -> Optional[datetime]:
+def get_first_acceleration_time(timestamps: List[datetime], penalty: float = None, min_size: int = 2, *, strict: bool = False) -> Optional[datetime]:
     """
     Use PELT algorithm to detect the first acceleration point (point where comment interval suddenly becomes shorter)
     Returns the timestamp corresponding to the acceleration point
@@ -237,6 +237,7 @@ def get_first_acceleration_time(timestamps: List[datetime], penalty: float = Non
         penalty: PELT penalty parameter. If None, uses BIC-type penalty: p * log(n), 
                  where p=1 (detecting mean change) and n is the data length.
         min_size: Minimum segment size for PELT algorithm
+        strict: Propagate detector errors during validation
     """
     if not HAS_RUPTURES:
         return None
@@ -260,7 +261,7 @@ def get_first_acceleration_time(timestamps: List[datetime], penalty: float = Non
     
     try:
         # Detect mean shifts with the l2 cost model.
-        algo = rpt.Pelt(model="l2", min_size=min_size).fit(signal)
+        algo = rpt.Pelt(model="l2", min_size=min_size, jump=5).fit(signal)
         result = algo.predict(pen=penalty)
         
         # result contains the last point, need to exclude it
@@ -292,6 +293,8 @@ def get_first_acceleration_time(timestamps: List[datetime], penalty: float = Non
         return None
         
     except Exception:
+        if strict:
+            raise
         return None
 
 

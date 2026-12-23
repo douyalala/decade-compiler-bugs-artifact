@@ -72,7 +72,7 @@ test.
 | `fix_patch` | Unified diff of the fix |
 | `test_patch` | Unified diff containing the regression test |
 | `buggy_commit` | Bug-inducing or pre-fix commit metadata |
-| `fix_at`, `last_fix_at` | Fix timestamps used by lifecycle analyses |
+| `fix_at`, `last_fix_at` | Source timestamps retained with the patch record |
 | `regression` | Regression-version metadata |
 | `fail2pass` | Paths of committed regression-test files. This list records file names only and contains no pre-fix or post-fix execution outcomes. |
 
@@ -100,3 +100,26 @@ order. The changes contain only the UTC timestamp (when) and version strings
 (removed and added). The source is the public [GCC Bugzilla API](https://gcc.gnu.org/bugzilla/),
 queried via Bug.history on 2026-12-18. The analysis uses changes through
 2025-12-31. The file retains later changes so the date restriction can be audited.
+
+## Git timestamps and assignment histories
+
+[git_commits.csv](lifecycle/git_commits.csv) is the lookup for the
+`fix_commit` identifier already selected for each Dataset-Full report. Keys
+are compiler and identifier. Each successful lookup records a full Git object
+ID and UTC committer time in Unix seconds. We used local objects from
+`gcc-mirror/gcc` and `llvm/llvm-project` and checked missing objects in the
+corresponding GitHub repository. For an ambiguous short identifier, we kept
+a result only if exactly one matching object was a commit. The lookup status
+distinguishes missing objects, non-commits and unresolved ambiguity. A
+resolved object can still predate the report. The interval file flags those
+reports separately.
+
+[The GCC histories](lifecycle/gcc_assignments.json.gz) and
+[LLVM histories](lifecycle/llvm_assignments.json.gz) preserve the times and
+account categories of assignment events. Each compressed JSON array contains
+one record per Full ID. Bugzilla records use the old and new `assigned_to`
+categories. GitHub records contain assigned events. For migrated LLVM reports
+we recovered the old tracker identifier from `bz_id` or a unique Bugzilla
+link in the migration header, then checked the original creation date.
+The archived final account category helps identify missing initial
+assignments. The event files omit developer identities.

@@ -186,9 +186,14 @@ def main():
         colors,
         foot,
     )
+    plot_lifecycle(life)
+
+
+def plot_lifecycle(life):
+    foot = "N rows show valid reports in legend order. Gaps indicate no valid reports. Vertical scales vary across panels."
     plot(
         "C1",
-        "Time from report to observed resolution",
+        "Time from report to linked Git commit",
         "Median days",
         split(life, COMPILERS, [("T2–T4", PHASES[0] + "_median", PHASES[0] + "_n")]),
         CHANNELS,
@@ -197,7 +202,7 @@ def main():
     )
     plot(
         "C2",
-        "Time before and after sustained developer engagement",
+        "Time before and after the first detected acceleration in comment activity",
         "Median days",
         split(
             life,

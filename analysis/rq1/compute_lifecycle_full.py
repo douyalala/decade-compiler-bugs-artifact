@@ -2,18 +2,19 @@
 """Compute per-bug T1, T2, T3, and T4 lifecycle timestamps.
 
 T1 is the earliest GCC or LLVM release in `known_to_fail`; T2 is report creation; T3
-is the first PELT/BIC comment-acceleration point; and T4 is obtained from the
-linked Dataset-Patch fix time, a close-event comment, or the last comment.
+is the first detected acceleration of comment activity. T4 is the UTC committer
+time of the linked Git object. Both stages require T2 <= T3 <= T4.
 CSV records and JSON summaries are written to ``results/rq1``.
 """
 
 import argparse
+import csv
 import glob
 import json
 import os
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
 
 import numpy as np
 import pandas as pd
@@ -36,7 +37,7 @@ from common.time_interval_analysis import (
 )
 from common.component_keyword_analysis import is_llvm_component
 from common.paths import (  # noqa: E402
-    GCC_FULL_DIR, GCC_PATCH_DIR, LLVM_FULL_DIR, LLVM_PATCH_DIR, RESULTS_ROOT,
+    GCC_FULL_DIR, LLVM_FULL_DIR, RESULTS_ROOT,
     result_dir, DATA_ROOT,
 )
 
@@ -87,76 +88,6 @@ def get_t1_from_regression_norm(known_to_fail, version_map):
 OUTPUT_DIR = str(result_dir('rq1'))
 RQ1_FUZZER_USER = str(RESULTS_ROOT / 'rq2' / 'fuzzer_user_classification_full.json')
 
-# ---- Path-B close-event text patterns ----
-# Match on Text of a comment. Anchored on beginnings/near-beginnings so we
-# skip mentions of "not fixed" or "fixed in some other patch" false positives.
-CLOSE_PATTERNS_GCC = [
-    re.compile(r'^\s*fixed\b', re.IGNORECASE),
-    re.compile(r'^\s*fixed by\b', re.IGNORECASE),
-    re.compile(r'^\s*fixed in\b', re.IGNORECASE),
-    re.compile(r'^\s*fixed on\b', re.IGNORECASE),
-    re.compile(r'^\s*closing\b', re.IGNORECASE),
-    re.compile(r'^\s*resolving\b', re.IGNORECASE),
-    re.compile(r'^\s*resolved\b', re.IGNORECASE),
-    # "*** Bug 12345 has been marked as a duplicate of this bug. ***" — not a fix event
-    # so we don't match on it here.
-]
-
-CLOSE_PATTERNS_LLVM = [
-    re.compile(r'^\s*fixed\b', re.IGNORECASE),
-    re.compile(r'^\s*fixed by\b', re.IGNORECASE),
-    re.compile(r'^\s*fixed in\b', re.IGNORECASE),
-    re.compile(r'^\s*this should be fixed\b', re.IGNORECASE),
-    re.compile(r'^\s*closing\b', re.IGNORECASE),
-    re.compile(r'^\s*resolving\b', re.IGNORECASE),
-    re.compile(r'^\s*resolved\b', re.IGNORECASE),
-    re.compile(r'^\s*i\'ve reverted\b', re.IGNORECASE),  # revert commit ≈ close
-]
-
-# Known GCC and LLVM commit-bot identities provide strong close signals.
-GCC_COMMIT_COMMENTERS = {
-    'GCC Commits', 'cvs-commit at gcc dot gnu dot org', 'cvs-commit',
-}
-LLVM_BOT_COMMENTERS = {'llvmbot'}
-
-
-def find_close_event_time(comment_details, compiler_type):
-    """
-    Path B: find the earliest comment that looks like a *closing/fixed* event
-    within the last stretch of the discussion. Returns a datetime or None.
-    """
-    if not comment_details:
-        return None
-
-    parsed = []
-    for c in comment_details:
-        t = parse_datetime(c.get('Time'))
-        if t is None:
-            continue
-        commenter = (c.get('Commenter') or '').strip()
-        text = c.get('Text') or ''
-        parsed.append((t, commenter, text))
-    if not parsed:
-        return None
-    parsed.sort(key=lambda x: x[0])
-
-    close_patterns = (CLOSE_PATTERNS_GCC if compiler_type == 'gcc'
-                      else CLOSE_PATTERNS_LLVM)
-    commit_commenters = (GCC_COMMIT_COMMENTERS if compiler_type == 'gcc'
-                         else LLVM_BOT_COMMENTERS)
-
-    # The close event, if present, is typically among the LAST few comments.
-    # Scan from the end backward to find the most recent close-like signal.
-    for i in range(len(parsed) - 1, -1, -1):
-        t, commenter, text = parsed[i]
-        if commenter in commit_commenters:
-            return t
-        for rx in close_patterns:
-            if rx.search(text):
-                return t
-    return None
-
-
 def load_shards(directory):
     """Load and concatenate all shards in a Dataset directory."""
     all_bugs = []
@@ -166,27 +97,48 @@ def load_shards(directory):
     return all_bugs
 
 
-def build_fix_commit_t4_map(patch_bugs, compiler_type):
-    """
-    Path A source: build {fix_commit -> t4 datetime} from Dataset-Patch bugs.
-    """
-    m = {}
-    for b in patch_bugs:
-        fc = b.get('fix_commit')
-        if not fc:
-            continue
-        if compiler_type == 'gcc':
-            ts = parse_datetime(b.get('last_fix_at'))
-        else:
-            ts = parse_datetime(b.get('fix_at'))
-        if ts is None:
-            continue
-        # If multiple Dataset-Patch bugs share the same fix_commit, keep the
-        # earliest ts (they should agree, but this stays deterministic).
-        prev = m.get(fc)
-        if prev is None or ts < prev:
-            m[fc] = ts
-    return m
+def load_commits(compiler):
+    """Return UTC timestamps for unique Git commits, including failed lookups."""
+    commits = {}
+    with (DATA_ROOT / 'lifecycle/git_commits.csv').open(newline='') as stream:
+        for item in csv.DictReader(stream):
+            if item['compiler'] != compiler:
+                continue
+            prefix, sha = item['fix_commit'], item['commit']
+            if prefix in commits:
+                raise ValueError(f'Duplicate lookup: {compiler} {prefix}')
+            if item['committer_epoch']:
+                if (not re.fullmatch('[0-9a-f]{40}', sha) or not sha.startswith(prefix.lower())
+                        or item['lookup'] not in ('local', 'local_unique_commit', 'github', 'github_rest')):
+                    raise ValueError(f'Invalid Git object: {compiler} {prefix}')
+                # The other lifecycle timestamps are timezone-naive UTC.
+                value = datetime.fromtimestamp(int(item['committer_epoch']), timezone.utc).replace(tzinfo=None)
+            else:
+                if sha or item['lookup'] not in ('not_found', 'noncommit', 'ambiguous'):
+                    raise ValueError(f'Incomplete commit lookup: {compiler} {prefix}')
+                value = None
+            commits[prefix] = value
+    return commits
+
+
+def git_intervals(t1, t2, t3, t4):
+    """Retain observations, including out-of-order dates, but mask invalid durations."""
+    status = 'no_time' if t4 is None else 'before_creation' if t4 < t2 else 'valid'
+    complete = t3 is not None and t4 is not None and t2 <= t3 <= t4
+
+    def days(start, end):
+        return (end - start).total_seconds() / 86400
+
+    return {
+        'T4': t4.isoformat() if t4 else '',
+        't4_source': 'Git' if t4 else 'missing',
+        't4_status': status,
+        'valid_decomposition': complete,
+        'T2_T3_days': days(t2, t3) if complete else None,
+        'T3_T4_days': days(t3, t4) if complete else None,
+        'T2_T4_days': days(t2, t4) if status == 'valid' else None,
+        'T1_T4_days': days(t1, t4) if status == 'valid' and t1 and t1 <= t4 else None,
+    }
 
 
 def load_fuzzer_user_map():
@@ -206,23 +158,19 @@ def load_fuzzer_user_map():
     return out
 
 
-def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
+def compute_one_compiler(compiler_type, full_bugs,
                         regression_cache, fuzzer_map, limit=None):
     """
     For a single compiler, walk every Dataset-Full bug and compute
     (T1, T2, T3, T4, T4-source, phases, metadata).
     """
     version_map = build_gcc_version_map() if compiler_type == 'gcc' else build_llvm_version_map()
-    fix_commit_map = build_fix_commit_t4_map(patch_bugs, compiler_type)
+    commits = load_commits(compiler_type)
 
     if limit is not None:
         full_bugs = full_bugs[:limit]
 
     rows = []
-    t3_valid_count = 0
-    t4_source_counter = {'A': 0, 'B': 0, 'C': 0, 'missing': 0}
-    t1_count = 0
-
     for bug in full_bugs:
         raw_id = str(bug.get('instance_id', '')).strip()
         if not raw_id:
@@ -238,31 +186,8 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
             timestamps = extract_comment_timestamps(comment_details)
             if len(timestamps) >= 5:
                 t3 = get_first_acceleration_time(timestamps)
-        t3_is_valid = t3 is not None
-        if t3_is_valid:
-            t3_valid_count += 1
-        # For phase computation, if T3 is missing, clamp to T2 (matches module).
-        t3_for_phase = t3 if t3 is not None else t2
-
-        # ---- T4 three-path fallback ----
-        t4 = None
-        t4_source = 'missing'
-        fc = bug.get('fix_commit')
-        if fc and fc in fix_commit_map:
-            t4 = fix_commit_map[fc]
-            t4_source = 'A'
-        else:
-            close_time = find_close_event_time(comment_details, compiler_type)
-            if close_time is not None:
-                t4 = close_time
-                t4_source = 'B'
-            else:
-                # Path C: max comment time
-                timestamps_all = extract_comment_timestamps(comment_details)
-                if timestamps_all:
-                    t4 = max(timestamps_all)
-                    t4_source = 'C'
-        t4_source_counter[t4_source] += 1
+        fc = bug['fix_commit']
+        t4 = commits[fc]
 
         # T1 from GCC tracker metadata or LLVM release-binary experiments
         t1 = None
@@ -277,26 +202,7 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
             record = regression_cache.get('llvm-' + raw_id.removeprefix('llvm-'), {})
             known = record.get('known_to_fail') or []
             t1 = min((version_map[v] for v in known if v in version_map), default=None)
-        if t1 is not None:
-            t1_count += 1
-
-        # ---- Phases ----
-        t1_t2_days = None
-        t2_t3_days = None
-        t3_t4_days = None
-        t2_t4_days = None
-        t1_t4_days = None
-
-        if t2 and t4 and t4 >= t2:
-            t2_t4_days = (t4 - t2).total_seconds() / 86400.0
-        if t2 and t3_is_valid and t3 >= t2:
-            t2_t3_days = (t3 - t2).total_seconds() / 86400.0
-        if t3_is_valid and t4 and t4 >= t3:
-            t3_t4_days = (t4 - t3).total_seconds() / 86400.0
-        if t1 and t2 and t1 <= t2:
-            t1_t2_days = (t2 - t1).total_seconds() / 86400.0
-        if t1 and t4 and t1 <= t4:
-            t1_t4_days = (t4 - t1).total_seconds() / 86400.0
+        t1_t2_days = (t2 - t1).total_seconds() / 86400 if t1 and t1 <= t2 else None
 
         # ---- Metadata ----
         if compiler_type == 'gcc':
@@ -329,16 +235,11 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
             'instance_id': raw_id,
             'T1': t1.isoformat() if t1 else '',
             'T2': t2.isoformat() if t2 else '',
-            'T3': t3.isoformat() if t3_is_valid else '',
-            'T4': t4.isoformat() if t4 else '',
-            't4_source': t4_source,
+            'T3': t3.isoformat() if t3 else '',
             'has_T1': t1 is not None,
-            'has_valid_T3': t3_is_valid,
+            'has_valid_T3': t3 is not None,  # compatibility: detection only
             'T1_T2_days': t1_t2_days,
-            'T2_T3_days': t2_t3_days,
-            'T3_T4_days': t3_t4_days,
-            'T2_T4_days': t2_t4_days,
-            'T1_T4_days': t1_t4_days,
+            **git_intervals(t1, t2, t3, t4),
             'component': component,
             'keywords': json.dumps(keywords) if keywords else '',
             'labels': json.dumps(labels) if labels else '',
@@ -351,16 +252,27 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
 
     df = pd.DataFrame(rows)
 
-    # ---- Coverage / summary ----
+    return df, summarize(compiler_type, df)
+
+
+def summarize(compiler_type, df):
     total = len(df)
+    detected = int(df['has_valid_T3'].sum())
+    t1_count = int(df['has_T1'].sum())
     t4_present = int((df['T4'] != '').sum())
+    t4_source_counter = {k: int((df['t4_source'] == k).sum()) for k in ('Git', 'missing')}
     summary = {
         'compiler': compiler_type,
         'total_bugs': total,
         't1_available': t1_count,
-        't1_coverage_pct': round(100.0 * t1_count / max(1, total), 2),
-        't3_valid_count': t3_valid_count,
-        't3_valid_pct': round(100.0 * t3_valid_count / max(1, total), 2),
+        't1_coverage_pct': round(100.0 * t1_count / total, 2),
+        't3_detected_count': detected,
+        't3_detected_pct': round(100.0 * detected / total, 2),
+        'valid_decomposition_count': int(df['valid_decomposition'].sum()),
+        't3_after_t4': int(((df.T3 > df.T4) & (df.T4 != '')).sum()),
+        't3_without_t4': int(((df.T3 != '') & (df.T4 == '')).sum()),
+        't4_status_counts': {k: int((df.t4_status == k).sum())
+                             for k in ('valid', 'before_creation', 'no_time')},
         't4_present_count': t4_present,
         't4_present_pct': round(100.0 * t4_present / max(1, total), 2),
         't4_source_counts': t4_source_counter,
@@ -393,7 +305,7 @@ def compute_one_compiler(compiler_type, full_bugs, patch_bugs,
         'T1_T4': _stats('T1_T4_days'),
     }
 
-    return df, summary
+    return summary
 
 
 def main():
@@ -427,11 +339,8 @@ def main():
         print(f'Loading Dataset-Full from {GCC_FULL_DIR} ...')
         gcc_full = load_shards(GCC_FULL_DIR)
         print(f'  {len(gcc_full)} bugs')
-        print(f'Loading Dataset-Patch from {GCC_PATCH_DIR} ...')
-        gcc_patch = load_shards(GCC_PATCH_DIR)
-        print(f'  {len(gcc_patch)} bugs')
         gcc_df, gcc_summary = compute_one_compiler(
-            'gcc', gcc_full, gcc_patch, reg_cache, fuzzer_map,
+            'gcc', gcc_full, reg_cache, fuzzer_map,
             limit=args.limit_gcc)
         csv_path = os.path.join(OUTPUT_DIR, 'time_intervals_full_gcc.csv')
         gcc_df.to_csv(csv_path, index=False)
@@ -444,11 +353,8 @@ def main():
         print(f'Loading Dataset-Full from {LLVM_FULL_DIR} ...')
         llvm_full = load_shards(LLVM_FULL_DIR)
         print(f'  {len(llvm_full)} bugs')
-        print(f'Loading Dataset-Patch from {LLVM_PATCH_DIR} ...')
-        llvm_patch = load_shards(LLVM_PATCH_DIR)
-        print(f'  {len(llvm_patch)} bugs')
         llvm_df, llvm_summary = compute_one_compiler(
-            'llvm', llvm_full, llvm_patch, reg_cache, fuzzer_map,
+            'llvm', llvm_full, reg_cache, fuzzer_map,
             limit=args.limit_llvm)
         csv_path = os.path.join(OUTPUT_DIR, 'time_intervals_full_llvm.csv')
         llvm_df.to_csv(csv_path, index=False)

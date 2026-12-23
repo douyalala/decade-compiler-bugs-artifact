@@ -86,6 +86,10 @@ def main():
     # Table 4 uses a common valid T3 subset for both stages.
     from rq1.study_tables import main as study_tables
     study_tables()
+    write_comparison(summary)
+
+
+def write_comparison(summary):
     import csv
     with open(os.path.join(OUT_DIR, 'table4.csv'), newline='') as f:
         valid = {(r['compiler'].lower(), r['interval']): float(r['days'])
@@ -184,8 +188,8 @@ def main():
         f.write('\\centering\n')
         f.write('\\caption{Lifecycle comparison with Sun et al.~\\cite{gcc-llvm-issta16}. '
                 "Numbers are in days on the ``fixed bugs'' subset of each dataset. "
-                'Sun did not decompose T2--T4 into dormancy (T2--T3) and active '
-                'fixing (T3--T4); those cells are marked N/R (not reported).}\n')
+                'Sun did not decompose T2--T4 at the first detected acceleration in '
+                'comment activity. Those cells are marked N/R (not reported).}\n')
         f.write('\\label{tab:sun-comparison}\n')
         f.write('\\begin{tabular}{llrrrr}\n')
         f.write('\\toprule\n')

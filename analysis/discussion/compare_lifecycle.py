@@ -43,7 +43,7 @@ def full_reports(compiler, flags, events, pairs):
         row["group"] = "A" if valid else "C" if detected else "B"
         row["channel"] = datasets.CHANNELS[0 if channels.pop(key)["is_fuzzer"] else 1]
         row["total_days"] = days["T2_T4"]
-        if compiler == "GCC" and days["T1_T2"] is not None:
+        if events is not None and compiler == "GCC" and days["T1_T2"] is not None:
             pairs.append(history.replay(int(key), raw["known_to_fail"], t, events.pop(int(key))))
         yield row
     if times or channels:
@@ -106,17 +106,20 @@ def contrasts(compiler, rows, profiles):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=datasets.DISCUSSION / "lifecycle")
+    parser.add_argument("--t3-only", action="store_true", help="Rebuild only the three T3 tables")
     args = parser.parse_args()
     out = args.output_dir
     out.mkdir(parents=True, exist_ok=True)
     labels = json.loads((datasets.DISCUSSION / "fuzzer_user_classification_full.json").read_bytes())
-    events = {}
-    with (DATA_ROOT / "lifecycle/gcc_known_to_fail.jsonl").open() as stream:
-        for line in stream:
-            record = json.loads(line)
-            if record["id"] in events:
-                raise ValueError("Duplicate GCC history")
-            events[record["id"]] = record["events"]
+    events = None
+    if not args.t3_only:
+        events = {}
+        with (DATA_ROOT / "lifecycle/gcc_known_to_fail.jsonl").open() as stream:
+            for line in stream:
+                record = json.loads(line)
+                if record["id"] in events:
+                    raise ValueError("Duplicate GCC history")
+                events[record["id"]] = record["events"]
 
     pairs, profiles, comparisons, membership = [], [], [], []
     for compiler in COMPONENT:
@@ -125,11 +128,12 @@ def main():
         comparisons.extend(contrasts(compiler, reports, profiles))
     if events:
         raise ValueError("History outside the GCC T1-valid population")
-    summary = history.summarize(pairs)
-    (out / "history_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
-    fields = ("id status T2 initial_state initial_eligible first_when timing lag_days first_eligible "
-              "first_release T1 pair first_days snapshot_days change_days").split()
-    write_csv(out / "paired.csv", sorted(pairs, key=lambda r: r["id"]), fields)
+    if not args.t3_only:
+        summary = history.summarize(pairs)
+        (out / "history_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+        fields = ("id status T2 initial_state initial_eligible first_when timing lag_days first_eligible "
+                  "first_release T1 pair first_days snapshot_days change_days").split()
+        write_csv(out / "paired.csv", sorted(pairs, key=lambda r: r["id"]), fields)
     write_csv(out / "t3_membership.csv", membership)
     write_csv(out / "t3_profiles.csv", profiles)
     write_csv(out / "t3_comparison.csv", comparisons)

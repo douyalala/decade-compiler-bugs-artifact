@@ -10,7 +10,7 @@ outputs are written to the matching directory under `results/`.
 | `rq1/analyze_symptoms_full.py` | Symptom distributions and donut charts |
 | `rq1/analyze_yearly_trends.py` | Annual symptom trends |
 | `rq1/analyze_correctness_scope.py` | Correctness-scope breakdown |
-| `rq1/compute_lifecycle_full.py` | T1–T4 per-bug intervals and summaries |
+| `rq1/compute_lifecycle_full.py` | T1–T4 per-report intervals and coverage using Git committer time |
 | `rq1/compare_sun_2016.py` | Lifecycle comparison with Sun et al., including `table4.csv`, creation-year counts, and symptom subgroups from `study_tables.py` |
 | `rq1/analyze_metadata_component_hotspots.py` | Component-conditioned fix-file hotspots |
 | `rq1/fix_function_count.py` | Fix files, functions, and changed lines |
@@ -75,7 +75,7 @@ joining on compiler and report ID. The interval files supply durations only.
   or only classified reports (A3).
 - priority.csv uses GCC P1–P5 reports. The high-priority share combines P1 and P2 (B).
 - lifecycle.csv reports the median and valid count of finite, nonnegative
-  durations for each phase separately (C1 and C2). Blank estimates indicate
+  report-to-commit durations (C1). Both stages use the same reports with T2 ≤ T3 ≤ T4 (C2). Blank estimates indicate
   empty samples. The figures directory contains PDF and PNG versions.
 
 ## RQ3
@@ -238,9 +238,19 @@ For each compiler and retrieval method, we select two queries where Full hits a 
 
 ### Lifecycle timestamps
 
-Run the [GCC field history and T3 comparisons](discussion/README.md#lifecycle-timestamps)
+Run the [GCC field history, T1 selection and T3 comparisons](discussion/README.md#lifecycle-timestamps)
 offline with the supplied intervals and revised discovery labels.
 
 ```bash
 python3 analysis/discussion/compare_lifecycle.py
+python3 analysis/discussion/compare_t1_selection.py
+python3 analysis/discussion/validate_lifecycle.py
 ```
+
+
+The [Git endpoint and change point checks](discussion/README.md#git-endpoint-and-change-point-checks)
+use the stored intervals and assignment events. To regenerate the shuffled
+orders, use the optional simulation command there. The lifetime strata in
+RQ4 use the training median of valid T2–T4 intervals for each compiler.
+Queries with missing or negative intervals retain their rankings and have
+a null stratum. Only the short and long groups exclude those queries.

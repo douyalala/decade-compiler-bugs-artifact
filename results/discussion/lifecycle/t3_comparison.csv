@@ -1,5 +1,5 @@
 compiler,left,right,n_left,n_right,crash_pp,component,component_pp,fuzzer_pp,priority_pp,no_component_pp,total_left,total_right,total_change_days
-GCC,detected,undetected,5637,14537,-2.57,c++,-2.11,0.61,12.20,NA,65.19,11.93,53.27
-GCC,valid,outside,5464,14710,-2.14,c++,-1.97,0.70,12.90,NA,67.87,12.02,55.85
-LLVM,detected,undetected,1915,12528,-4.43,clang:frontend,0.42,-1.04,NA,4.78,28.31,6.85,21.46
-LLVM,valid,outside,1563,12880,-3.62,clang:frontend,0.83,-0.55,NA,4.51,46.03,6.42,39.61
+GCC,detected,undetected,5637,14537,-2.57,c++,-2.11,0.61,12.20,NA,43.87,7.82,36.05
+GCC,valid,outside,3754,16420,-2.35,c++,-3.44,1.10,14.52,NA,54.59,8.91,45.68
+LLVM,detected,undetected,1915,12528,-4.43,clang:frontend,0.42,-1.04,NA,4.78,34.44,11.37,23.08
+LLVM,valid,outside,1133,13310,-4.61,clang:frontend,2.90,-1.38,NA,-1.24,48.67,11.30,37.37

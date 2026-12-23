@@ -60,6 +60,8 @@ def main() -> None:
     run("discussion/ablation_reporter.py")
     run("discussion/compare_datasets.py")
     run("discussion/compare_lifecycle.py")
+    run("discussion/validate_lifecycle.py")
+    run("discussion/compare_t1_selection.py")
     run("rq2/analyze_symptom_channel_trends.py")
     run("rq2/plot_symptom_channel_trends.py")
 
